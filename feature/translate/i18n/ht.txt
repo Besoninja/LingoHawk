@@ -1,0 +1,146 @@
+Byenveni nan LingoHawk
+Tradui pandan w ap vwayaje, menm san entènèt. Ou pa bezwen kont.
+Mwen pale
+Mwen vle tradui nan
+Chwazi yon lang
+Kontinye
+Lang san entènèt
+Lang orijinal: {1}. Chanje lang
+Lang ou vle a: {1}. Chanje lang
+Chanje plas lang yo
+Tradui soti nan
+Tradui nan
+Ekri isit la ({1})
+Efase tèks la
+Tradiksyon an ap fèt…
+Tèks sa a pa t kapab tradui.
+Eseye ankò
+Orijinal ({1})
+Tradiksyon otomatik ({1})
+Kopye tradiksyon an
+Tradiksyon yo ka gen erè. Pa konte sou yo pou alèji oswa ijans medikal.
+Verifye sans lan ({1})
+Tradui tounen ({1})
+Si se pa sa ou te vle di, eseye di l yon fason ki pi senp.
+Tradiksyon an pa t kapab verifye.
+Koute ({1})
+Sispann
+Telechaje vwa a ({1})
+Vwa sa a poko sou telefòn nan: {1}.
+Pou li awotvwa, ou bezwen aplikasyon vwa gratis Google la, ki nan Play Store.
+{1}: poko gen vwa. Montre tèks ki sou ekran an pito.
+{1}: aplikasyon gratis eSpeak NG ka li lang sa a awotvwa. Li sonnen tankou yon wobo epi li resevwa sèlman tèks li li a. Lòt vwa ou yo pa chanje.
+Jwenn eSpeak NG
+Sèvi ak eSpeak NG
+Louvri eSpeak NG yon fwa pou fini konfigirasyon an
+Vwa wobo
+Tèks sèlman
+Volim medya a fèmen. Monte l pou w tande tradiksyon an.
+Tradiksyon an pa t kapab li awotvwa. Montre tèks ki sou ekran an pito.
+Chwazi yon vwa
+Peze yon vwa pou tande li.
+Vwa {1}
+Ou pa konekte. Konekte sou entènèt pou telechaje vwa sa a: {1}.
+Vwa sa a poko sou telefòn nan: {1}. Ou ka telechaje l pou sèvi san entènèt oswa sèvi ak yon vwa sou entènèt.
+Ou pa konekte. Konekte sou entènèt pou telechaje vwa sa a oswa sèvi ak yon vwa sou entènèt: {1}.
+Vwa sa a disponib sèlman lè ou konekte: {1}.
+Vwa sa a disponib sèlman lè ou konekte: {1}. Ou pa konekte kounye a.
+Ap tcheke ki vwa ki disponib…
+Nou pa t kapab tcheke si gen yon vwa pou lang sa a: {1}.
+Ap telechaje vwa a ({1})…
+Vwa sa a pa fin telechaje: {1}.
+Louvri paramèt vwa yo
+Koute sou entènèt
+Lè ou koute sou entènèt, tèks tradui ou a ka voye bay founisè motè vwa telefòn ou an. Vwa san entènèt pa bezwen sa.
+Sèvi ak vwa sou entènèt
+Nou pa t kapab jwenn vwa sou entènèt la. Eseye ankò.
+Eksepsyon: si ou pèmèt vwa sou entènèt, tèks tradui a ka voye bay founisè motè vwa telefòn ou an lè ou koute l sou entènèt.
+Telechaje pou w ka tradui: {1}
+{1} ak {2}
+Apre sa, li mache san entènèt.
+Li pran anviwon {1}. Espas lib: {2}.
+Anile telechajman an
+Telechaje
+Telechaje ak done mobil
+W ap itilize done mobil. Konekte sou Wi-Fi pou w evite frè.
+Ou pa konekte. Konekte sou entènèt pou w telechaje.
+Pa gen ase espas lib. Telechajman an bezwen anviwon {1}.
+Ap telechaje: {1}…
+Ap tann koneksyon entènèt…
+Telechajman an echwe. Verifye koneksyon w epi eseye ankò.
+Antre ak vwa
+Pale ({1})
+Pale olye ou ekri
+Pake vwa: {1}%
+Ap verifye pake vwa a…
+M ap koute… Peze lè w fini
+Ap ekri sa ou di a…
+Anyen pa t konprann. Eseye ankò pi pre telefòn nan.
+Antre ak vwa pa t mache. Eseye ankò, oswa ekri tèks la.
+Pou w pale, pèmèt LingoHawk itilize mikwofòn nan nan paramèt Android yo. Ou ka toujou ekri.
+Antre ak vwa fè plis erè nan lang sa a: {1}. Verifye tèks la anvan ou itilize l.
+Pa gen antre ak vwa pou lang sa a: {1}. Ou ka ekri tèks la.
+Telefòn sa a pa ka itilize antre ak vwa. Ou ka ekri tèks la.
+Pale olye ou ekri. Se yon opsyon: ekri ak tradui mache san li.
+Yon sèl pake vwa pou tout lang ewopeyen sa yo ({1}): {2}.
+Telechajman: {1} MB. Li rete sou telefòn sa a.
+Li bezwen anviwon {1} espas lib. Disponib: {2}.
+Telechaje pake vwa a
+Ap telechaje: {1} sou {2} MB
+Ap tann koneksyon: {1} sou {2} MB
+Ou ka kite aplikasyon an. Telechajman an ap kontinye.
+Ap verifye pake vwa a…
+Pake vwa a enstale epi li mache san entènèt. Li pran {1} MB.
+Retire pake vwa a
+Retire pake vwa a?
+Pa t gen ase espas lib pou enstale pake vwa a.
+Pake vwa a pa t kapab enstale. Telechaje l ankò.
+Pawòl ou tounen tèks sou telefòn sa a. Anrejistreman yo pa janm konsève ni voye. Pake a telechaje sou Hugging Face.
+Sanble ou isit la: {1}. Tradui nan: {2}?
+Itilize {1}
+Pa kounye a
+Sanble ou isit la: {1}. Ou deja itilize lang sa a: {2}.
+Sanble ou isit la: {1}. Aplikasyon an pa gen lang pou l sijere, kidonk chwazi youn oumenm.
+Sijere lang ki pale isit la
+Chèche konnen nan ki peyi ou ye
+Itilize kote ou ye apeprè?
+Rezo mobil la pa di nan ki peyi ou ye. Aplikasyon an ka chèche kote ou ye apeprè yon sèl fwa, kounye a. Sa bezwen entènèt epi li voye yon pozisyon awondi (anviwon 10 km) bay Google pou jwenn peyi a. Anyen pa konsève ni suiv.
+Itilize kote a yon fwa
+Ap chèche peyi w…
+Lokalizasyon an fèmen sou telefòn sa a. Limen l, oswa chwazi lang lan oumenm.
+Nou pa jwenn peyi w. Verifye koneksyon entènèt la, oswa chwazi lang lan oumenm.
+Pou l libere espas, aplikasyon an retire lang ki pa t sèvi pandan 30 jou: {1}. Ou ka telechaje yo ankò nenpòt lè.
+OK
+Preparasyon: {1}
+Pare san entènèt: {1}
+Tradiksyon
+Lekti awotvwa
+Sou telefòn sa a
+Poko sou telefòn sa a
+Yon opsyon. Peze pou w jwenn li
+Pa disponib: {1}
+Retire lang ki pa sèvi
+Apre 30 jou san itilize. Lang ou itilize kounye a, ak sa ou telechaje men ou poko itilize, ap rete.
+Konsènan LingoHawk
+Konfidansyalite ak lisans
+Vèsyon {1}
+Yon tradiktè san entènèt pou vwayajè. LingoHawk se yon lojisyèl lib anba GNU General Public License, vèsyon 3, epi li pa gen okenn garanti.
+Konfidansyalite
+Sa ou ekri oswa di rete sou telefòn sa a epi li pa konsève. Aplikasyon an sonje de lang ou yo, dènye jou chak lang te sèvi, ak dènye peyi li te poze w kesyon sou li. Pa gen kont ni piblisite.
+Lisans
+Retounen
+Chèche lang
+Ki disponib pou telechaje
+Chak lang mache nan toude sans ak tout lòt lang ki sou telefòn sa a.
+Anviwon {1}
+Li deja ladan l
+Ap telechaje…
+Telechajman an echwe
+Retire: {1}
+Retire {1}?
+Ou ka telechaje l ankò pita. Sa bezwen entènèt.
+Retire
+Anile
+Espas lib sou telefòn nan: {1}
+Google ML Kit tradui tèks la sou telefòn sa a epi li pa janm voye l bay Google. Men, ML Kit voye done sou itilizasyon ak dyagnostik bay Google: detay sou aparèy la ak aplikasyon an, yon ID enstalasyon, ki lang ki telechaje ak tradui, longè tèks yo, tan ak erè.
+Lang ou chwazi: {1}

@@ -1,0 +1,146 @@
+Welkom by LingoHawk
+Vertaal terwyl jy reis, selfs sonder internet. Geen rekening nodig nie.
+Ek praat
+Ek wil vertaal na
+Kies ’n taal
+Gaan voort
+Vanlyn tale
+Brontaal: {1}. Verander taal
+Teikentaal: {1}. Verander taal
+Ruil tale om
+Vertaal van
+Vertaal na
+Tik hier ({1})
+Vee teks uit
+Vertaal tans…
+Hierdie teks kon nie vertaal word nie.
+Probeer weer
+Oorspronklik ({1})
+Masjienvertaling ({1})
+Kopieer vertaling
+Vertalings kan verkeerd wees. Moenie daarop staatmaak vir allergieë of mediese noodgevalle nie.
+Gaan die betekenis na ({1})
+Terugvertaal ({1})
+As jy iets anders bedoel het, probeer dit eenvoudiger sê.
+Die vertaling kon nie nagegaan word nie.
+Speel ({1})
+Stop
+Laai stem af ({1})
+Hierdie stem is nog nie op die foon nie: {1}.
+Om hardop te lees, is Google se gratis spraakprogram uit die Play Store nodig.
+{1}: nog geen stem nie. Wys eerder die teks op die skerm.
+{1}: die gratis app eSpeak NG kan hierdie taal voorlees. Dit klink soos 'n robot en kry net die teks wat dit lees. Jou ander stemme bly dieselfde.
+Kry eSpeak NG
+Gebruik eSpeak NG
+Maak eSpeak NG een keer oop om die opstelling te voltooi
+Robotstem
+Net teks
+Die mediavolume is af. Stel dit harder om die vertaling te hoor.
+Die vertaling kon nie hardop gelees word nie. Wys eerder die teks op die skerm.
+Kies ’n stem
+Tik op ’n stem om dit te hoor.
+Stem {1}
+Jy is vanlyn. Koppel aan die internet om hierdie stem af te laai: {1}.
+Hierdie stem is nog nie op die foon nie: {1}. Jy kan dit aflaai vir vanlyn gebruik of ’n aanlyn stem gebruik.
+Jy is vanlyn. Koppel aan die internet om hierdie stem af te laai of ’n aanlyn stem te gebruik: {1}.
+Hierdie stem is net beskikbaar terwyl jy aanlyn is: {1}.
+Hierdie stem is net beskikbaar terwyl jy aanlyn is: {1}. Jy is nou vanlyn.
+Kyk tans watter stemme beskikbaar is…
+Kon nie kyk of daar ’n stem vir hierdie taal is nie: {1}.
+Laai tans stem af ({1})…
+Hierdie stem is nie klaar afgelaai nie: {1}.
+Maak steminstellings oop
+Praat aanlyn
+Aanlyn spraak kan jou vertaalde teks na die verskaffer van jou foon se spraakenjin stuur. Vanlyn stemme het dit nie nodig nie.
+Gebruik aanlyn stemme
+Die aanlyn stem kon nie bereik word nie. Probeer weer.
+Uitsondering: as jy aanlyn stemme toelaat, kan die vertaalde teks na die verskaffer van jou foon se spraakenjin gestuur word wanneer jy dit aanlyn laat voorlees.
+Laai af om te vertaal: {1}
+{1} en {2}
+Daarna werk dit sonder internet.
+Gebruik omtrent {1}. Vry spasie: {2}.
+Kanselleer aflaai
+Laai af
+Laai af met mobiele data
+Jy gebruik mobiele data. Koppel aan Wi-Fi om koste te vermy.
+Jy is vanlyn. Koppel aan die internet om af te laai.
+Nie genoeg vry spasie nie. Die aflaai het omtrent {1} nodig.
+Laai tans af: {1}…
+Wag vir ’n internetverbinding…
+Die aflaai het misluk. Gaan jou verbinding na en probeer weer.
+Steminvoer
+Praat ({1})
+Praat in plaas van tik
+Stempakket: {1}%
+Gaan die stempakket na…
+Luister… Tik wanneer jy klaar is
+Skryf neer wat jy gesê het…
+Niks is verstaan nie. Probeer weer nader aan die foon.
+Steminvoer het nie gewerk nie. Probeer weer, of tik die teks.
+Om te praat, laat die mikrofoon vir LingoHawk toe in Android se instellings. Jy kan steeds tik.
+Steminvoer maak meer foute in hierdie taal: {1}. Gaan die teks na voordat jy dit gebruik.
+Steminvoer is nie beskikbaar vir hierdie taal nie: {1}. Jy kan die teks tik.
+Hierdie foon kan nie steminvoer gebruik nie. Jy kan die teks tik.
+Praat in plaas van tik. Dit is opsioneel: tik en vertaal werk daarsonder.
+Een stempakket vir al hierdie Europese tale ({1}): {2}.
+Aflaai: {1} MB. Dit bly op hierdie foon.
+Benodig omtrent {1} vry spasie. Beskikbaar: {2}.
+Laai stempakket af
+Laai tans af: {1} van {2} MB
+Wag vir verbinding: {1} van {2} MB
+Jy kan die app verlaat. Die aflaai gaan voort.
+Gaan die stempakket na…
+Die stempakket is geïnstalleer en werk sonder internet. Dit gebruik {1} MB.
+Verwyder stempakket
+Verwyder die stempakket?
+Daar was nie genoeg vry spasie om die stempakket te installeer nie.
+Die stempakket kon nie geïnstalleer word nie. Laai dit weer af.
+Jou spraak word op hierdie foon in teks omgesit. Opnames word nooit gestoor of gestuur nie. Die pakket word van Hugging Face afgelaai.
+Dit lyk of jy hier is: {1}. Vertaal na: {2}?
+Gebruik {1}
+Nie nou nie
+Dit lyk of jy hier is: {1}. Jy gebruik reeds hierdie taal: {2}.
+Dit lyk of jy hier is: {1}. Die app het geen taal om voor te stel nie, so kies self een.
+Stel die plaaslike taal voor
+Vind uit in watter land jy is
+Gebruik jou benaderde ligging?
+Die mobiele netwerk sê nie in watter land jy is nie. Die app kan jou benaderde ligging een keer opsoek, nou. Dit het internet nodig en stuur ’n afgeronde posisie (omtrent 10 km) na Google om die land te vind. Niks word gestoor of gevolg nie.
+Gebruik ligging een keer
+Soek jou land…
+Ligging is af op hierdie foon. Skakel dit aan, of kies self die taal.
+Jou land kon nie gevind word nie. Gaan jou internetverbinding na, of kies self die taal.
+Om spasie vry te maak, het die app tale verwyder wat 30 dae nie gebruik is nie: {1}. Jy kan hulle enige tyd weer aflaai.
+OK
+Voorbereiding: {1}
+Gereed sonder internet: {1}
+Vertaling
+Hardop lees
+Op hierdie foon
+Nog nie op hierdie foon nie
+Opsioneel. Tik om dit te kry
+Nie beskikbaar nie: {1}
+Verwyder ongebruikte tale
+Ná 30 dae sonder gebruik. Jou huidige tale, en tale wat jy afgelaai maar nog nie gebruik het nie, word behou.
+Oor LingoHawk
+Privaatheid en lisensies
+Weergawe {1}
+’n Vanlyn vertaler vir reisigers. LingoHawk is vry sagteware onder die GNU General Public License, weergawe 3, en kom sonder enige waarborg.
+Privaatheid
+Wat jy tik of sê, bly op hierdie foon en word nie gestoor nie. Die app onthou jou twee tale, die dag waarop elke taal laas gebruik is, en die laaste land waaroor dit jou gevra het. Daar is geen rekening en geen advertensies nie.
+Lisensies
+Terug
+Soek tale
+Beskikbaar om af te laai
+Elke taal werk in albei rigtings met elke ander taal op hierdie foon.
+Omtrent {1}
+Ingesluit
+Laai tans af…
+Aflaai het misluk
+Verwyder: {1}
+Verwyder {1}?
+Jy kan dit later weer aflaai. Dit het internet nodig.
+Verwyder
+Kanselleer
+{1} vry op hierdie foon
+Teks word op hierdie foon deur Google ML Kit vertaal en word nooit na Google gestuur nie. ML Kit stuur wel gebruiks- en diagnostiese data na Google: besonderhede van die toestel en app, ’n installasie-ID, watter tale afgelaai en vertaal is, tekslengtes, tye en foute.
+Gekose tale: {1}

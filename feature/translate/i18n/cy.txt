@@ -1,0 +1,146 @@
+Croeso i LingoHawk
+Cyfieithwch wrth deithio, hyd yn oed heb y rhyngrwyd. Does dim angen cyfrif.
+Rwy’n siarad
+Rwyf am gyfieithu i
+Dewiswch iaith
+Ymlaen
+Ieithoedd all-lein
+Iaith wreiddiol: {1}. Newid iaith
+Iaith darged: {1}. Newid iaith
+Cyfnewid yr ieithoedd
+Cyfieithu o
+Cyfieithu i
+Teipiwch yma ({1})
+Clirio’r testun
+Yn cyfieithu…
+Doedd dim modd cyfieithu’r testun hwn.
+Ceisio eto
+Gwreiddiol ({1})
+Cyfieithiad peiriant ({1})
+Copïo’r cyfieithiad
+Gall cyfieithiadau fod yn anghywir. Peidiwch â dibynnu arnynt ar gyfer alergeddau nac argyfyngau meddygol.
+Gwirio’r ystyr ({1})
+Wedi’i gyfieithu’n ôl ({1})
+Os nad dyna oedd eich ystyr, rhowch gynnig ar ei ddweud yn symlach.
+Doedd dim modd gwirio’r cyfieithiad.
+Gwrando ({1})
+Stopio
+Lawrlwytho’r llais ({1})
+Nid yw’r llais hwn ar y ffôn eto: {1}.
+I ddarllen yn uchel, mae angen ap lleferydd Google, sydd am ddim yn y Play Store.
+{1}: dim llais eto. Dangoswch y testun ar y sgrin yn lle hynny.
+{1}: gall yr ap am ddim eSpeak NG ddarllen yr iaith hon yn uchel. Mae'n swnio fel robot ac yn derbyn dim ond y testun mae'n ei ddarllen. Mae eich lleisiau eraill yn aros yr un fath.
+Cael eSpeak NG
+Defnyddio eSpeak NG
+Agorwch eSpeak NG unwaith i orffen ei osod
+Llais robotig
+Testun yn unig
+Mae sain y cyfryngau wedi’i diffodd. Codwch hi i glywed y cyfieithiad.
+Doedd dim modd darllen y cyfieithiad yn uchel. Dangoswch y testun ar y sgrin yn lle hynny.
+Dewis llais
+Tapiwch lais i’w glywed.
+Llais {1}
+Rydych chi all-lein. Cysylltwch â’r rhyngrwyd i lawrlwytho’r llais hwn: {1}.
+Nid yw’r llais hwn ar y ffôn eto: {1}. Gallwch ei lawrlwytho i’w ddefnyddio all-lein neu ddefnyddio llais ar-lein.
+Rydych chi all-lein. Cysylltwch â’r rhyngrwyd i lawrlwytho’r llais hwn neu ddefnyddio llais ar-lein: {1}.
+Dim ond pan fyddwch ar-lein y mae’r llais hwn ar gael: {1}.
+Dim ond pan fyddwch ar-lein y mae’r llais hwn ar gael: {1}. Rydych chi all-lein ar hyn o bryd.
+Yn gwirio pa leisiau sydd ar gael…
+Doedd dim modd gwirio a oes llais ar gyfer yr iaith hon: {1}.
+Yn lawrlwytho’r llais ({1})…
+Ni orffennodd y llais hwn lawrlwytho: {1}.
+Agor gosodiadau llais
+Gwrando ar-lein
+Gall lleferydd ar-lein anfon eich testun wedi’i gyfieithu at ddarparwr peiriant lleferydd eich ffôn. Nid oes angen hyn ar leisiau all-lein.
+Defnyddio lleisiau ar-lein
+Doedd dim modd cyrraedd y llais ar-lein. Rhowch gynnig arall arni.
+Eithriad: os ydych yn caniatáu lleisiau ar-lein, gall y testun wedi’i gyfieithu gael ei anfon at ddarparwr peiriant lleferydd eich ffôn pan fyddwch yn gwrando ar-lein.
+Lawrlwytho i gyfieithu: {1}
+{1} a {2}
+Wedi hynny mae’n gweithio heb y rhyngrwyd.
+Yn defnyddio tua {1}. Lle rhydd: {2}.
+Canslo’r lawrlwythiad
+Lawrlwytho
+Lawrlwytho gyda data symudol
+Rydych chi’n defnyddio data symudol. Cysylltwch â Wi-Fi i osgoi costau.
+Rydych chi all-lein. Cysylltwch â’r rhyngrwyd i lawrlwytho.
+Does dim digon o le rhydd. Mae angen tua {1} ar gyfer y lawrlwythiad.
+Yn lawrlwytho: {1}…
+Yn aros am gysylltiad â’r rhyngrwyd…
+Methodd y lawrlwythiad. Gwiriwch eich cysylltiad a cheisiwch eto.
+Mewnbwn llais
+Siarad ({1})
+Siarad yn lle teipio
+Pecyn llais: {1}%
+Yn gwirio’r pecyn llais…
+Yn gwrando… Tapiwch pan fyddwch wedi gorffen
+Yn ysgrifennu’r hyn a ddywedoch…
+Ni ddeallwyd dim. Ceisiwch eto’n nes at y ffôn.
+Ni weithiodd y mewnbwn llais. Ceisiwch eto, neu teipiwch y testun.
+I siarad, caniatewch y meicroffon i LingoHawk yng ngosodiadau Android. Gallwch deipio o hyd.
+Mae mewnbwn llais yn gwneud mwy o gamgymeriadau yn yr iaith hon: {1}. Gwiriwch y testun cyn ei ddefnyddio.
+Nid yw mewnbwn llais ar gael ar gyfer yr iaith hon: {1}. Gallwch deipio’r testun.
+Ni all y ffôn hwn ddefnyddio mewnbwn llais. Gallwch deipio’r testun.
+Siaradwch yn lle teipio. Mae hyn yn ddewisol: mae teipio a chyfieithu’n gweithio hebddo.
+Un pecyn llais ar gyfer yr holl ieithoedd Ewropeaidd hyn ({1}): {2}.
+Lawrlwythiad: {1} MB. Mae’n aros ar y ffôn hwn.
+Mae angen tua {1} o le rhydd. Ar gael: {2}.
+Lawrlwytho’r pecyn llais
+Yn lawrlwytho: {1} o {2} MB
+Yn aros am gysylltiad: {1} o {2} MB
+Gallwch adael yr ap. Bydd y lawrlwythiad yn parhau.
+Yn gwirio’r pecyn llais…
+Mae’r pecyn llais wedi’i osod ac yn gweithio heb y rhyngrwyd. Mae’n defnyddio {1} MB.
+Tynnu’r pecyn llais
+Tynnu’r pecyn llais?
+Doedd dim digon o le rhydd i osod y pecyn llais.
+Doedd dim modd gosod y pecyn llais. Lawrlwythwch ef eto.
+Mae eich lleferydd yn cael ei droi’n destun ar y ffôn hwn. Nid yw recordiadau byth yn cael eu cadw na’u hanfon. Mae’r pecyn yn cael ei lawrlwytho o Hugging Face.
+Mae’n ymddangos eich bod yma: {1}. Cyfieithu i: {2}?
+Defnyddio {1}
+Nid nawr
+Mae’n ymddangos eich bod yma: {1}. Rydych eisoes yn defnyddio’r iaith hon: {2}.
+Mae’n ymddangos eich bod yma: {1}. Nid oes gan yr ap iaith i’w hawgrymu, felly dewiswch un eich hun.
+Awgrymu’r iaith leol
+Yn canfod ym mha wlad yr ydych
+Defnyddio eich lleoliad bras?
+Nid yw’r rhwydwaith symudol yn dweud ym mha wlad yr ydych. Gall yr ap chwilio am eich lleoliad bras unwaith, nawr. Mae angen y rhyngrwyd ar gyfer hyn, ac anfonir safle wedi’i dalgrynnu (tua 10 km) at Google i ganfod y wlad. Nid oes dim yn cael ei gadw na’i olrhain.
+Defnyddio’r lleoliad unwaith
+Yn canfod eich gwlad…
+Mae lleoliad wedi’i ddiffodd ar y ffôn hwn. Trowch ef ymlaen, neu dewiswch yr iaith eich hun.
+Doedd dim modd canfod eich gwlad. Gwiriwch eich cysylltiad â’r rhyngrwyd, neu dewiswch yr iaith eich hun.
+I ryddhau lle, tynnodd yr ap ieithoedd na ddefnyddiwyd ers 30 diwrnod: {1}. Gallwch eu lawrlwytho eto unrhyw bryd.
+Iawn
+Paratoi: {1}
+Yn barod heb y rhyngrwyd: {1}
+Cyfieithu
+Darllen yn uchel
+Ar y ffôn hwn
+Ddim ar y ffôn hwn eto
+Dewisol. Tapiwch i’w gael
+Ddim ar gael: {1}
+Tynnu ieithoedd nas defnyddir
+Ar ôl 30 diwrnod heb eu defnyddio. Cedwir eich ieithoedd presennol, a rhai a lawrlwythwyd ond nas defnyddiwyd eto.
+Ynghylch LingoHawk
+Preifatrwydd a thrwyddedau
+Fersiwn {1}
+Cyfieithydd all-lein i deithwyr. Meddalwedd rydd yw LingoHawk o dan y GNU General Public License, fersiwn 3, ac nid oes unrhyw warant.
+Preifatrwydd
+Mae’r hyn rydych yn ei deipio neu ei ddweud yn aros ar y ffôn hwn ac nid yw’n cael ei gadw. Mae’r ap yn cofio eich dwy iaith, y diwrnod diwethaf y defnyddiwyd pob iaith, a’r wlad ddiwethaf y gofynnodd ichi amdani. Nid oes cyfrif na hysbysebion.
+Trwyddedau
+Yn ôl
+Chwilio am ieithoedd
+Ar gael i’w lawrlwytho
+Mae pob iaith yn gweithio i’r ddau gyfeiriad gyda phob iaith arall ar y ffôn hwn.
+Tua {1}
+Wedi’i chynnwys
+Yn lawrlwytho…
+Methodd y lawrlwythiad
+Tynnu: {1}
+Tynnu {1}?
+Gallwch ei lawrlwytho eto’n nes ymlaen. Bydd angen y rhyngrwyd.
+Tynnu
+Canslo
+Lle rhydd ar y ffôn: {1}
+Mae testun yn cael ei gyfieithu ar y ffôn hwn gan Google ML Kit ac nid yw byth yn cael ei anfon at Google. Er hynny, mae ML Kit yn anfon data defnydd a diagnostig at Google: manylion y ddyfais a’r ap, ID gosod, pa ieithoedd sydd wedi’u lawrlwytho a’u cyfieithu, hyd testunau, amseroedd a gwallau.
+Ieithoedd a ddewiswyd: {1}

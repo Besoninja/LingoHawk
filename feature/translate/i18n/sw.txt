@@ -1,0 +1,146 @@
+Karibu LingoHawk
+Tafsiri unaposafiri, hata bila intaneti. Huhitaji akaunti.
+Ninazungumza
+Ninataka kutafsiri kwenda
+Chagua lugha
+Endelea
+Lugha za nje ya mtandao
+Lugha ya chanzo: {1}. Badilisha lugha
+Lugha lengwa: {1}. Badilisha lugha
+Badilishana lugha
+Tafsiri kutoka
+Tafsiri kwenda
+Andika hapa ({1})
+Futa maandishi
+Inatafsiri…
+Maandishi haya hayakuweza kutafsiriwa.
+Jaribu tena
+Asili ({1})
+Tafsiri ya mashine ({1})
+Nakili tafsiri
+Tafsiri zinaweza kuwa na makosa. Usizitegemee kwa mizio au dharura za kiafya.
+Hakiki maana ({1})
+Imetafsiriwa kurudi ({1})
+Ikiwa hukumaanisha hivi, jaribu kusema kwa njia rahisi zaidi.
+Tafsiri haikuweza kuhakikiwa.
+Cheza ({1})
+Simamisha
+Pakua sauti ({1})
+Sauti hii bado haipo kwenye simu: {1}.
+Ili kusoma kwa sauti, unahitaji programu ya matamshi ya Google isiyolipishwa kutoka Play Store.
+{1}: bado hakuna sauti. Onyesha maandishi kwenye skrini badala yake.
+{1}: programu ya bure eSpeak NG inaweza kusoma lugha hii kwa sauti. Inasikika kama roboti na hupokea maandishi inayosoma tu. Sauti zako nyingine hazibadiliki.
+Pata eSpeak NG
+Tumia eSpeak NG
+Fungua eSpeak NG mara moja ili kukamilisha usanidi
+Sauti ya roboti
+Maandishi tu
+Sauti ya maudhui imezimwa. Iongeze ili usikie tafsiri.
+Tafsiri haikuweza kusomwa kwa sauti. Onyesha maandishi kwenye skrini badala yake.
+Chagua sauti
+Gusa sauti ili uisikie.
+Sauti {1}
+Uko nje ya mtandao. Unganisha intaneti ili upakue sauti hii: {1}.
+Sauti hii bado haipo kwenye simu: {1}. Unaweza kuipakua ili uitumie nje ya mtandao au utumie sauti ya mtandaoni.
+Uko nje ya mtandao. Unganisha intaneti ili upakue sauti hii au utumie sauti ya mtandaoni: {1}.
+Sauti hii inapatikana tu ukiwa mtandaoni: {1}.
+Sauti hii inapatikana tu ukiwa mtandaoni: {1}. Kwa sasa uko nje ya mtandao.
+Inakagua sauti zinazopatikana…
+Haikuwezekana kukagua kama kuna sauti ya lugha hii: {1}.
+Inapakua sauti ({1})…
+Sauti hii haikumaliza kupakuliwa: {1}.
+Fungua mipangilio ya sauti
+Sikiliza mtandaoni
+Matamshi ya mtandaoni yanaweza kutuma maandishi yako yaliyotafsiriwa kwa mtoa huduma wa mfumo wa matamshi wa simu yako. Sauti za nje ya mtandao hazihitaji hili.
+Tumia sauti za mtandaoni
+Sauti ya mtandaoni haikupatikana. Jaribu tena.
+Isipokuwa: ukiruhusu sauti za mtandaoni, maandishi yaliyotafsiriwa yanaweza kutumwa kwa mtoa huduma wa mfumo wa matamshi wa simu yako unapoyasikiliza mtandaoni.
+Pakua ili utafsiri: {1}
+{1} na {2}
+Baada ya hapo inafanya kazi bila intaneti.
+Inatumia takriban {1}. Nafasi iliyo wazi: {2}.
+Ghairi upakuaji
+Pakua
+Pakua kwa data ya simu
+Unatumia data ya simu. Unganisha kwenye Wi-Fi ili kuepuka gharama.
+Huna mtandao. Unganisha kwenye intaneti ili upakue.
+Hakuna nafasi ya kutosha. Upakuaji unahitaji takriban {1}.
+Inapakua: {1}…
+Inasubiri muunganisho wa intaneti…
+Upakuaji umeshindwa. Angalia muunganisho wako na ujaribu tena.
+Kuingiza kwa sauti
+Zungumza ({1})
+Zungumza badala ya kuandika
+Kifurushi cha sauti: {1}%
+Inakagua kifurushi cha sauti…
+Inasikiliza… Gusa ukimaliza
+Inaandika ulichosema…
+Hakuna kilichoeleweka. Jaribu tena karibu zaidi na simu.
+Kuingiza kwa sauti hakukufanya kazi. Jaribu tena, au andika maandishi.
+Ili kuzungumza, ruhusu LingoHawk itumie maikrofoni katika mipangilio ya Android. Bado unaweza kuandika.
+Kuingiza kwa sauti hukosea zaidi katika lugha hii: {1}. Kagua maandishi kabla ya kuyatumia.
+Kuingiza kwa sauti hakupatikani kwa lugha hii: {1}. Unaweza kuandika maandishi.
+Simu hii haiwezi kutumia kuingiza kwa sauti. Unaweza kuandika maandishi.
+Zungumza badala ya kuandika. Hii ni hiari: kuandika na kutafsiri hufanya kazi bila hiyo.
+Kifurushi kimoja cha sauti kwa lugha hizi zote za Ulaya ({1}): {2}.
+Upakuaji: MB {1}. Kinabaki kwenye simu hii.
+Inahitaji takriban {1} ya nafasi iliyo wazi. Inapatikana: {2}.
+Pakua kifurushi cha sauti
+Inapakua: MB {1} kati ya {2}
+Inasubiri muunganisho: MB {1} kati ya {2}
+Unaweza kutoka kwenye programu. Upakuaji utaendelea.
+Inakagua kifurushi cha sauti…
+Kifurushi cha sauti kimesakinishwa na kinafanya kazi bila intaneti. Kinatumia MB {1}.
+Ondoa kifurushi cha sauti
+Ungependa kuondoa kifurushi cha sauti?
+Hakukuwa na nafasi ya kutosha kusakinisha kifurushi cha sauti.
+Kifurushi cha sauti hakikuweza kusakinishwa. Kipakue tena.
+Usemi wako hubadilishwa kuwa maandishi kwenye simu hii. Rekodi hazihifadhiwi wala kutumwa kamwe. Kifurushi hupakuliwa kutoka Hugging Face.
+Inaonekana uko hapa: {1}. Tafsiri kwenda: {2}?
+Tumia {1}
+Si sasa
+Inaonekana uko hapa: {1}. Tayari unatumia lugha hii: {2}.
+Inaonekana uko hapa: {1}. Programu haina lugha ya kupendekeza, kwa hivyo tafadhali chagua mwenyewe.
+Pendekeza lugha ya hapa
+Hutambua uko nchi gani
+Ungependa kutumia mahali ulipo kwa makadirio?
+Mtandao wa simu hausemi uko nchi gani. Programu inaweza kutafuta mahali ulipo kwa makadirio mara moja, sasa. Hii inahitaji intaneti na hutuma mahali palipokadiriwa (takriban kilomita 10) kwa Google ili kupata nchi. Hakuna kinachohifadhiwa wala kufuatiliwa.
+Tumia mahali mara moja
+Inatafuta nchi yako…
+Mahali pamezimwa kwenye simu hii. Pawashe, au chagua lugha mwenyewe.
+Nchi yako haikupatikana. Angalia muunganisho wa intaneti, au chagua lugha mwenyewe.
+Ili kupata nafasi, programu imeondoa lugha ambazo hazijatumika kwa siku 30: {1}. Unaweza kuzipakua tena wakati wowote.
+Sawa
+Maandalizi: {1}
+Tayari bila intaneti: {1}
+Tafsiri
+Kusoma kwa sauti
+Kwenye simu hii
+Bado haipo kwenye simu hii
+Hiari. Gusa ili uipate
+Haipatikani: {1}
+Ondoa lugha zisizotumika
+Baada ya siku 30 bila kutumika. Lugha zako za sasa, na zilizopakuliwa ambazo bado hujazitumia, hubaki.
+Kuhusu LingoHawk
+Faragha na leseni
+Toleo {1}
+Mtafsiri wa nje ya mtandao kwa wasafiri. LingoHawk ni programu huru chini ya GNU General Public License, toleo la 3, na haina dhamana yoyote.
+Faragha
+Unachoandika au kusema kinabaki kwenye simu hii na hakihifadhiwi. Programu hukumbuka lugha zako mbili, siku ya mwisho kila lugha ilipotumika, na nchi ya mwisho iliyokuuliza. Hakuna akaunti wala matangazo.
+Leseni
+Rudi
+Tafuta lugha
+Zinazopatikana kupakuliwa
+Kila lugha hufanya kazi pande zote mbili na lugha nyingine zote kwenye simu hii.
+Takriban {1}
+Imejumuishwa
+Inapakua…
+Upakuaji umeshindwa
+Ondoa: {1}
+Ungependa kuondoa {1}?
+Unaweza kuipakua tena baadaye. Hii inahitaji intaneti.
+Ondoa
+Ghairi
+Nafasi iliyo wazi kwenye simu: {1}
+Maandishi hutafsiriwa kwenye simu hii na Google ML Kit na hayatumwi kwa Google kamwe. Hata hivyo, ML Kit hutuma data ya matumizi na uchunguzi kwa Google: maelezo ya kifaa na programu, kitambulisho cha usakinishaji, lugha zilizopakuliwa na kutafsiriwa, urefu wa maandishi, nyakati na hitilafu.
+Lugha zilizochaguliwa: {1}

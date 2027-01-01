@@ -1,0 +1,146 @@
+Bienvenue sur LingoHawk
+Traduisez en voyage, même sans Internet. Aucun compte nécessaire.
+Je parle
+Je veux traduire en
+Choisir une langue
+Continuer
+Langues hors ligne
+Langue de départ : {1}. Changer de langue
+Langue d’arrivée : {1}. Changer de langue
+Inverser les langues
+Traduire depuis
+Traduire vers
+Saisir du texte ({1})
+Effacer le texte
+Traduction en cours…
+Ce texte n’a pas pu être traduit.
+Réessayer
+Original ({1})
+Traduction automatique ({1})
+Copier la traduction
+Les traductions peuvent être fausses. Ne vous y fiez pas pour les allergies ou les urgences médicales.
+Vérifier le sens ({1})
+Retraduit ({1})
+Si ce n’est pas ce que vous vouliez dire, essayez de le dire plus simplement.
+La traduction n’a pas pu être vérifiée.
+Écouter ({1})
+Arrêter
+Télécharger la voix ({1})
+Cette voix n’est pas encore sur le téléphone : {1}.
+La lecture à voix haute nécessite l’application vocale gratuite de Google, disponible sur le Play Store.
+{1} : pas encore de voix. Montrez plutôt le texte à l’écran.
+{1} : l'application gratuite eSpeak NG peut lire cette langue à voix haute. Sa voix est robotique et elle ne reçoit que le texte qu'elle lit. Vos autres voix ne changent pas.
+Obtenir eSpeak NG
+Utiliser eSpeak NG
+Ouvrez eSpeak NG une fois pour terminer la configuration
+Voix robotique
+Texte uniquement
+Le volume multimédia est coupé. Augmentez-le pour entendre la traduction.
+La traduction n’a pas pu être lue à voix haute. Montrez plutôt le texte à l’écran.
+Choisir une voix
+Touchez une voix pour l’écouter.
+Voix {1}
+Vous êtes hors ligne. Connectez-vous à Internet pour télécharger cette voix : {1}.
+Cette voix n’est pas encore sur le téléphone : {1}. Vous pouvez la télécharger pour l’utiliser hors ligne ou utiliser une voix en ligne.
+Vous êtes hors ligne. Connectez-vous à Internet pour télécharger cette voix ou utiliser une voix en ligne : {1}.
+Cette voix n’est disponible que lorsque vous êtes en ligne : {1}.
+Cette voix n’est disponible que lorsque vous êtes en ligne : {1}. Vous êtes actuellement hors ligne.
+Vérification des voix disponibles…
+Impossible de vérifier s’il existe une voix pour cette langue : {1}.
+Téléchargement de la voix ({1})…
+Le téléchargement de cette voix n’est pas terminé : {1}.
+Ouvrir les paramètres vocaux
+Écouter en ligne
+La lecture en ligne peut envoyer votre texte traduit au fournisseur du moteur vocal de votre téléphone. Les voix hors ligne n’en ont pas besoin.
+Utiliser les voix en ligne
+La voix en ligne n’a pas pu être jointe. Réessayez.
+Exception : si vous autorisez les voix en ligne, le texte traduit peut être envoyé au fournisseur du moteur vocal de votre téléphone lorsque vous l’écoutez en ligne.
+À télécharger pour traduire : {1}
+{1} et {2}
+Ensuite, tout fonctionne sans Internet.
+Occupe environ {1}. Espace libre : {2}.
+Annuler le téléchargement
+Télécharger
+Télécharger avec les données mobiles
+Vous utilisez les données mobiles. Connectez-vous au Wi-Fi pour éviter des frais.
+Vous êtes hors ligne. Connectez-vous à Internet pour télécharger.
+Espace de stockage insuffisant. Le téléchargement nécessite environ {1} d’espace libre.
+Téléchargement : {1}…
+En attente d’une connexion Internet…
+Le téléchargement a échoué. Vérifiez votre connexion et réessayez.
+Saisie vocale
+Parler ({1})
+Parler au lieu d’écrire
+Pack vocal : {1} %
+Vérification du pack vocal…
+J’écoute… Touchez quand vous avez fini
+Transcription de vos paroles…
+Rien n’a été compris. Réessayez plus près du téléphone.
+La saisie vocale n’a pas fonctionné. Réessayez ou écrivez le texte.
+Pour parler, autorisez le micro pour LingoHawk dans les paramètres d’Android. Vous pouvez toujours écrire.
+La saisie vocale fait plus d’erreurs dans cette langue : {1}. Vérifiez le texte avant de l’utiliser.
+La saisie vocale n’existe pas pour cette langue : {1}. Vous pouvez écrire à la place.
+Ce téléphone ne prend pas en charge la saisie vocale. Vous pouvez écrire à la place.
+Parlez au lieu d’écrire. C’est facultatif : écrire et traduire fonctionnent sans.
+Un seul pack vocal pour toutes ces langues européennes ({1}) : {2}.
+Téléchargement : {1} Mo. Il reste sur ce téléphone.
+Nécessite environ {1} d’espace libre. Disponible : {2}.
+Télécharger le pack vocal
+Téléchargement : {1} sur {2} Mo
+En attente de connexion : {1} sur {2} Mo
+Vous pouvez quitter l’application. Le téléchargement continue.
+Vérification du pack vocal…
+Le pack vocal est installé et fonctionne sans Internet. Il occupe {1} Mo.
+Supprimer le pack vocal
+Supprimer le pack vocal ?
+Il n’y avait pas assez d’espace libre pour installer le pack vocal.
+Le pack vocal n’a pas pu être installé. Téléchargez-le de nouveau.
+Vos paroles sont converties en texte sur ce téléphone. Les enregistrements ne sont jamais conservés ni envoyés. Le pack est téléchargé depuis Hugging Face.
+Vous semblez être ici : {1}. Traduire vers : {2} ?
+Utiliser : {1}
+Pas maintenant
+Vous semblez être ici : {1}. Vous utilisez déjà cette langue : {2}.
+Vous semblez être ici : {1}. L’application n’a pas de langue à proposer, veuillez en choisir une vous-même.
+Proposer la langue d’ici
+Détermine dans quel pays vous êtes
+Utiliser votre position approximative ?
+Le réseau mobile n’indique pas dans quel pays vous êtes. L’application peut chercher votre position approximative une seule fois, maintenant. Cela nécessite Internet et envoie une position arrondie (environ 10 km) à Google pour trouver le pays. Rien n’est conservé ni suivi.
+Utiliser la position une fois
+Recherche de votre pays…
+La localisation est désactivée sur ce téléphone. Activez-la ou choisissez la langue vous-même.
+Votre pays n’a pas pu être trouvé. Vérifiez votre connexion Internet ou choisissez la langue vous-même.
+Pour libérer de l’espace, l’application a supprimé des langues inutilisées depuis 30 jours : {1}. Vous pouvez les télécharger de nouveau à tout moment.
+OK
+À préparer : {1}
+Prêt sans Internet : {1}
+Traduction
+Lecture à voix haute
+Sur ce téléphone
+Pas encore sur ce téléphone
+Facultatif. Touchez pour l’obtenir
+Non disponible : {1}
+Supprimer les langues inutilisées
+Après 30 jours sans utilisation. Vos langues actuelles et celles téléchargées mais jamais utilisées sont conservées.
+À propos de LingoHawk
+Confidentialité et licences
+Version {1}
+Un traducteur hors ligne pour les voyageurs. LingoHawk est un logiciel libre sous licence publique générale GNU, version 3, fourni sans aucune garantie.
+Confidentialité
+Ce que vous écrivez ou dites reste sur ce téléphone et n’est pas enregistré. L’application garde vos deux langues, le jour de la dernière utilisation de chaque langue et le dernier pays pour lequel elle vous a posé la question. Il n’y a ni compte ni publicité.
+Licences
+Retour
+Rechercher une langue
+Disponibles au téléchargement
+Chaque langue fonctionne dans les deux sens avec toutes les autres langues de ce téléphone.
+Environ {1}
+Incluse
+Téléchargement…
+Échec du téléchargement
+Supprimer : {1}
+Supprimer : {1} ?
+Vous pourrez la télécharger de nouveau plus tard. Cela nécessite Internet.
+Supprimer
+Annuler
+{1} libres sur ce téléphone
+Le texte est traduit sur ce téléphone par Google ML Kit et n’est jamais envoyé à Google. ML Kit envoie toutefois à Google des données d’utilisation et de diagnostic : informations sur l’appareil et l’application, identifiant d’installation, langues téléchargées et traduites, longueur des textes, durées et erreurs.
+Langues sélectionnées : {1}

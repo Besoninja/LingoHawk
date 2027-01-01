@@ -1,0 +1,146 @@
+Merħba f’LingoHawk
+Ittraduċi waqt li tivvjaġġa, anke mingħajr internet. M’hemmx bżonn kont.
+Nitkellem
+Irrid nittraduċi għal
+Agħżel lingwa
+Kompli
+Lingwi offline
+Lingwa oriġinali: {1}. Ibdel il-lingwa
+Lingwa mixtieqa: {1}. Ibdel il-lingwa
+Aqleb il-lingwi
+Ittraduċi minn
+Ittraduċi għal
+Ikteb hawn ({1})
+Ħassar it-test
+Qed jiġi tradott…
+Dan it-test ma setax jiġi tradott.
+Erġa’ pprova
+Oriġinal ({1})
+Traduzzjoni awtomatika ({1})
+Ikkopja t-traduzzjoni
+It-traduzzjonijiet jistgħu jkunu żbaljati. Tistrieħx fuqhom għal allerġiji jew emerġenzi mediċi.
+Iċċekkja t-tifsira ({1})
+Tradott lura ({1})
+Jekk ma kontx qed tfisser dan, ipprova għidha b’mod aktar sempliċi.
+It-traduzzjoni ma setgħetx tiġi ċċekkjata.
+Isma’ ({1})
+Waqqaf
+Niżżel il-vuċi ({1})
+Din il-vuċi għadha mhix fuq it-telefown: {1}.
+Biex taqra b’leħen għoli hemm bżonn l-app tat-taħdit ta’ Google, li hija b’xejn fil-Play Store.
+{1}: għad m'hemmx vuċi. Uri t-test fuq l-iskrin minflok.
+{1}: l-app b'xejn eSpeak NG tista' taqra din il-lingwa b'leħen għoli. Tinstema' qisha robot u tirċievi biss it-test li taqra. Il-vuċijiet l-oħra tiegħek jibqgħu l-istess.
+Ikseb eSpeak NG
+Uża eSpeak NG
+Iftaħ eSpeak NG darba biex tlesti l-issettjar
+Vuċi ta' robot
+Test biss
+Il-volum tal-midja huwa mitfi. Għollih biex tisma’ t-traduzzjoni.
+It-traduzzjoni ma setgħetx tinqara b’leħen għoli. Uri t-test fuq l-iskrin minflok.
+Agħżel vuċi
+Taptap fuq vuċi biex tismagħha.
+Vuċi {1}
+Int offline. Qabbad mal-internet biex tniżżel din il-vuċi: {1}.
+Din il-vuċi għadha mhix fuq it-telefown: {1}. Tista’ tniżżilha biex tużaha offline jew tuża vuċi online.
+Int offline. Qabbad mal-internet biex tniżżel din il-vuċi jew tuża vuċi online: {1}.
+Din il-vuċi hija disponibbli biss meta tkun online: {1}.
+Din il-vuċi hija disponibbli biss meta tkun online: {1}. Bħalissa int offline.
+Qed niċċekkjaw liema vuċijiet hemm…
+Ma stajniex niċċekkjaw jekk hemmx vuċi għal din il-lingwa: {1}.
+Qed titniżżel il-vuċi ({1})…
+It-tniżżil ta’ din il-vuċi ma tlestiex: {1}.
+Iftaħ is-settings tal-vuċi
+Isma’ online
+It-taħdit online jista’ jibgħat it-test tradott tiegħek lill-fornitur tal-magna tat-taħdit tat-telefown. Il-vuċijiet offline m’għandhomx bżonn dan.
+Uża vuċijiet online
+Ma stajniex nilħqu l-vuċi online. Erġa’ pprova.
+Eċċezzjoni: jekk tippermetti vuċijiet online, it-test tradott jista’ jintbagħat lill-fornitur tal-magna tat-taħdit tat-telefown meta tismgħu online.
+Niżżel biex tittraduċi: {1}
+{1} u {2}
+Wara jaħdem mingħajr internet.
+Juża madwar {1}. Spazju liberu: {2}.
+Ikkanċella t-tniżżil
+Niżżel
+Niżżel bid-data mobbli
+Qed tuża d-data mobbli. Aqbad ma’ Wi-Fi biex tevita l-ispejjeż.
+Int offline. Aqbad mal-internet biex tniżżel.
+M’hemmx biżżejjed spazju liberu. It-tniżżil jeħtieġ madwar {1}.
+Qed jitniżżel: {1}…
+Qed nistennew konnessjoni mal-internet…
+It-tniżżil falla. Iċċekkja l-konnessjoni u erġa’ pprova.
+Input bil-vuċi
+Tkellem ({1})
+Tkellem minflok tikteb
+Pakkett tal-vuċi: {1}%
+Il-pakkett tal-vuċi qed jiġi ċċekkjat…
+Qed nisma’… Tektek meta tlesti
+Qed tinkiteb it-taħdita tiegħek…
+Ma nftiehem xejn. Erġa’ pprova eqreb lejn it-telefown.
+L-input bil-vuċi ma ħadimx. Erġa’ pprova, jew ikteb it-test.
+Biex titkellem, ippermetti l-mikrofonu għal LingoHawk fis-settings ta’ Android. Xorta tista’ tikteb.
+L-input bil-vuċi jagħmel aktar żbalji f’din il-lingwa: {1}. Iċċekkja t-test qabel tużah.
+M’hemmx input bil-vuċi għal din il-lingwa: {1}. Tista’ tikteb it-test.
+Dan it-telefown ma jaħdimx bl-input bil-vuċi. Tista’ tikteb it-test.
+Tkellem minflok tikteb. Dan mhux obbligatorju: il-kitba u t-traduzzjoni jaħdmu mingħajru.
+Pakkett wieħed tal-vuċi għal dawn il-lingwi Ewropej kollha ({1}): {2}.
+Tniżżil: {1} MB. Jibqa’ fuq dan it-telefown.
+Jeħtieġ madwar {1} ta’ spazju liberu. Disponibbli: {2}.
+Niżżel il-pakkett tal-vuċi
+Qed jitniżżel: {1} minn {2} MB
+Qed nistennew konnessjoni: {1} minn {2} MB
+Tista’ toħroġ mill-app. It-tniżżil ikompli.
+Il-pakkett tal-vuċi qed jiġi ċċekkjat…
+Il-pakkett tal-vuċi huwa installat u jaħdem mingħajr internet. Juża {1} MB.
+Neħħi l-pakkett tal-vuċi
+Tneħħi l-pakkett tal-vuċi?
+Ma kienx hemm biżżejjed spazju liberu biex jiġi installat il-pakkett tal-vuċi.
+Il-pakkett tal-vuċi ma setax jiġi installat. Erġa’ niżżlu.
+It-taħdita tiegħek tinbidel f’test fuq dan it-telefown. Ir-reġistrazzjonijiet qatt ma jinħażnu jew jintbagħtu. Il-pakkett jitniżżel minn Hugging Face.
+Jidher li qiegħed hawn: {1}. Tittraduċi għal: {2}?
+Uża: {1}
+Mhux issa
+Jidher li qiegħed hawn: {1}. Diġà tuża din il-lingwa: {2}.
+Jidher li qiegħed hawn: {1}. L-app m’għandhiex lingwa x’tissuġġerixxi, għalhekk agħżel waħda int.
+Issuġġerixxi l-lingwa ta’ hawn
+Isib f’liema pajjiż tinsab
+Tuża l-post approssimattiv tiegħek?
+In-netwerk mobbli ma jgħidx f’liema pajjiż tinsab. L-app tista’ tfittex il-post approssimattiv tiegħek darba waħda, issa. Għal dan hemm bżonn l-internet, u pożizzjoni arrotondata (madwar 10 km) tintbagħat lil Google biex jinstab il-pajjiż. Xejn ma jinħażen jew jiġi traċċat.
+Uża l-post darba
+Qed infittxu pajjiżek…
+Il-post huwa mitfi fuq dan it-telefown. Ixegħlu, jew agħżel il-lingwa int.
+Pajjiżek ma nstabx. Iċċekkja l-konnessjoni mal-internet, jew agħżel il-lingwa int.
+Biex teħles l-ispazju, l-app neħħiet lingwi li ma ntużawx għal 30 jum: {1}. Tista’ terġa’ tniżżilhom meta trid.
+OK
+Tħejjija: {1}
+Lest mingħajr internet: {1}
+Traduzzjoni
+Qari b’leħen għoli
+Fuq dan it-telefown
+Għadu mhux fuq dan it-telefown
+Mhux obbligatorju. Tektek biex iġġibu
+Mhux disponibbli: {1}
+Neħħi l-lingwi mhux użati
+Wara 30 jum mingħajr użu. Il-lingwi attwali tiegħek u dawk imniżżla iżda li għadek ma użajtx jinżammu.
+Dwar LingoHawk
+Privatezza u liċenzji
+Verżjoni {1}
+Traduttur offline għall-vjaġġaturi. LingoHawk huwa softwer liberu taħt il-GNU General Public License, verżjoni 3, u jiġi mingħajr ebda garanzija.
+Privatezza
+Dak li tikteb jew tgħid jibqa’ fuq dan it-telefown u ma jinħażinx. L-app tiftakar iż-żewġ lingwi tiegħek, l-aħħar jum li ntużat kull lingwa, u l-aħħar pajjiż li staqsietek dwaru. M’hemmx kont u m’hemmx reklami.
+Liċenzji
+Lura
+Fittex lingwi
+Disponibbli biex jitniżżlu
+Kull lingwa taħdem fiż-żewġ direzzjonijiet mal-lingwi l-oħra kollha fuq dan it-telefown.
+Madwar {1}
+Inkluża
+Qed jitniżżel…
+It-tniżżil falla
+Neħħi: {1}
+Tneħħi: {1}?
+Tista’ terġa’ tniżżilha aktar tard. Ikollok bżonn l-internet.
+Neħħi
+Ikkanċella
+Spazju liberu fuq it-telefown: {1}
+It-test jiġi tradott fuq dan it-telefown minn Google ML Kit u qatt ma jintbagħat lil Google. Madankollu, ML Kit jibgħat lil Google data dwar l-użu u d-dijanjostika: dettalji tal-apparat u tal-app, ID tal-installazzjoni, liema lingwi tniżżlu u ġew tradotti, it-tul tat-testi, il-ħinijiet u l-iżbalji.
+Lingwi magħżula: {1}

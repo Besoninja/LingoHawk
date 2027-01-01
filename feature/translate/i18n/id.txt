@@ -1,0 +1,146 @@
+Selamat datang di LingoHawk
+Terjemahkan saat bepergian, bahkan tanpa internet. Tidak perlu akun.
+Saya berbicara
+Saya ingin menerjemahkan ke
+Pilih bahasa
+Lanjutkan
+Bahasa offline
+Bahasa asal: {1}. Ubah bahasa
+Bahasa tujuan: {1}. Ubah bahasa
+Tukar bahasa
+Terjemahkan dari
+Terjemahkan ke
+Ketik di sini ({1})
+Hapus teks
+Menerjemahkan…
+Teks ini tidak dapat diterjemahkan.
+Coba lagi
+Asli ({1})
+Terjemahan mesin ({1})
+Salin terjemahan
+Terjemahan bisa salah. Jangan mengandalkannya untuk alergi atau keadaan darurat medis.
+Periksa artinya ({1})
+Diterjemahkan kembali ({1})
+Jika bukan ini maksud Anda, coba katakan dengan lebih sederhana.
+Terjemahan tidak dapat diperiksa.
+Putar ({1})
+Berhenti
+Unduh suara ({1})
+Suara ini belum ada di ponsel: {1}.
+Untuk membacakan teks, diperlukan aplikasi ucapan gratis dari Google di Play Store.
+{1}: belum ada suara. Tunjukkan teks di layar.
+{1}: aplikasi gratis eSpeak NG dapat membacakan bahasa ini. Suaranya seperti robot dan hanya menerima teks yang dibacanya. Suara Anda yang lain tetap sama.
+Dapatkan eSpeak NG
+Gunakan eSpeak NG
+Buka eSpeak NG sekali untuk menyelesaikan penyiapan
+Suara robot
+Hanya teks
+Volume media mati. Naikkan untuk mendengar terjemahan.
+Terjemahan tidak dapat dibacakan. Tunjukkan teks di layar.
+Pilih suara
+Ketuk suara untuk mendengarnya.
+Suara {1}
+Anda sedang offline. Sambungkan ke internet untuk mengunduh suara ini: {1}.
+Suara ini belum ada di ponsel: {1}. Anda dapat mengunduhnya untuk dipakai offline atau memakai suara online.
+Anda sedang offline. Sambungkan ke internet untuk mengunduh suara ini atau memakai suara online: {1}.
+Suara ini hanya tersedia saat Anda online: {1}.
+Suara ini hanya tersedia saat Anda online: {1}. Saat ini Anda offline.
+Memeriksa suara yang tersedia…
+Tidak dapat memeriksa apakah ada suara untuk bahasa ini: {1}.
+Mengunduh suara ({1})…
+Suara ini belum selesai diunduh: {1}.
+Buka setelan suara
+Putar online
+Ucapan online mungkin mengirim teks terjemahan Anda ke penyedia mesin ucapan ponsel. Suara offline tidak memerlukannya.
+Gunakan suara online
+Suara online tidak dapat dihubungi. Coba lagi.
+Pengecualian: jika Anda mengizinkan suara online, teks terjemahan mungkin dikirim ke penyedia mesin ucapan ponsel saat Anda memutarnya online.
+Unduh untuk menerjemahkan: {1}
+{1} dan {2}
+Setelah itu berfungsi tanpa internet.
+Memakai sekitar {1}. Ruang kosong: {2}.
+Batalkan unduhan
+Unduh
+Unduh dengan data seluler
+Anda memakai data seluler. Sambungkan ke Wi-Fi untuk menghindari biaya.
+Anda sedang offline. Sambungkan ke internet untuk mengunduh.
+Ruang kosong tidak cukup. Unduhan memerlukan sekitar {1}.
+Mengunduh: {1}…
+Menunggu koneksi internet…
+Unduhan gagal. Periksa koneksi Anda dan coba lagi.
+Input suara
+Bicara ({1})
+Bicara, bukan mengetik
+Paket suara: {1}%
+Memeriksa paket suara…
+Mendengarkan… Ketuk jika selesai
+Menuliskan ucapan Anda…
+Tidak ada yang dapat dipahami. Coba lagi lebih dekat ke ponsel.
+Input suara tidak berhasil. Coba lagi, atau ketik teksnya.
+Untuk berbicara, izinkan mikrofon untuk LingoHawk di setelan Android. Anda tetap bisa mengetik.
+Input suara lebih sering salah dalam bahasa ini: {1}. Periksa teks sebelum memakainya.
+Input suara tidak tersedia untuk bahasa ini: {1}. Anda bisa mengetik teksnya.
+Ponsel ini tidak dapat menjalankan input suara. Anda bisa mengetik teksnya.
+Bicara, bukan mengetik. Ini opsional: mengetik dan menerjemahkan tetap berfungsi tanpanya.
+Satu paket suara untuk semua bahasa Eropa ini ({1}): {2}.
+Unduhan: {1} MB. Disimpan di ponsel ini.
+Memerlukan sekitar {1} ruang kosong. Tersedia: {2}.
+Unduh paket suara
+Mengunduh: {1} dari {2} MB
+Menunggu koneksi: {1} dari {2} MB
+Anda bisa keluar dari aplikasi. Unduhan tetap berjalan.
+Memeriksa paket suara…
+Paket suara sudah terpasang dan berfungsi tanpa internet. Memakai {1} MB.
+Hapus paket suara
+Hapus paket suara?
+Ruang kosong tidak cukup untuk memasang paket suara.
+Paket suara tidak dapat dipasang. Unduh lagi.
+Ucapan Anda diubah menjadi teks di ponsel ini. Rekaman tidak pernah disimpan atau dikirim. Paket diunduh dari Hugging Face.
+Sepertinya Anda berada di sini: {1}. Terjemahkan ke: {2}?
+Gunakan {1}
+Jangan sekarang
+Sepertinya Anda berada di sini: {1}. Anda sudah memakai bahasa ini: {2}.
+Sepertinya Anda berada di sini: {1}. Aplikasi tidak punya bahasa untuk disarankan, jadi silakan pilih sendiri.
+Sarankan bahasa di sini
+Mencari tahu Anda berada di negara mana
+Gunakan perkiraan lokasi Anda?
+Jaringan seluler tidak memberi tahu negara tempat Anda berada. Aplikasi dapat mencari perkiraan lokasi Anda satu kali, sekarang. Ini memerlukan internet dan mengirim posisi yang dibulatkan (sekitar 10 km) ke Google untuk menemukan negaranya. Tidak ada yang disimpan atau dilacak.
+Gunakan lokasi sekali
+Mencari negara Anda…
+Lokasi dimatikan di ponsel ini. Nyalakan, atau pilih sendiri bahasanya.
+Negara Anda tidak ditemukan. Periksa koneksi internet, atau pilih sendiri bahasanya.
+Untuk mengosongkan ruang, aplikasi menghapus bahasa yang tidak dipakai selama 30 hari: {1}. Anda bisa mengunduhnya lagi kapan saja.
+OK
+Persiapan: {1}
+Siap tanpa internet: {1}
+Terjemahan
+Membacakan
+Di ponsel ini
+Belum ada di ponsel ini
+Opsional. Ketuk untuk mendapatkannya
+Tidak tersedia: {1}
+Hapus bahasa yang tidak dipakai
+Setelah 30 hari tidak dipakai. Bahasa Anda saat ini, dan yang sudah diunduh tetapi belum dipakai, tetap disimpan.
+Tentang LingoHawk
+Privasi dan lisensi
+Versi {1}
+Penerjemah offline untuk pelancong. LingoHawk adalah perangkat lunak bebas di bawah GNU General Public License, versi 3, dan tanpa jaminan apa pun.
+Privasi
+Yang Anda ketik atau ucapkan tetap di ponsel ini dan tidak disimpan. Aplikasi mengingat dua bahasa Anda, hari terakhir setiap bahasa dipakai, dan negara terakhir yang ditanyakannya. Tidak ada akun dan tidak ada iklan.
+Lisensi
+Kembali
+Cari bahasa
+Tersedia untuk diunduh
+Setiap bahasa berfungsi dua arah dengan semua bahasa lain di ponsel ini.
+Sekitar {1}
+Sudah termasuk
+Mengunduh…
+Unduhan gagal
+Hapus: {1}
+Hapus {1}?
+Anda bisa mengunduhnya lagi nanti. Ini memerlukan internet.
+Hapus
+Batal
+Ruang kosong di ponsel: {1}
+Teks diterjemahkan di ponsel ini oleh Google ML Kit dan tidak pernah dikirim ke Google. Namun ML Kit mengirim data penggunaan dan diagnostik ke Google: detail perangkat dan aplikasi, ID pemasangan, bahasa yang diunduh dan diterjemahkan, panjang teks, waktu, dan kesalahan.
+Bahasa dipilih: {1}

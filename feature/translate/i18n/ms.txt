@@ -1,0 +1,146 @@
+Selamat datang ke LingoHawk
+Terjemah semasa mengembara, walaupun tanpa internet. Tiada akaun diperlukan.
+Saya bertutur
+Saya mahu terjemah ke
+Pilih bahasa
+Teruskan
+Bahasa luar talian
+Bahasa asal: {1}. Tukar bahasa
+Bahasa sasaran: {1}. Tukar bahasa
+Silih bahasa
+Terjemah daripada
+Terjemah ke
+Taip di sini ({1})
+Kosongkan teks
+Menterjemah…
+Teks ini tidak dapat diterjemah.
+Cuba lagi
+Asal ({1})
+Terjemahan mesin ({1})
+Salin terjemahan
+Terjemahan mungkin salah. Jangan bergantung padanya untuk alahan atau kecemasan perubatan.
+Semak maksud ({1})
+Diterjemah semula ({1})
+Jika ini bukan maksud anda, cuba sebut dengan lebih mudah.
+Terjemahan tidak dapat disemak.
+Main ({1})
+Berhenti
+Muat turun suara ({1})
+Suara ini belum ada pada telefon: {1}.
+Untuk membaca dengan kuat, aplikasi pertuturan percuma Google daripada Play Store diperlukan.
+{1}: belum ada suara. Tunjukkan teks pada skrin.
+{1}: aplikasi percuma eSpeak NG boleh membaca bahasa ini dengan kuat. Bunyinya seperti robot dan ia hanya menerima teks yang dibacanya. Suara anda yang lain kekal sama.
+Dapatkan eSpeak NG
+Gunakan eSpeak NG
+Buka eSpeak NG sekali untuk melengkapkan persediaan
+Suara robot
+Teks sahaja
+Kelantangan media dimatikan. Kuatkan untuk mendengar terjemahan.
+Terjemahan tidak dapat dibaca kuat. Tunjukkan teks pada skrin.
+Pilih suara
+Ketik suara untuk mendengarnya.
+Suara {1}
+Anda di luar talian. Sambung ke Internet untuk memuat turun suara ini: {1}.
+Suara ini belum ada pada telefon: {1}. Anda boleh memuat turunnya untuk kegunaan luar talian atau menggunakan suara dalam talian.
+Anda di luar talian. Sambung ke Internet untuk memuat turun suara ini atau menggunakan suara dalam talian: {1}.
+Suara ini hanya tersedia semasa anda dalam talian: {1}.
+Suara ini hanya tersedia semasa anda dalam talian: {1}. Anda di luar talian sekarang.
+Menyemak suara yang tersedia…
+Tidak dapat menyemak sama ada terdapat suara untuk bahasa ini: {1}.
+Memuat turun suara ({1})…
+Suara ini tidak selesai dimuat turun: {1}.
+Buka tetapan suara
+Main dalam talian
+Pertuturan dalam talian mungkin menghantar teks terjemahan anda kepada penyedia enjin pertuturan telefon anda. Suara luar talian tidak memerlukannya.
+Gunakan suara dalam talian
+Suara dalam talian tidak dapat dihubungi. Cuba lagi.
+Pengecualian: jika anda membenarkan suara dalam talian, teks terjemahan mungkin dihantar kepada penyedia enjin pertuturan telefon anda apabila anda memainkannya dalam talian.
+Muat turun untuk menterjemah: {1}
+{1} dan {2}
+Selepas itu ia berfungsi tanpa internet.
+Menggunakan kira-kira {1}. Ruang kosong: {2}.
+Batalkan muat turun
+Muat turun
+Muat turun dengan data mudah alih
+Anda menggunakan data mudah alih. Sambung ke Wi-Fi untuk mengelakkan caj.
+Anda di luar talian. Sambung ke internet untuk memuat turun.
+Ruang kosong tidak mencukupi. Muat turun memerlukan kira-kira {1}.
+Memuat turun: {1}…
+Menunggu sambungan internet…
+Muat turun gagal. Semak sambungan anda dan cuba lagi.
+Input suara
+Bercakap ({1})
+Bercakap dan bukannya menaip
+Pakej suara: {1}%
+Menyemak pakej suara…
+Mendengar… Ketik apabila selesai
+Menulis apa yang anda katakan…
+Tiada apa-apa yang difahami. Cuba lagi lebih dekat dengan telefon.
+Input suara tidak berjaya. Cuba lagi, atau taip teks.
+Untuk bercakap, benarkan mikrofon bagi LingoHawk dalam tetapan Android. Anda masih boleh menaip.
+Input suara lebih kerap silap dalam bahasa ini: {1}. Semak teks sebelum menggunakannya.
+Input suara tidak tersedia untuk bahasa ini: {1}. Anda boleh menaip teks.
+Telefon ini tidak dapat menggunakan input suara. Anda boleh menaip teks.
+Bercakap dan bukannya menaip. Ini pilihan: menaip dan menterjemah berfungsi tanpanya.
+Satu pakej suara untuk semua bahasa Eropah ini ({1}): {2}.
+Muat turun: {1} MB. Disimpan pada telefon ini.
+Memerlukan kira-kira {1} ruang kosong. Tersedia: {2}.
+Muat turun pakej suara
+Memuat turun: {1} daripada {2} MB
+Menunggu sambungan: {1} daripada {2} MB
+Anda boleh keluar dari aplikasi. Muat turun diteruskan.
+Menyemak pakej suara…
+Pakej suara sudah dipasang dan berfungsi tanpa internet. Menggunakan {1} MB.
+Alih keluar pakej suara
+Alih keluar pakej suara?
+Ruang kosong tidak mencukupi untuk memasang pakej suara.
+Pakej suara tidak dapat dipasang. Muat turun sekali lagi.
+Pertuturan anda ditukar kepada teks pada telefon ini. Rakaman tidak pernah disimpan atau dihantar. Pakej dimuat turun daripada Hugging Face.
+Nampaknya anda berada di sini: {1}. Terjemah ke: {2}?
+Gunakan {1}
+Bukan sekarang
+Nampaknya anda berada di sini: {1}. Anda sudah menggunakan bahasa ini: {2}.
+Nampaknya anda berada di sini: {1}. Aplikasi tiada bahasa untuk dicadangkan, jadi sila pilih sendiri.
+Cadangkan bahasa di sini
+Mengenal pasti negara anda berada
+Gunakan anggaran lokasi anda?
+Rangkaian mudah alih tidak menyatakan negara anda berada. Aplikasi boleh mencari anggaran lokasi anda sekali sahaja, sekarang. Ini memerlukan internet dan menghantar kedudukan yang dibundarkan (kira-kira 10 km) kepada Google untuk mencari negara. Tiada apa-apa disimpan atau dijejaki.
+Gunakan lokasi sekali
+Mencari negara anda…
+Lokasi dimatikan pada telefon ini. Hidupkannya, atau pilih bahasa sendiri.
+Negara anda tidak ditemui. Semak sambungan internet, atau pilih bahasa sendiri.
+Untuk mengosongkan ruang, aplikasi mengalih keluar bahasa yang tidak digunakan selama 30 hari: {1}. Anda boleh memuat turunnya semula pada bila-bila masa.
+OK
+Persediaan: {1}
+Sedia tanpa internet: {1}
+Terjemahan
+Bacaan kuat
+Pada telefon ini
+Belum ada pada telefon ini
+Pilihan. Ketik untuk mendapatkannya
+Tidak tersedia: {1}
+Alih keluar bahasa yang tidak digunakan
+Selepas 30 hari tidak digunakan. Bahasa semasa anda, dan yang dimuat turun tetapi belum digunakan, dikekalkan.
+Perihal LingoHawk
+Privasi dan lesen
+Versi {1}
+Penterjemah luar talian untuk pengembara. LingoHawk ialah perisian bebas di bawah GNU General Public License, versi 3, dan tanpa sebarang jaminan.
+Privasi
+Apa yang anda taip atau katakan kekal pada telefon ini dan tidak disimpan. Aplikasi mengingati dua bahasa anda, hari terakhir setiap bahasa digunakan, dan negara terakhir yang ditanyakannya. Tiada akaun dan tiada iklan.
+Lesen
+Kembali
+Cari bahasa
+Tersedia untuk dimuat turun
+Setiap bahasa berfungsi dua hala dengan semua bahasa lain pada telefon ini.
+Kira-kira {1}
+Disertakan
+Memuat turun…
+Muat turun gagal
+Alih keluar: {1}
+Alih keluar {1}?
+Anda boleh memuat turunnya semula nanti. Ini memerlukan internet.
+Alih keluar
+Batal
+Ruang kosong pada telefon: {1}
+Teks diterjemah pada telefon ini oleh Google ML Kit dan tidak pernah dihantar kepada Google. Walau bagaimanapun, ML Kit menghantar data penggunaan dan diagnostik kepada Google: butiran peranti dan aplikasi, ID pemasangan, bahasa yang dimuat turun dan diterjemah, panjang teks, masa dan ralat.
+Bahasa dipilih: {1}

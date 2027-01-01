@@ -1,0 +1,146 @@
+Witamy w LingoHawk
+Tłumacz w podróży, nawet bez internetu. Konto nie jest potrzebne.
+Mówię w języku
+Chcę tłumaczyć na
+Wybierz język
+Dalej
+Języki offline
+Język źródłowy: {1}. Zmień język
+Język docelowy: {1}. Zmień język
+Zamień języki
+Tłumacz z
+Tłumacz na
+Wpisz tekst ({1})
+Wyczyść tekst
+Tłumaczenie…
+Nie udało się przetłumaczyć tego tekstu.
+Spróbuj ponownie
+Oryginał ({1})
+Tłumaczenie maszynowe ({1})
+Kopiuj tłumaczenie
+Tłumaczenia mogą być błędne. Nie polegaj na nich w sprawie alergii ani w nagłych przypadkach medycznych.
+Sprawdź znaczenie ({1})
+Przetłumaczone z powrotem ({1})
+Jeśli nie o to chodziło, spróbuj powiedzieć to prościej.
+Nie udało się sprawdzić tłumaczenia.
+Odtwórz ({1})
+Zatrzymaj
+Pobierz głos ({1})
+Tego głosu nie ma jeszcze w telefonie: {1}.
+Do czytania na głos potrzebna jest bezpłatna aplikacja głosowa Google ze Sklepu Play.
+{1}: nie ma jeszcze głosu. Pokaż tekst na ekranie.
+{1}: bezpłatna aplikacja eSpeak NG może czytać ten język na głos. Brzmi jak robot i otrzymuje tylko tekst, który czyta. Pozostałe głosy się nie zmienią.
+Pobierz eSpeak NG
+Używaj eSpeak NG
+Otwórz eSpeak NG jeden raz, aby dokończyć konfigurację
+Głos robota
+Tylko tekst
+Głośność multimediów jest wyłączona. Zwiększ ją, aby usłyszeć tłumaczenie.
+Nie udało się odczytać tłumaczenia na głos. Pokaż tekst na ekranie.
+Wybierz głos
+Dotknij głosu, aby go usłyszeć.
+Głos {1}
+Jesteś offline. Połącz się z internetem, aby pobrać ten głos: {1}.
+Tego głosu nie ma jeszcze w telefonie: {1}. Możesz go pobrać do użytku offline albo użyć głosu online.
+Jesteś offline. Połącz się z internetem, aby pobrać ten głos lub użyć głosu online: {1}.
+Ten głos jest dostępny tylko online: {1}.
+Ten głos jest dostępny tylko online: {1}. Teraz jesteś offline.
+Sprawdzanie dostępnych głosów…
+Nie udało się sprawdzić, czy jest głos dla tego języka: {1}.
+Pobieranie głosu ({1})…
+Pobieranie tego głosu nie zostało ukończone: {1}.
+Otwórz ustawienia głosu
+Odtwórz online
+Odczytywanie online może wysłać przetłumaczony tekst do dostawcy mechanizmu mowy w telefonie. Głosy offline tego nie wymagają.
+Używaj głosów online
+Nie udało się połączyć z głosem online. Spróbuj ponownie.
+Wyjątek: jeśli zezwolisz na głosy online, przetłumaczony tekst może zostać wysłany do dostawcy mechanizmu mowy w telefonie, gdy odtwarzasz go online.
+Pobierz, aby tłumaczyć: {1}
+{1} i {2}
+Potem działa bez internetu.
+Zajmuje około {1}. Wolne miejsce: {2}.
+Anuluj pobieranie
+Pobierz
+Pobierz przez dane komórkowe
+Korzystasz z danych komórkowych. Połącz się z Wi-Fi, aby uniknąć opłat.
+Brak połączenia. Połącz się z internetem, aby pobrać.
+Za mało wolnego miejsca. Do pobrania potrzeba około {1}.
+Pobieranie: {1}…
+Oczekiwanie na połączenie z internetem…
+Pobieranie nie powiodło się. Sprawdź połączenie i spróbuj ponownie.
+Wprowadzanie głosowe
+Mów ({1})
+Mów zamiast pisać
+Pakiet głosowy: {1}%
+Sprawdzanie pakietu głosowego…
+Słucham… Dotknij, gdy skończysz
+Zapisywanie tego, co mówisz…
+Nic nie udało się zrozumieć. Spróbuj ponownie bliżej telefonu.
+Wprowadzanie głosowe nie zadziałało. Spróbuj ponownie lub wpisz tekst.
+Aby mówić, zezwól LingoHawk na mikrofon w ustawieniach Androida. Nadal możesz pisać.
+W tym języku wprowadzanie głosowe częściej się myli: {1}. Sprawdź tekst, zanim go użyjesz.
+Wprowadzanie głosowe nie jest dostępne w tym języku: {1}. Możesz wpisać tekst.
+Ten telefon nie obsługuje wprowadzania głosowego. Możesz wpisać tekst.
+Mów zamiast pisać. To opcjonalne: pisanie i tłumaczenie działają bez tego.
+Jeden pakiet głosowy dla wszystkich tych języków europejskich ({1}): {2}.
+Do pobrania: {1} MB. Pakiet pozostaje w tym telefonie.
+Potrzeba około {1} wolnego miejsca. Dostępne: {2}.
+Pobierz pakiet głosowy
+Pobieranie: {1} z {2} MB
+Oczekiwanie na połączenie: {1} z {2} MB
+Możesz opuścić aplikację. Pobieranie będzie trwać dalej.
+Sprawdzanie pakietu głosowego…
+Pakiet głosowy jest zainstalowany i działa bez internetu. Zajmuje {1} MB.
+Usuń pakiet głosowy
+Usunąć pakiet głosowy?
+Zabrakło wolnego miejsca, aby zainstalować pakiet głosowy.
+Nie udało się zainstalować pakietu głosowego. Pobierz go ponownie.
+Twoja mowa jest zamieniana na tekst w tym telefonie. Nagrania nigdy nie są zapisywane ani wysyłane. Pakiet jest pobierany z serwisu Hugging Face.
+Wygląda na to, że jesteś tutaj: {1}. Tłumaczyć na: {2}?
+Użyj: {1}
+Nie teraz
+Wygląda na to, że jesteś tutaj: {1}. Ten język jest już ustawiony: {2}.
+Wygląda na to, że jesteś tutaj: {1}. Aplikacja nie ma języka do zaproponowania, wybierz go samodzielnie.
+Zaproponuj tutejszy język
+Ustala, w jakim kraju jesteś
+Użyć przybliżonej lokalizacji?
+Sieć komórkowa nie podaje, w jakim kraju jesteś. Aplikacja może teraz jednorazowo sprawdzić Twoją przybliżoną lokalizację. Wymaga to internetu i wysyła zaokrągloną pozycję (około 10 km) do Google, aby ustalić kraj. Nic nie jest zapisywane ani śledzone.
+Użyj lokalizacji raz
+Ustalanie kraju…
+Lokalizacja jest wyłączona w tym telefonie. Włącz ją lub wybierz język samodzielnie.
+Nie udało się ustalić kraju. Sprawdź połączenie z internetem lub wybierz język samodzielnie.
+Aby zwolnić miejsce, aplikacja usunęła języki nieużywane od 30 dni: {1}. Możesz je pobrać ponownie w każdej chwili.
+OK
+Przygotuj: {1}
+Gotowe bez internetu: {1}
+Tłumaczenie
+Czytanie na głos
+W tym telefonie
+Jeszcze nie w tym telefonie
+Opcjonalne. Dotknij, aby pobrać
+Niedostępne: {1}
+Usuwaj nieużywane języki
+Po 30 dniach bez użycia. Obecne języki oraz pobrane, ale jeszcze nieużyte, pozostają.
+O aplikacji LingoHawk
+Prywatność i licencje
+Wersja {1}
+Tłumacz offline dla podróżnych. LingoHawk to wolne oprogramowanie na licencji GNU General Public License w wersji 3, bez żadnej gwarancji.
+Prywatność
+To, co piszesz lub mówisz, pozostaje w tym telefonie i nie jest zapisywane. Aplikacja przechowuje Twoje dwa języki, dzień ostatniego użycia każdego języka i ostatni kraj, o który zapytała. Nie ma konta ani reklam.
+Licencje
+Wstecz
+Szukaj języków
+Dostępne do pobrania
+Każdy język działa w obu kierunkach z każdym innym językiem w tym telefonie.
+Około {1}
+W zestawie
+Pobieranie…
+Pobieranie nie powiodło się
+Usuń: {1}
+Usunąć: {1}?
+Możesz pobrać ponownie później. Potrzebny będzie internet.
+Usuń
+Anuluj
+Wolne miejsce w telefonie: {1}
+Tekst jest tłumaczony w tym telefonie przez Google ML Kit i nigdy nie jest wysyłany do Google. ML Kit wysyła jednak do Google dane o użyciu i diagnostyczne: informacje o urządzeniu i aplikacji, identyfikator instalacji, pobrane i tłumaczone języki, długości tekstów, czasy i błędy.
+Wybrane języki: {1}

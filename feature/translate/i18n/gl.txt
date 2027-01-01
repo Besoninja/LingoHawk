@@ -1,0 +1,146 @@
+Benvida a LingoHawk
+Traduce mentres viaxas, mesmo sen internet. Non precisas conta.
+Falo
+Quero traducir a
+Escolle unha lingua
+Continuar
+Linguas sen conexión
+Lingua de orixe: {1}. Cambiar lingua
+Lingua de destino: {1}. Cambiar lingua
+Intercambiar linguas
+Traducir de
+Traducir a
+Escribe aquí ({1})
+Borrar texto
+Traducindo…
+Non se puido traducir este texto.
+Tentar de novo
+Orixinal ({1})
+Tradución automática ({1})
+Copiar tradución
+As traducións poden ser incorrectas. Non confíes nelas para alerxias ou emerxencias médicas.
+Comprobar o significado ({1})
+Traducido de volta ({1})
+Se non é o que querías dicir, proba a dicilo dun xeito máis sinxelo.
+Non se puido comprobar a tradución.
+Escoitar ({1})
+Parar
+Descargar a voz ({1})
+Esta voz aínda non está no teléfono: {1}.
+Para ler en voz alta cómpre a aplicación de voz gratuíta de Google, dispoñible en Play Store.
+{1}: aínda non hai voz. Amosa o texto na pantalla.
+{1}: a aplicación gratuíta eSpeak NG pode ler este idioma en voz alta. Soa robótica e só recibe o texto que le. As outras voces non cambian.
+Obter eSpeak NG
+Usar eSpeak NG
+Abre eSpeak NG unha vez para rematar a configuración
+Voz robótica
+Só texto
+O volume multimedia está apagado. Súbeo para oír a tradución.
+Non se puido ler a tradución en voz alta. Amosa o texto na pantalla.
+Escoller unha voz
+Toca unha voz para escoitala.
+Voz {1}
+Non tes conexión. Conéctate a internet para descargar esta voz: {1}.
+Esta voz aínda non está no teléfono: {1}. Podes descargala para usala sen conexión ou usar unha voz en liña.
+Non tes conexión. Conéctate a internet para descargar esta voz ou usar unha voz en liña: {1}.
+Esta voz só está dispoñible con conexión: {1}.
+Esta voz só está dispoñible con conexión: {1}. Agora mesmo non tes conexión.
+Comprobando as voces dispoñibles…
+Non se puido comprobar se hai unha voz para esta lingua: {1}.
+Descargando a voz ({1})…
+A descarga desta voz non rematou: {1}.
+Abrir os axustes de voz
+Escoitar en liña
+A lectura en liña pode enviar o texto traducido ao provedor do motor de voz do teu teléfono. As voces sen conexión non o necesitan.
+Usar voces en liña
+Non se puido contactar coa voz en liña. Téntao de novo.
+Excepción: se permites as voces en liña, o texto traducido pode enviarse ao provedor do motor de voz do teu teléfono cando o escoites en liña.
+Descarga necesaria para traducir: {1}
+{1} e {2}
+Despois funciona sen internet.
+Ocupa uns {1}. Espazo libre: {2}.
+Cancelar descarga
+Descargar
+Descargar con datos móbiles
+Estás usando datos móbiles. Conéctate a unha wifi para evitar gastos.
+Non tes conexión. Conéctate a internet para descargar.
+Non hai espazo libre dabondo. A descarga precisa uns {1}.
+Descargando: {1}…
+Agardando pola conexión a internet…
+A descarga fallou. Comproba a conexión e téntao de novo.
+Entrada de voz
+Falar ({1})
+Falar no canto de escribir
+Paquete de voz: {1} %
+Comprobando o paquete de voz…
+Escoitando… Toca ao rematar
+Escribindo o que dixeches…
+Non se entendeu nada. Téntao de novo máis preto do teléfono.
+A entrada de voz non funcionou. Téntao de novo ou escribe o texto.
+Para falar, permite o micrófono a LingoHawk nos axustes de Android. Aínda podes escribir.
+A entrada de voz comete máis erros nesta lingua: {1}. Revisa o texto antes de usalo.
+Non hai entrada de voz para esta lingua: {1}. Podes escribir o texto.
+Este teléfono non admite a entrada de voz. Podes escribir o texto.
+Fala no canto de escribir. É opcional: escribir e traducir funcionan sen isto.
+Un só paquete de voz para todas estas linguas europeas ({1}): {2}.
+Descarga: {1} MB. Queda neste teléfono.
+Precisa uns {1} de espazo libre. Dispoñible: {2}.
+Descargar paquete de voz
+Descargando: {1} de {2} MB
+Agardando pola conexión: {1} de {2} MB
+Podes saír da aplicación. A descarga continúa.
+Comprobando o paquete de voz…
+O paquete de voz está instalado e funciona sen internet. Ocupa {1} MB.
+Eliminar paquete de voz
+Queres eliminar o paquete de voz?
+Non había espazo libre dabondo para instalar o paquete de voz.
+Non se puido instalar o paquete de voz. Descárgao de novo.
+A túa voz convértese en texto neste teléfono. As gravacións nunca se gardan nin se envían. O paquete descárgase de Hugging Face.
+Parece que estás aquí: {1}. Traducir a: {2}?
+Usar {1}
+Agora non
+Parece que estás aquí: {1}. Xa usas esta lingua: {2}.
+Parece que estás aquí: {1}. A aplicación non ten ningunha lingua que suxerir, así que escolle unha.
+Suxerir a lingua de aquí
+Descobre en que país estás
+Queres usar a túa localización aproximada?
+A rede móbil non indica en que país estás. A aplicación pode buscar a túa localización aproximada unha soa vez, agora. Precisa internet e envía unha posición arredondada (uns 10 km) a Google para atopar o país. Non se garda nin se rastrexa nada.
+Usar a localización unha vez
+Buscando o teu país…
+A localización está desactivada neste teléfono. Actívaa ou escolle a lingua.
+Non se atopou o teu país. Comproba a conexión a internet ou escolle a lingua.
+Para liberar espazo, a aplicación eliminou linguas sen usar durante 30 días: {1}. Podes descargalas de novo cando queiras.
+Aceptar
+Preparación: {1}
+Listo sen internet: {1}
+Tradución
+Lectura en voz alta
+Neste teléfono
+Aínda non está neste teléfono
+Opcional. Toca para obtelo
+Non dispoñible: {1}
+Eliminar linguas sen usar
+Tras 30 días sen uso. Consérvanse as túas linguas actuais e as descargadas que aínda non usaches.
+Acerca de LingoHawk
+Privacidade e licenzas
+Versión {1}
+Un tradutor sen conexión para viaxeiros. LingoHawk é software libre coa Licenza Pública Xeral de GNU, versión 3, e ofrécese sen ningunha garantía.
+Privacidade
+O que escribes ou dis queda neste teléfono e non se garda. A aplicación lembra as túas dúas linguas, o día en que se usou cada lingua por última vez e o último país polo que che preguntou. Non hai contas nin publicidade.
+Licenzas
+Atrás
+Buscar linguas
+Dispoñibles para descargar
+Cada lingua funciona nos dous sentidos con todas as demais deste teléfono.
+Uns {1}
+Incluída
+Descargando…
+Fallou a descarga
+Eliminar: {1}
+Queres eliminar {1}?
+Podes descargala de novo máis tarde. Precisarás internet.
+Eliminar
+Cancelar
+{1} libres neste teléfono
+Google ML Kit traduce o texto neste teléfono e nunca o envía a Google. ML Kit si envía a Google datos de uso e diagnóstico: detalles do dispositivo e da aplicación, un identificador de instalación, as linguas descargadas e traducidas, a lonxitude dos textos, os tempos e os erros.
+Linguas seleccionadas: {1}

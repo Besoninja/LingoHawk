@@ -1,0 +1,146 @@
+Willkommen bei LingoHawk
+Übersetzen auf Reisen, auch ohne Internet. Kein Konto nötig.
+Ich spreche
+Ich möchte übersetzen in
+Sprache auswählen
+Weiter
+Offline-Sprachen
+Ausgangssprache: {1}. Sprache ändern
+Zielsprache: {1}. Sprache ändern
+Sprachen tauschen
+Übersetzen aus
+Übersetzen in
+Text eingeben ({1})
+Text löschen
+Wird übersetzt …
+Dieser Text konnte nicht übersetzt werden.
+Erneut versuchen
+Original ({1})
+Maschinelle Übersetzung ({1})
+Übersetzung kopieren
+Übersetzungen können falsch sein. Verlassen Sie sich bei Allergien oder medizinischen Notfällen nicht darauf.
+Bedeutung prüfen ({1})
+Zurückübersetzt ({1})
+Wenn Sie etwas anderes gemeint haben, formulieren Sie es einfacher.
+Die Übersetzung konnte nicht geprüft werden.
+Vorlesen ({1})
+Stopp
+Stimme herunterladen ({1})
+Diese Stimme ist noch nicht auf dem Gerät: {1}.
+Zum Vorlesen wird die kostenlose Sprachausgabe-App von Google aus dem Play Store benötigt.
+{1}: noch keine Stimme. Zeigen Sie stattdessen den Text auf dem Bildschirm.
+{1}: Die kostenlose App eSpeak NG kann diese Sprache vorlesen. Sie klingt wie ein Roboter und erhält nur den Text, den sie vorliest. Ihre anderen Stimmen bleiben gleich.
+eSpeak NG holen
+eSpeak NG verwenden
+eSpeak NG einmal öffnen, um die Einrichtung abzuschließen
+Roboterstimme
+Nur Text
+Die Medienlautstärke ist aus. Stellen Sie lauter, um die Übersetzung zu hören.
+Die Übersetzung konnte nicht vorgelesen werden. Zeigen Sie stattdessen den Text auf dem Bildschirm.
+Stimme auswählen
+Tippen Sie auf eine Stimme, um sie zu hören.
+Stimme {1}
+Sie sind offline. Stellen Sie eine Internetverbindung her, um diese Stimme herunterzuladen: {1}.
+Diese Stimme ist noch nicht auf dem Gerät: {1}. Sie können sie für die Offline-Nutzung herunterladen oder eine Online-Stimme verwenden.
+Sie sind offline. Stellen Sie eine Internetverbindung her, um diese Stimme herunterzuladen oder eine Online-Stimme zu verwenden: {1}.
+Diese Stimme ist nur verfügbar, wenn Sie online sind: {1}.
+Diese Stimme ist nur verfügbar, wenn Sie online sind: {1}. Sie sind gerade offline.
+Verfügbare Stimmen werden geprüft …
+Es konnte nicht geprüft werden, ob es für diese Sprache eine Stimme gibt: {1}.
+Stimme wird heruntergeladen ({1}) …
+Diese Stimme wurde nicht vollständig heruntergeladen: {1}.
+Stimmeinstellungen öffnen
+Online vorlesen
+Beim Online-Vorlesen wird Ihr übersetzter Text möglicherweise an den Anbieter der Sprachausgabe Ihres Geräts gesendet. Offline-Stimmen benötigen das nicht.
+Online-Stimmen verwenden
+Die Online-Stimme war nicht erreichbar. Versuchen Sie es erneut.
+Ausnahme: Wenn Sie Online-Stimmen erlauben, wird der übersetzte Text beim Online-Vorlesen möglicherweise an den Anbieter der Sprachausgabe Ihres Geräts gesendet.
+Zum Übersetzen herunterladen: {1}
+{1} und {2}
+Danach funktioniert es ohne Internet.
+Benötigt etwa {1}. Frei: {2}.
+Download abbrechen
+Herunterladen
+Über mobile Daten herunterladen
+Sie nutzen mobile Daten. Verbinden Sie sich mit einem WLAN, um Kosten zu vermeiden.
+Sie sind offline. Stellen Sie zum Herunterladen eine Internetverbindung her.
+Nicht genug freier Speicher. Für den Download müssen etwa {1} frei sein.
+Wird heruntergeladen: {1} …
+Warten auf Internetverbindung …
+Der Download ist fehlgeschlagen. Prüfen Sie die Verbindung und versuchen Sie es erneut.
+Spracheingabe
+Sprechen ({1})
+Sprechen statt tippen
+Sprachpaket: {1} %
+Sprachpaket wird geprüft …
+Ich höre zu … Tippen, wenn fertig
+Gesprochenes wird aufgeschrieben …
+Es wurde nichts verstanden. Versuchen Sie es näher am Gerät noch einmal.
+Die Spracheingabe hat nicht funktioniert. Versuchen Sie es erneut oder tippen Sie.
+Erlauben Sie LingoHawk zum Sprechen das Mikrofon in den Android-Einstellungen. Tippen können Sie weiterhin.
+In dieser Sprache macht die Spracheingabe mehr Fehler: {1}. Prüfen Sie den Text, bevor Sie ihn verwenden.
+Für diese Sprache gibt es keine Spracheingabe: {1}. Sie können stattdessen tippen.
+Auf diesem Gerät funktioniert die Spracheingabe nicht. Sie können stattdessen tippen.
+Sprechen statt tippen. Das ist freiwillig: Tippen und Übersetzen funktionieren auch ohne.
+Ein Sprachpaket für alle diese europäischen Sprachen ({1}): {2}.
+Download: {1} MB. Es bleibt auf diesem Gerät.
+Benötigt etwa {1} freien Speicher. Verfügbar: {2}.
+Sprachpaket herunterladen
+Wird heruntergeladen: {1} von {2} MB
+Warten auf Verbindung: {1} von {2} MB
+Sie können die App verlassen. Der Download läuft weiter.
+Das Sprachpaket wird geprüft …
+Das Sprachpaket ist installiert und funktioniert ohne Internet. Es belegt {1} MB.
+Sprachpaket entfernen
+Sprachpaket entfernen?
+Für das Sprachpaket war nicht genug freier Speicher vorhanden.
+Das Sprachpaket konnte nicht installiert werden. Laden Sie es erneut herunter.
+Ihre Sprache wird auf diesem Gerät in Text umgewandelt. Aufnahmen werden nie gespeichert oder gesendet. Das Paket wird von Hugging Face heruntergeladen.
+Sie sind anscheinend hier: {1}. Übersetzen in: {2}?
+{1} verwenden
+Jetzt nicht
+Sie sind anscheinend hier: {1}. Diese Sprache nutzen Sie bereits: {2}.
+Sie sind anscheinend hier: {1}. Dafür kann die App keine Sprache vorschlagen. Bitte wählen Sie selbst eine aus.
+Sprache von hier vorschlagen
+Findet heraus, in welchem Land Sie sind
+Ungefähren Standort verwenden?
+Das Mobilfunknetz verrät nicht, in welchem Land Sie sind. Die App kann jetzt einmal Ihren ungefähren Standort abfragen. Dafür ist Internet nötig, und eine gerundete Position (etwa 10 km) wird an Google gesendet, um das Land zu finden. Nichts wird gespeichert oder verfolgt.
+Standort einmal verwenden
+Ihr Land wird gesucht …
+Der Standort ist auf diesem Gerät ausgeschaltet. Schalten Sie ihn ein oder wählen Sie die Sprache selbst.
+Ihr Land konnte nicht ermittelt werden. Prüfen Sie die Internetverbindung oder wählen Sie die Sprache selbst.
+Um Speicher freizugeben, hat die App Sprachen entfernt, die 30 Tage nicht genutzt wurden: {1}. Sie können sie jederzeit wieder herunterladen.
+OK
+Vorbereitung: {1}
+Bereit ohne Internet: {1}
+Übersetzung
+Vorlesen
+Auf diesem Gerät
+Noch nicht auf diesem Gerät
+Freiwillig. Zum Herunterladen tippen
+Nicht verfügbar: {1}
+Ungenutzte Sprachen entfernen
+Nach 30 Tagen ohne Nutzung. Ihre aktuellen Sprachen und heruntergeladene, noch nie genutzte Sprachen bleiben erhalten.
+Über LingoHawk
+Datenschutz und Lizenzen
+Version {1}
+Ein Offline-Übersetzer für Reisende. LingoHawk ist freie Software unter der GNU General Public License, Version 3, und kommt ohne jede Garantie.
+Datenschutz
+Was Sie tippen oder sagen, bleibt auf diesem Gerät und wird nicht gespeichert. Die App merkt sich Ihre zwei Sprachen, den Tag der letzten Nutzung jeder Sprache und das letzte Land, nach dem sie gefragt hat. Es gibt kein Konto und keine Werbung.
+Lizenzen
+Zurück
+Sprachen suchen
+Zum Herunterladen verfügbar
+Jede Sprache funktioniert in beide Richtungen mit jeder anderen Sprache auf diesem Gerät.
+Etwa {1}
+Enthalten
+Wird heruntergeladen …
+Download fehlgeschlagen
+Entfernen: {1}
+{1} entfernen?
+Sie können sie später wieder herunterladen. Dafür ist Internet nötig.
+Entfernen
+Abbrechen
+{1} frei auf diesem Gerät
+Texte werden auf diesem Gerät mit Google ML Kit übersetzt und nie an Google gesendet. ML Kit sendet jedoch Nutzungs- und Diagnosedaten an Google: Angaben zu Gerät und App, eine Installations-ID, heruntergeladene und übersetzte Sprachen, Textlängen, Zeiten und Fehler.
+Ausgewählte Sprachen: {1}

@@ -1,0 +1,146 @@
+Benvenuto in LingoHawk
+Traduci mentre viaggi, anche senza internet. Non serve un account.
+Parlo
+Voglio tradurre in
+Scegli una lingua
+Continua
+Lingue offline
+Lingua di partenza: {1}. Cambia lingua
+Lingua di arrivo: {1}. Cambia lingua
+Inverti le lingue
+Traduci da
+Traduci in
+Scrivi qui ({1})
+Cancella testo
+Traduzione in corso…
+Non è stato possibile tradurre questo testo.
+Riprova
+Originale ({1})
+Traduzione automatica ({1})
+Copia traduzione
+Le traduzioni possono essere sbagliate. Non affidarti a esse per allergie o emergenze mediche.
+Controlla il significato ({1})
+Ritradotto ({1})
+Se non è quello che intendevi, prova a dirlo in modo più semplice.
+Non è stato possibile controllare la traduzione.
+Ascolta ({1})
+Ferma
+Scarica la voce ({1})
+Questa voce non è ancora sul telefono: {1}.
+Per la lettura ad alta voce serve l’app vocale gratuita di Google, disponibile sul Play Store.
+{1}: ancora nessuna voce. Mostra il testo sullo schermo.
+{1}: l'app gratuita eSpeak NG può leggere questa lingua ad alta voce. Suona robotica e riceve solo il testo che legge. Le altre voci restano le stesse.
+Scarica eSpeak NG
+Usa eSpeak NG
+Apri eSpeak NG una volta per completare la configurazione
+Voce robotica
+Solo testo
+Il volume multimediale è spento. Alzalo per sentire la traduzione.
+Non è stato possibile leggere la traduzione ad alta voce. Mostra il testo sullo schermo.
+Scegli una voce
+Tocca una voce per ascoltarla.
+Voce {1}
+Sei offline. Connettiti a Internet per scaricare questa voce: {1}.
+Questa voce non è ancora sul telefono: {1}. Puoi scaricarla per usarla offline oppure usare una voce online.
+Sei offline. Connettiti a Internet per scaricare questa voce o usare una voce online: {1}.
+Questa voce è disponibile solo quando sei online: {1}.
+Questa voce è disponibile solo quando sei online: {1}. In questo momento sei offline.
+Verifica delle voci disponibili…
+Non è stato possibile verificare se c’è una voce per questa lingua: {1}.
+Download della voce in corso ({1})…
+Il download di questa voce non è stato completato: {1}.
+Apri le impostazioni vocali
+Ascolta online
+La lettura online può inviare il testo tradotto al fornitore del motore vocale del telefono. Le voci offline non ne hanno bisogno.
+Usa le voci online
+Non è stato possibile raggiungere la voce online. Riprova.
+Eccezione: se consenti le voci online, il testo tradotto può essere inviato al fornitore del motore vocale del telefono quando lo ascolti online.
+Da scaricare per tradurre: {1}
+{1} e {2}
+Poi funziona senza internet.
+Occupa circa {1}. Spazio libero: {2}.
+Annulla download
+Scarica
+Scarica con i dati mobili
+Stai usando i dati mobili. Collegati al Wi-Fi per evitare costi.
+Sei offline. Collegati a internet per scaricare.
+Spazio libero insufficiente. Per il download servono circa {1} liberi.
+Download in corso: {1}…
+In attesa della connessione a internet…
+Il download non è riuscito. Controlla la connessione e riprova.
+Input vocale
+Parla ({1})
+Parla invece di scrivere
+Pacchetto vocale: {1}%
+Controllo del pacchetto vocale…
+Ti ascolto… Tocca quando hai finito
+Trascrivo ciò che hai detto…
+Non si è capito nulla. Riprova più vicino al telefono.
+L’input vocale non ha funzionato. Riprova o scrivi il testo.
+Per parlare, consenti a LingoHawk di usare il microfono nelle impostazioni di Android. Puoi comunque scrivere.
+L’input vocale fa più errori in questa lingua: {1}. Controlla il testo prima di usarlo.
+L’input vocale non è disponibile per questa lingua: {1}. Puoi scrivere il testo.
+Questo telefono non supporta l’input vocale. Puoi scrivere il testo.
+Parla invece di scrivere. È facoltativo: scrivere e tradurre funzionano anche senza.
+Un solo pacchetto vocale per tutte queste lingue europee ({1}): {2}.
+Download: {1} MB. Resta su questo telefono.
+Servono circa {1} di spazio libero. Disponibili: {2}.
+Scarica pacchetto vocale
+Download in corso: {1} di {2} MB
+In attesa di connessione: {1} di {2} MB
+Puoi uscire dall’app. Il download continua.
+Controllo del pacchetto vocale…
+Il pacchetto vocale è installato e funziona senza internet. Occupa {1} MB.
+Rimuovi pacchetto vocale
+Rimuovere il pacchetto vocale?
+Non c’era abbastanza spazio libero per installare il pacchetto vocale.
+Non è stato possibile installare il pacchetto vocale. Scaricalo di nuovo.
+La tua voce viene trasformata in testo su questo telefono. Le registrazioni non vengono mai salvate né inviate. Il pacchetto viene scaricato da Hugging Face.
+Sembra che tu sia qui: {1}. Tradurre in: {2}?
+Usa {1}
+Non ora
+Sembra che tu sia qui: {1}. Usi già questa lingua: {2}.
+Sembra che tu sia qui: {1}. L’app non ha una lingua da suggerire, quindi scegline una tu.
+Suggerisci la lingua di qui
+Scopre in quale Paese ti trovi
+Usare la tua posizione approssimativa?
+La rete mobile non indica in quale Paese ti trovi. L’app può cercare la tua posizione approssimativa una sola volta, adesso. Serve internet e viene inviata a Google una posizione arrotondata (circa 10 km) per trovare il Paese. Nulla viene salvato o tracciato.
+Usa la posizione una volta
+Ricerca del tuo Paese…
+La posizione è disattivata su questo telefono. Attivala o scegli tu la lingua.
+Non è stato possibile trovare il tuo Paese. Controlla la connessione a internet o scegli tu la lingua.
+Per liberare spazio, l’app ha rimosso lingue non usate da 30 giorni: {1}. Puoi scaricarle di nuovo quando vuoi.
+OK
+Preparati: {1}
+Pronto senza internet: {1}
+Traduzione
+Lettura ad alta voce
+Su questo telefono
+Non ancora su questo telefono
+Facoltativo. Tocca per scaricare
+Non disponibile: {1}
+Rimuovi lingue non usate
+Dopo 30 giorni senza uso. Le lingue attuali e quelle scaricate ma mai usate vengono conservate.
+Informazioni su LingoHawk
+Privacy e licenze
+Versione {1}
+Un traduttore offline per chi viaggia. LingoHawk è software libero con licenza GNU General Public License, versione 3, ed è fornito senza alcuna garanzia.
+Privacy
+Ciò che scrivi o dici resta su questo telefono e non viene salvato. L’app conserva le tue due lingue, il giorno in cui ogni lingua è stata usata l’ultima volta e l’ultimo Paese per cui ti ha fatto la domanda. Non ci sono account né pubblicità.
+Licenze
+Indietro
+Cerca lingue
+Disponibili da scaricare
+Ogni lingua funziona in entrambe le direzioni con tutte le altre su questo telefono.
+Circa {1}
+Inclusa
+Download in corso…
+Download non riuscito
+Rimuovi: {1}
+Rimuovere {1}?
+Potrai scaricarla di nuovo più tardi. Servirà internet.
+Rimuovi
+Annulla
+{1} liberi su questo telefono
+Il testo viene tradotto su questo telefono da Google ML Kit e non viene mai inviato a Google. ML Kit invia però a Google dati di utilizzo e diagnostica: dettagli del dispositivo e dell’app, un ID di installazione, le lingue scaricate e tradotte, la lunghezza dei testi, i tempi e gli errori.
+Lingue selezionate: {1}

@@ -1,0 +1,146 @@
+Us donem la benvinguda a LingoHawk
+Traduïu mentre viatgeu, fins i tot sense internet. No cal cap compte.
+Parlo
+Vull traduir a
+Trieu una llengua
+Continua
+Llengües sense connexió
+Llengua d’origen: {1}. Canvia la llengua
+Llengua de destinació: {1}. Canvia la llengua
+Intercanvia les llengües
+Tradueix de
+Tradueix a
+Escriviu aquí ({1})
+Esborra el text
+S’està traduint…
+No s’ha pogut traduir aquest text.
+Torna-ho a provar
+Original ({1})
+Traducció automàtica ({1})
+Copia la traducció
+Les traduccions poden ser incorrectes. No us en refieu per a al·lèrgies o emergències mèdiques.
+Comprova el significat ({1})
+Retraduït ({1})
+Si no és el que volíeu dir, proveu de dir-ho d’una manera més senzilla.
+No s’ha pogut comprovar la traducció.
+Escolta ({1})
+Atura
+Baixa la veu ({1})
+Aquesta veu encara no és al telèfon: {1}.
+Per llegir en veu alta cal l’aplicació de veu gratuïta de Google, disponible a Play Store.
+{1}: encara no hi ha cap veu. Mostreu el text a la pantalla.
+{1}: l'aplicació gratuïta eSpeak NG pot llegir aquesta llengua en veu alta. Sona robòtica i només rep el text que llegeix. Les altres veus no canvien.
+Obtén eSpeak NG
+Utilitza eSpeak NG
+Obre eSpeak NG una vegada per acabar la configuració
+Veu robòtica
+Només text
+El volum multimèdia està apagat. Apugeu-lo per sentir la traducció.
+No s’ha pogut llegir la traducció en veu alta. Mostreu el text a la pantalla.
+Tria una veu
+Toca una veu per escoltar-la.
+Veu {1}
+No teniu connexió. Connecteu-vos a Internet per baixar aquesta veu: {1}.
+Aquesta veu encara no és al telèfon: {1}. La podeu baixar per fer-la servir sense connexió o utilitzar una veu en línia.
+No teniu connexió. Connecteu-vos a Internet per baixar aquesta veu o utilitzar una veu en línia: {1}.
+Aquesta veu només està disponible amb connexió: {1}.
+Aquesta veu només està disponible amb connexió: {1}. Ara mateix no teniu connexió.
+S’està comprovant quines veus hi ha…
+No s’ha pogut comprovar si hi ha una veu per a aquesta llengua: {1}.
+S’està baixant la veu ({1})…
+La baixada d’aquesta veu no s’ha completat: {1}.
+Obre la configuració de veu
+Escolta en línia
+La lectura en línia pot enviar el text traduït al proveïdor del motor de veu del telèfon. Les veus sense connexió no ho necessiten.
+Utilitza veus en línia
+No s’ha pogut contactar amb la veu en línia. Torneu-ho a provar.
+Excepció: si permeteu les veus en línia, el text traduït es pot enviar al proveïdor del motor de veu del telèfon quan l’escolteu en línia.
+Cal baixar per traduir: {1}
+{1} i {2}
+Després funciona sense internet.
+Ocupa uns {1}. Espai lliure: {2}.
+Cancel·la la baixada
+Baixa
+Baixa amb dades mòbils
+Esteu fent servir dades mòbils. Connecteu-vos a una Wi-Fi per evitar despeses.
+No teniu connexió. Connecteu-vos a internet per baixar.
+No hi ha prou espai lliure. La baixada necessita uns {1}.
+S’està baixant: {1}…
+S’està esperant la connexió a internet…
+La baixada ha fallat. Comproveu la connexió i torneu-ho a provar.
+Entrada de veu
+Parla ({1})
+Parla en comptes d’escriure
+Paquet de veu: {1}%
+S’està comprovant el paquet de veu…
+Escoltant… Toqueu quan acabeu
+S’està escrivint el que heu dit…
+No s’ha entès res. Torneu-ho a provar més a prop del telèfon.
+L’entrada de veu no ha funcionat. Torneu-ho a provar o escriviu el text.
+Per parlar, permeteu el micròfon a LingoHawk a la configuració d’Android. Encara podeu escriure.
+L’entrada de veu fa més errors en aquesta llengua: {1}. Reviseu el text abans de fer-lo servir.
+No hi ha entrada de veu per a aquesta llengua: {1}. Podeu escriure el text.
+Aquest telèfon no admet l’entrada de veu. Podeu escriure el text.
+Parleu en comptes d’escriure. És opcional: escriure i traduir funcionen sense això.
+Un sol paquet de veu per a totes aquestes llengües europees ({1}): {2}.
+Baixada: {1} MB. Es queda en aquest telèfon.
+Necessita uns {1} d’espai lliure. Disponible: {2}.
+Baixa el paquet de veu
+S’està baixant: {1} de {2} MB
+S’està esperant la connexió: {1} de {2} MB
+Podeu sortir de l’aplicació. La baixada continua.
+S’està comprovant el paquet de veu…
+El paquet de veu està instal·lat i funciona sense internet. Ocupa {1} MB.
+Suprimeix el paquet de veu
+Voleu suprimir el paquet de veu?
+No hi havia prou espai lliure per instal·lar el paquet de veu.
+No s’ha pogut instal·lar el paquet de veu. Torneu-lo a baixar.
+La vostra veu es converteix en text en aquest telèfon. Els enregistraments no es desen ni s’envien mai. El paquet es baixa de Hugging Face.
+Sembla que sou aquí: {1}. Voleu traduir a: {2}?
+Fes servir: {1}
+Ara no
+Sembla que sou aquí: {1}. Ja feu servir aquesta llengua: {2}.
+Sembla que sou aquí: {1}. L’aplicació no té cap llengua per suggerir; trieu-ne una.
+Suggereix la llengua d’aquí
+Esbrina en quin país sou
+Voleu fer servir la vostra ubicació aproximada?
+La xarxa mòbil no indica en quin país sou. L’aplicació pot cercar la vostra ubicació aproximada una sola vegada, ara. Cal internet i s’envia a Google una posició arrodonida (uns 10 km) per trobar el país. No es desa ni es rastreja res.
+Fes servir la ubicació un cop
+S’està cercant el vostre país…
+La ubicació està desactivada en aquest telèfon. Activeu-la o trieu la llengua.
+No s’ha trobat el vostre país. Comproveu la connexió a internet o trieu la llengua.
+Per alliberar espai, l’aplicació ha suprimit llengües que feia 30 dies que no es feien servir: {1}. Les podeu tornar a baixar quan vulgueu.
+D’acord
+Preparació: {1}
+A punt sense internet: {1}
+Traducció
+Lectura en veu alta
+En aquest telèfon
+Encara no és en aquest telèfon
+Opcional. Toqueu per obtenir-lo
+No disponible: {1}
+Suprimeix les llengües no usades
+Al cap de 30 dies sense ús. Es conserven les vostres llengües actuals i les baixades que encara no heu fet servir.
+Quant a LingoHawk
+Privadesa i llicències
+Versió {1}
+Un traductor sense connexió per a viatgers. LingoHawk és programari lliure amb la Llicència Pública General de GNU, versió 3, i s’ofereix sense cap garantia.
+Privadesa
+El que escriviu o dieu es queda en aquest telèfon i no es desa. L’aplicació recorda les vostres dues llengües, el dia que es va fer servir cada llengua per última vegada i l’últim país pel qual us va preguntar. No hi ha comptes ni publicitat.
+Llicències
+Enrere
+Cerca llengües
+Disponibles per baixar
+Cada llengua funciona en tots dos sentits amb totes les altres llengües d’aquest telèfon.
+Uns {1}
+Inclosa
+S’està baixant…
+La baixada ha fallat
+Suprimeix: {1}
+Voleu suprimir {1}?
+La podeu tornar a baixar més tard. Cal internet.
+Suprimeix
+Cancel·la
+{1} lliures en aquest telèfon
+Google ML Kit tradueix el text en aquest telèfon i no l’envia mai a Google. ML Kit sí que envia a Google dades d’ús i de diagnòstic: detalls del dispositiu i de l’aplicació, un identificador d’instal·lació, les llengües baixades i traduïdes, la llargada dels textos, els temps i els errors.
+Llengües seleccionades: {1}

@@ -1,0 +1,146 @@
+Bonvenon al LingoHawk
+Traduku dum vojaĝo, eĉ sen interreto. Konto ne necesas.
+Mi parolas
+Mi volas traduki al
+Elektu lingvon
+Daŭrigi
+Senkonektaj lingvoj
+Fonta lingvo: {1}. Ŝanĝi lingvon
+Cela lingvo: {1}. Ŝanĝi lingvon
+Interŝanĝi lingvojn
+Traduki el
+Traduki al
+Tajpu ĉi tie ({1})
+Forviŝi tekston
+Tradukante…
+Ne eblis traduki ĉi tiun tekston.
+Reprovi
+Originalo ({1})
+Maŝina traduko ({1})
+Kopii tradukon
+Tradukoj povas esti malĝustaj. Ne fidu ilin pri alergioj aŭ medicinaj krizoj.
+Kontroli la signifon ({1})
+Retradukite ({1})
+Se vi ne celis tion, provu diri ĝin pli simple.
+Ne eblis kontroli la tradukon.
+Aŭskulti ({1})
+Halti
+Elŝuti voĉon ({1})
+Ĉi tiu voĉo ankoraŭ ne estas en la telefono: {1}.
+Por voĉlegado necesas la senpaga parol-aplikaĵo de Google el Play Store.
+{1}: ankoraŭ neniu voĉo. Montru anstataŭe la tekston sur la ekrano.
+{1}: la senpaga aplikaĵo eSpeak NG povas laŭtlegi ĉi tiun lingvon. Ĝi sonas robote kaj ricevas nur la tekston, kiun ĝi legas. Viaj aliaj voĉoj restas samaj.
+Akiri eSpeak NG
+Uzi eSpeak NG
+Malfermu eSpeak NG unufoje por fini la agordon
+Robota voĉo
+Nur teksto
+La aŭdvida laŭteco estas malŝaltita. Plilaŭtigu ĝin por aŭdi la tradukon.
+Ne eblis laŭtlegi la tradukon. Montru anstataŭe la tekston sur la ekrano.
+Elekti voĉon
+Tuŝu voĉon por aŭdi ĝin.
+Voĉo {1}
+Vi estas senkonekta. Konektiĝu al la interreto por elŝuti ĉi tiun voĉon: {1}.
+Ĉi tiu voĉo ankoraŭ ne estas en la telefono: {1}. Vi povas elŝuti ĝin por senkonekta uzo aŭ uzi retan voĉon.
+Vi estas senkonekta. Konektiĝu al la interreto por elŝuti ĉi tiun voĉon aŭ uzi retan voĉon: {1}.
+Ĉi tiu voĉo disponeblas nur kun interreto: {1}.
+Ĉi tiu voĉo disponeblas nur kun interreto: {1}. Vi nun estas senkonekta.
+Kontrolante disponeblajn voĉojn…
+Ne eblis kontroli, ĉu ekzistas voĉo por ĉi tiu lingvo: {1}.
+Elŝutante voĉon ({1})…
+La elŝuto de ĉi tiu voĉo ne finiĝis: {1}.
+Malfermi voĉajn agordojn
+Aŭskulti rete
+Reta parolado povas sendi vian tradukitan tekston al la provizanto de la parolmodulo de via telefono. Senkonektaj voĉoj ne bezonas tion.
+Uzi retajn voĉojn
+Ne eblis atingi la retan voĉon. Provu denove.
+Escepto: se vi permesas retajn voĉojn, la tradukita teksto povas esti sendita al la provizanto de la parolmodulo de via telefono, kiam vi aŭskultas ĝin rete.
+Elŝutu por traduki: {1}
+{1} kaj {2}
+Poste ĝi funkcias sen interreto.
+Uzas ĉirkaŭ {1}. Libera spaco: {2}.
+Nuligi elŝuton
+Elŝuti
+Elŝuti per poŝtelefona reto
+Vi uzas poŝtelefonan reton. Konektiĝu al vifio por eviti kostojn.
+Vi estas senkonekta. Konektiĝu al interreto por elŝuti.
+Ne sufiĉas libera spaco. La elŝuto bezonas ĉirkaŭ {1}.
+Elŝutante: {1}…
+Atendante interretan konekton…
+La elŝuto malsukcesis. Kontrolu la konekton kaj provu denove.
+Voĉa enigo
+Paroli ({1})
+Paroli anstataŭ tajpi
+Voĉpakaĵo: {1}%
+Kontrolante la voĉpakaĵon…
+Aŭskultante… Tuŝu kiam vi finis
+Skribante tion, kion vi diris…
+Nenio estis komprenita. Provu denove pli proksime al la telefono.
+La voĉa enigo ne funkciis. Provu denove aŭ tajpu la tekston.
+Por paroli, permesu la mikrofonon al LingoHawk en la agordoj de Android. Vi ankoraŭ povas tajpi.
+La voĉa enigo pli ofte eraras en ĉi tiu lingvo: {1}. Kontrolu la tekston antaŭ ol uzi ĝin.
+Voĉa enigo ne haveblas por ĉi tiu lingvo: {1}. Vi povas tajpi la tekston.
+Ĉi tiu telefono ne povas uzi voĉan enigon. Vi povas tajpi la tekston.
+Parolu anstataŭ tajpi. Tio estas nedeviga: tajpado kaj tradukado funkcias sen ĝi.
+Unu voĉpakaĵo por ĉiuj ĉi tiuj eŭropaj lingvoj ({1}): {2}.
+Elŝuto: {1} MB. Ĝi restas en ĉi tiu telefono.
+Bezonas ĉirkaŭ {1} da libera spaco. Disponeble: {2}.
+Elŝuti voĉpakaĵon
+Elŝutante: {1} el {2} MB
+Atendante konekton: {1} el {2} MB
+Vi povas forlasi la aplikaĵon. La elŝuto daŭras.
+Kontrolante la voĉpakaĵon…
+La voĉpakaĵo estas instalita kaj funkcias sen interreto. Ĝi uzas {1} MB.
+Forigi voĉpakaĵon
+Ĉu forigi la voĉpakaĵon?
+Ne sufiĉis libera spaco por instali la voĉpakaĵon.
+Ne eblis instali la voĉpakaĵon. Elŝutu ĝin denove.
+Via parolo fariĝas teksto en ĉi tiu telefono. Registraĵoj neniam estas konservataj aŭ sendataj. La pakaĵo estas elŝutata de Hugging Face.
+Ŝajnas, ke vi estas ĉi tie: {1}. Ĉu traduki al: {2}?
+Uzi: {1}
+Ne nun
+Ŝajnas, ke vi estas ĉi tie: {1}. Vi jam uzas ĉi tiun lingvon: {2}.
+Ŝajnas, ke vi estas ĉi tie: {1}. La aplikaĵo ne havas lingvon por proponi, do elektu mem.
+Proponi la lokan lingvon
+Eltrovas, en kiu lando vi estas
+Ĉu uzi vian proksimuman lokon?
+La poŝtelefona reto ne diras, en kiu lando vi estas. La aplikaĵo povas serĉi vian proksimuman lokon unu fojon, nun. Tio bezonas interreton kaj sendas rondigitan pozicion (ĉirkaŭ 10 km) al Google por trovi la landon. Nenio estas konservata aŭ spurata.
+Uzi la lokon unu fojon
+Serĉante vian landon…
+Lokado estas malŝaltita en ĉi tiu telefono. Ŝaltu ĝin aŭ elektu la lingvon mem.
+Ne eblis trovi vian landon. Kontrolu la interretan konekton aŭ elektu la lingvon mem.
+Por liberigi spacon, la aplikaĵo forigis lingvojn neuzitajn dum 30 tagoj: {1}. Vi povas iam ajn elŝuti ilin denove.
+Bone
+Preparo: {1}
+Preta sen interreto: {1}
+Traduko
+Laŭtlegado
+En ĉi tiu telefono
+Ankoraŭ ne en ĉi tiu telefono
+Nedeviga. Tuŝu por akiri ĝin
+Ne disponebla: {1}
+Forigi neuzatajn lingvojn
+Post 30 tagoj sen uzo. Viaj nunaj lingvoj, kaj elŝutitaj sed ankoraŭ neuzitaj lingvoj, restas.
+Pri LingoHawk
+Privateco kaj permesiloj
+Versio {1}
+Senkonekta tradukilo por vojaĝantoj. LingoHawk estas libera programaro laŭ la permesilo GNU General Public License, versio 3, kaj venas sen ia ajn garantio.
+Privateco
+Tio, kion vi tajpas aŭ diras, restas en ĉi tiu telefono kaj ne estas konservata. La aplikaĵo memoras viajn du lingvojn, la lastan uzotagon de ĉiu lingvo kaj la lastan landon, pri kiu ĝi demandis vin. Ne estas konto nek reklamoj.
+Permesiloj
+Reen
+Serĉi lingvojn
+Elŝuteblaj
+Ĉiu lingvo funkcias ambaŭdirekte kun ĉiuj aliaj lingvoj en ĉi tiu telefono.
+Ĉirkaŭ {1}
+Inkluzivita
+Elŝutante…
+Elŝuto malsukcesis
+Forigi: {1}
+Ĉu forigi: {1}?
+Vi povas elŝuti ĝin denove poste. Tio bezonas interreton.
+Forigi
+Nuligi
+Libera spaco en la telefono: {1}
+Teksto estas tradukata en ĉi tiu telefono de Google ML Kit kaj neniam estas sendata al Google. Tamen ML Kit sendas al Google datumojn pri uzo kaj diagnozo: detalojn pri la aparato kaj aplikaĵo, instal-identigilon, la elŝutitajn kaj tradukitajn lingvojn, tekstolongojn, tempojn kaj erarojn.
+Elektitaj lingvoj: {1}

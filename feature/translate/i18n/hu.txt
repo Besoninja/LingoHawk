@@ -1,0 +1,146 @@
+Üdvözli a LingoHawk
+Fordítson utazás közben, akár internet nélkül is. Nem kell fiók.
+Ezen a nyelven beszélek
+Erre szeretnék fordítani
+Válasszon nyelvet
+Tovább
+Offline nyelvek
+Forrásnyelv: {1}. Nyelv módosítása
+Célnyelv: {1}. Nyelv módosítása
+Nyelvek felcserélése
+Forrásnyelv
+Célnyelv
+Írjon ide ({1})
+Szöveg törlése
+Fordítás…
+Ezt a szöveget nem sikerült lefordítani.
+Újra
+Eredeti ({1})
+Gépi fordítás ({1})
+Fordítás másolása
+A fordítások hibásak lehetnek. Allergia vagy orvosi vészhelyzet esetén ne hagyatkozzon rájuk.
+Jelentés ellenőrzése ({1})
+Visszafordítva ({1})
+Ha nem erre gondolt, próbálja egyszerűbben megfogalmazni.
+A fordítást nem sikerült ellenőrizni.
+Lejátszás ({1})
+Leállítás
+Hang letöltése ({1})
+Ez a hang még nincs a telefonon: {1}.
+A felolvasáshoz a Google ingyenes beszédalkalmazása szükséges a Play Áruházból.
+{1}: még nincs hang. Mutassa meg inkább a szöveget a képernyőn.
+{1}: az ingyenes eSpeak NG alkalmazás fel tudja olvasni ezt a nyelvet. Robotszerűen szól, és csak azt a szöveget kapja meg, amelyet felolvas. A többi hang nem változik.
+eSpeak NG letöltése
+eSpeak NG használata
+A beállítás befejezéséhez nyissa meg egyszer az eSpeak NG-t
+Robothang
+Csak szöveg
+A média hangereje ki van kapcsolva. Hangosítsa fel, hogy hallja a fordítást.
+A fordítást nem sikerült felolvasni. Mutassa meg inkább a szöveget a képernyőn.
+Hang kiválasztása
+Koppintson egy hangra a meghallgatásához.
+{1}. hang
+Ön offline. A hang letöltéséhez csatlakozzon az internethez: {1}.
+Ez a hang még nincs a telefonon: {1}. Letöltheti offline használatra, vagy használhat online hangot.
+Ön offline. A hang letöltéséhez vagy online hang használatához csatlakozzon az internethez: {1}.
+Ez a hang csak internetkapcsolattal érhető el: {1}.
+Ez a hang csak internetkapcsolattal érhető el: {1}. Ön jelenleg offline.
+Elérhető hangok ellenőrzése…
+Nem sikerült ellenőrizni, hogy van-e hang ehhez a nyelvhez: {1}.
+Hang letöltése folyamatban ({1})…
+Ennek a hangnak a letöltése nem fejeződött be: {1}.
+Hangbeállítások megnyitása
+Lejátszás online
+Az online felolvasás elküldheti a lefordított szöveget a telefon beszédmotorját nyújtó szolgáltatónak. Az offline hangokhoz erre nincs szükség.
+Online hangok használata
+Az online hang nem érhető el. Próbálja újra.
+Kivétel: ha engedélyezi az online hangokat, online lejátszáskor a lefordított szöveg elküldhető a telefon beszédmotorját nyújtó szolgáltatónak.
+Letöltés a fordításhoz: {1}
+{1} és {2}
+Utána internet nélkül is működik.
+Körülbelül {1} helyet foglal. Szabad hely: {2}.
+Letöltés megszakítása
+Letöltés
+Letöltés mobiladattal
+Mobiladatot használ. A költségek elkerüléséhez csatlakozzon Wi-Fi-hálózathoz.
+Nincs kapcsolat. A letöltéshez csatlakozzon az internethez.
+Nincs elég szabad hely. A letöltéshez körülbelül {1} szükséges.
+Letöltés: {1}…
+Várakozás internetkapcsolatra…
+A letöltés nem sikerült. Ellenőrizze a kapcsolatot, és próbálja újra.
+Hangbevitel
+Beszéljen ({1})
+Beszéd gépelés helyett
+Hangcsomag: {1}%
+Hangcsomag ellenőrzése…
+Hallgatom… Koppintson, ha befejezte
+Az elhangzottak leírása…
+Semmit sem sikerült megérteni. Próbálja újra, közelebb a telefonhoz.
+A hangbevitel nem működött. Próbálja újra, vagy írja be a szöveget.
+A beszédhez engedélyezze az Unilingónak a mikrofont az Android beállításaiban. Gépelni továbbra is lehet.
+A hangbevitel többet hibázik ezen a nyelven: {1}. Használat előtt ellenőrizze a szöveget.
+Ehhez a nyelvhez nincs hangbevitel: {1}. A szöveget begépelheti.
+Ezen a telefonon nem működik a hangbevitel. A szöveget begépelheti.
+Beszéljen gépelés helyett. Ez nem kötelező: a gépelés és a fordítás enélkül is működik.
+Egyetlen hangcsomag mindezekhez az európai nyelvekhez ({1}): {2}.
+Letöltés: {1} MB. Ezen a telefonon marad.
+Körülbelül {1} szabad hely kell hozzá. Elérhető: {2}.
+Hangcsomag letöltése
+Letöltés: {1} / {2} MB
+Várakozás kapcsolatra: {1} / {2} MB
+Kiléphet az alkalmazásból. A letöltés folytatódik.
+Hangcsomag ellenőrzése…
+A hangcsomag telepítve van, és internet nélkül is működik. {1} MB helyet foglal.
+Hangcsomag eltávolítása
+Eltávolítja a hangcsomagot?
+Nem volt elég szabad hely a hangcsomag telepítéséhez.
+A hangcsomagot nem sikerült telepíteni. Töltse le újra.
+A beszéd ezen a telefonon alakul szöveggé. A felvételeket soha nem tároljuk és nem küldjük el. A csomag a Hugging Face oldaláról töltődik le.
+Úgy tűnik, itt van: {1}. Fordítás erre: {2}?
+Ezt használom: {1}
+Most nem
+Úgy tűnik, itt van: {1}. Ezt a nyelvet már használja: {2}.
+Úgy tűnik, itt van: {1}. Az alkalmazás nem tud nyelvet javasolni, ezért válasszon egyet.
+Az itteni nyelv javaslata
+Megállapítja, melyik országban van
+Használja a hozzávetőleges helyét?
+A mobilhálózat nem jelzi, melyik országban van. Az alkalmazás most egyszer lekérdezheti a hozzávetőleges helyét. Ehhez internet kell, és egy kerekített helyet (körülbelül 10 km) küld a Google-nak az ország megállapításához. Semmit sem tárol és nem követ.
+Hely használata egyszer
+Az ország keresése…
+A helymeghatározás ki van kapcsolva ezen a telefonon. Kapcsolja be, vagy válasszon nyelvet.
+Az országot nem sikerült megállapítani. Ellenőrizze az internetkapcsolatot, vagy válasszon nyelvet.
+Helyfelszabadítás céljából az alkalmazás eltávolította a 30 napja nem használt nyelveket: {1}. Bármikor újra letöltheti őket.
+OK
+Felkészülés: {1}
+Internet nélkül is kész: {1}
+Fordítás
+Felolvasás
+Ezen a telefonon
+Még nincs ezen a telefonon
+Nem kötelező. Koppintson a beszerzéshez
+Nem érhető el: {1}
+Nem használt nyelvek eltávolítása
+30 nap használat nélkül. A jelenlegi nyelvei és a letöltött, de még nem használt nyelvek megmaradnak.
+A LingoHawk névjegye
+Adatvédelem és licencek
+Verzió: {1}
+Offline fordító utazóknak. A LingoHawk szabad szoftver a GNU General Public License 3-as verziója alatt, és semmilyen garanciát nem vállalunk rá.
+Adatvédelem
+Amit beír vagy mond, ezen a telefonon marad, és nem mentjük el. Az alkalmazás a két nyelvét, az egyes nyelvek utolsó használatának napját és az utolsó országot jegyzi meg, amelyről kérdezte. Nincs fiók és nincs reklám.
+Licencek
+Vissza
+Nyelvek keresése
+Letölthető
+Minden nyelv mindkét irányban működik a telefonon lévő összes többi nyelvvel.
+Körülbelül {1}
+Része az alkalmazásnak
+Letöltés…
+A letöltés nem sikerült
+Eltávolítás: {1}
+Eltávolítja? {1}
+Később újra letöltheti. Ehhez internet szükséges.
+Eltávolítás
+Mégse
+Szabad hely a telefonon: {1}
+A szöveget ezen a telefonon a Google ML Kit fordítja le, és soha nem küldi el a Google-nak. Az ML Kit azonban használati és diagnosztikai adatokat küld a Google-nak: az eszköz és az alkalmazás adatait, egy telepítési azonosítót, a letöltött és fordított nyelveket, a szövegek hosszát, az időket és a hibákat.
+Kiválasztott nyelvek: {1}

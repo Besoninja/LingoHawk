@@ -1,0 +1,42 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Kotlin
+.kotlin/
+
+# Secrets - never commit
+.env
+*.env.local
+backend/.env
+backend/secrets/
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Backend runtime data
+backend/data/
+
+# Test / E2E artefacts that may contain logs
+e2e/out/
+e2e/leak-harness/target/
+
+# Python
+__pycache__/

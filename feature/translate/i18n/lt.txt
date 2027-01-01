@@ -1,0 +1,146 @@
+Sveiki atvykę į „LingoHawk“
+Verskite keliaudami, net be interneto. Paskyros nereikia.
+Kalbu
+Noriu versti į
+Pasirinkite kalbą
+Tęsti
+Kalbos neprisijungus
+Šaltinio kalba: {1}. Keisti kalbą
+Tikslinė kalba: {1}. Keisti kalbą
+Sukeisti kalbas
+Versti iš
+Versti į
+Rašykite čia ({1})
+Išvalyti tekstą
+Verčiama…
+Šio teksto išversti nepavyko.
+Bandyti dar kartą
+Originalas ({1})
+Mašininis vertimas ({1})
+Kopijuoti vertimą
+Vertimai gali būti klaidingi. Nepasikliaukite jais dėl alergijų ar skubios medicinos pagalbos atvejais.
+Patikrinti prasmę ({1})
+Išversta atgal ({1})
+Jei turėjote omenyje ką kita, pabandykite pasakyti paprasčiau.
+Vertimo patikrinti nepavyko.
+Klausyti ({1})
+Stabdyti
+Atsisiųsti balsą ({1})
+Šio balso telefone dar nėra: {1}.
+Norint skaityti balsu, reikia nemokamos „Google“ kalbos programos iš „Play“ parduotuvės.
+{1}: balso dar nėra. Parodykite tekstą ekrane.
+{1}: nemokama programa eSpeak NG gali skaityti šia kalba balsu. Ji skamba kaip robotas ir gauna tik tekstą, kurį skaito. Kiti jūsų balsai nesikeičia.
+Gauti eSpeak NG
+Naudoti eSpeak NG
+Kartą atidarykite eSpeak NG, kad užbaigtumėte sąranką
+Roboto balsas
+Tik tekstas
+Medijos garsas išjungtas. Pagarsinkite, kad išgirstumėte vertimą.
+Vertimo perskaityti balsu nepavyko. Parodykite tekstą ekrane.
+Pasirinkti balsą
+Palieskite balsą, kad jį išgirstumėte.
+Balsas {1}
+Nesate prisijungę. Prisijunkite prie interneto, kad atsisiųstumėte šį balsą: {1}.
+Šio balso telefone dar nėra: {1}. Galite jį atsisiųsti naudoti be interneto arba naudoti internetinį balsą.
+Nesate prisijungę. Prisijunkite prie interneto, kad atsisiųstumėte šį balsą arba naudotumėte internetinį balsą: {1}.
+Šis balsas veikia tik prisijungus prie interneto: {1}.
+Šis balsas veikia tik prisijungus prie interneto: {1}. Šiuo metu nesate prisijungę.
+Tikrinama, kokie balsai yra…
+Nepavyko patikrinti, ar yra balsas šiai kalbai: {1}.
+Atsisiunčiamas balsas ({1})…
+Šis balsas nebuvo iki galo atsisiųstas: {1}.
+Atidaryti balso nustatymus
+Klausyti internetu
+Skaitant internetu išverstas tekstas gali būti siunčiamas jūsų telefono kalbos variklio teikėjui. Balsams be interneto to nereikia.
+Naudoti internetinius balsus
+Nepavyko pasiekti internetinio balso. Bandykite dar kartą.
+Išimtis: jei leidžiate internetinius balsus, klausantis internetu išverstas tekstas gali būti siunčiamas jūsų telefono kalbos variklio teikėjui.
+Atsisiųskite, kad galėtumėte versti: {1}
+{1} ir {2}
+Po to veikia be interneto.
+Užima apie {1}. Laisva vieta: {2}.
+Atšaukti atsisiuntimą
+Atsisiųsti
+Atsisiųsti mobiliaisiais duomenimis
+Naudojate mobiliuosius duomenis. Prisijunkite prie „Wi-Fi“, kad išvengtumėte mokesčių.
+Nesate prisijungę. Norėdami atsisiųsti, prisijunkite prie interneto.
+Nepakanka laisvos vietos. Atsisiuntimui reikia apie {1}.
+Atsisiunčiama: {1}…
+Laukiama interneto ryšio…
+Atsisiųsti nepavyko. Patikrinkite ryšį ir bandykite dar kartą.
+Įvestis balsu
+Kalbėkite ({1})
+Kalbėti, o ne rašyti
+Balso paketas: {1} %
+Tikrinamas balso paketas…
+Klausausi… Palieskite, kai baigsite
+Užrašoma, ką pasakėte…
+Nieko nepavyko suprasti. Bandykite dar kartą arčiau telefono.
+Įvestis balsu nesuveikė. Bandykite dar kartą arba parašykite tekstą.
+Norėdami kalbėti, „Android“ nustatymuose leiskite „LingoHawk“ naudoti mikrofoną. Rašyti vis tiek galite.
+Šia kalba įvestis balsu klysta dažniau: {1}. Prieš naudodami patikrinkite tekstą.
+Šiai kalbai įvesties balsu nėra: {1}. Galite parašyti tekstą.
+Šis telefonas nepalaiko įvesties balsu. Galite parašyti tekstą.
+Kalbėkite, o ne rašykite. Tai neprivaloma: rašymas ir vertimas veikia ir be to.
+Vienas balso paketas visoms šioms Europos kalboms ({1}): {2}.
+Atsisiuntimas: {1} MB. Lieka šiame telefone.
+Reikia apie {1} laisvos vietos. Yra: {2}.
+Atsisiųsti balso paketą
+Atsisiunčiama: {1} iš {2} MB
+Laukiama ryšio: {1} iš {2} MB
+Galite išeiti iš programos. Atsisiuntimas tęsis.
+Tikrinamas balso paketas…
+Balso paketas įdiegtas ir veikia be interneto. Jis užima {1} MB.
+Pašalinti balso paketą
+Pašalinti balso paketą?
+Balso paketui įdiegti nepakako laisvos vietos.
+Balso paketo įdiegti nepavyko. Atsisiųskite jį dar kartą.
+Jūsų kalba tekstu paverčiama šiame telefone. Įrašai niekada nesaugomi ir nesiunčiami. Paketas atsisiunčiamas iš „Hugging Face“.
+Atrodo, esate čia: {1}. Versti į: {2}?
+Naudoti: {1}
+Ne dabar
+Atrodo, esate čia: {1}. Šią kalbą jau naudojate: {2}.
+Atrodo, esate čia: {1}. Programa neturi kalbos, kurią galėtų pasiūlyti, todėl pasirinkite patys.
+Pasiūlyti vietinę kalbą
+Nustato, kurioje šalyje esate
+Naudoti apytikslę jūsų vietą?
+Mobiliojo ryšio tinklas nenurodo, kurioje šalyje esate. Programa dabar gali vieną kartą nustatyti apytikslę jūsų vietą. Tam reikia interneto, o šaliai nustatyti „Google“ nusiunčiama suapvalinta padėtis (apie 10 km). Niekas nesaugoma ir nesekama.
+Naudoti vietą vieną kartą
+Ieškoma jūsų šalies…
+Vietos nustatymas šiame telefone išjungtas. Įjunkite jį arba pasirinkite kalbą patys.
+Jūsų šalies nustatyti nepavyko. Patikrinkite interneto ryšį arba pasirinkite kalbą patys.
+Kad atlaisvintų vietos, programa pašalino 30 dienų nenaudotas kalbas: {1}. Bet kada galite jas atsisiųsti iš naujo.
+Gerai
+Pasiruošimas: {1}
+Paruošta be interneto: {1}
+Vertimas
+Skaitymas balsu
+Šiame telefone
+Dar nėra šiame telefone
+Neprivaloma. Palieskite, kad gautumėte
+Nėra: {1}
+Šalinti nenaudojamas kalbas
+Po 30 dienų be naudojimo. Dabartinės kalbos ir atsisiųstos, bet dar nenaudotos kalbos paliekamos.
+Apie „LingoHawk“
+Privatumas ir licencijos
+Versija {1}
+Vertėjas be interneto keliautojams. „LingoHawk“ yra laisvoji programinė įranga pagal GNU General Public License 3 versiją ir teikiama be jokios garantijos.
+Privatumas
+Tai, ką rašote ar sakote, lieka šiame telefone ir nėra išsaugoma. Programa prisimena dvi jūsų kalbas, paskutinę kiekvienos kalbos naudojimo dieną ir paskutinę šalį, dėl kurios jūsų klausė. Nėra nei paskyros, nei reklamų.
+Licencijos
+Atgal
+Ieškoti kalbų
+Galima atsisiųsti
+Kiekviena kalba veikia abiem kryptimis su visomis kitomis šio telefono kalbomis.
+Apie {1}
+Įtraukta
+Atsisiunčiama…
+Atsisiųsti nepavyko
+Pašalinti: {1}
+Pašalinti: {1}?
+Vėliau galėsite atsisiųsti iš naujo. Tam reikės interneto.
+Pašalinti
+Atšaukti
+Laisva vieta telefone: {1}
+Tekstą šiame telefone verčia „Google ML Kit“, ir jis niekada nesiunčiamas „Google“. Tačiau „ML Kit“ siunčia „Google“ naudojimo ir diagnostikos duomenis: įrenginio ir programos informaciją, įdiegimo ID, atsisiųstas ir verstas kalbas, tekstų ilgį, laiką ir klaidas.
+Pasirinktos kalbos: {1}

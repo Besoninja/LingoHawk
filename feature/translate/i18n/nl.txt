@@ -1,0 +1,146 @@
+Welkom bij LingoHawk
+Vertaal op reis, ook zonder internet. Je hebt geen account nodig.
+Ik spreek
+Ik wil vertalen naar
+Kies een taal
+Doorgaan
+Offline talen
+Brontaal: {1}. Taal wijzigen
+Doeltaal: {1}. Taal wijzigen
+Talen omwisselen
+Vertalen van
+Vertalen naar
+Typ hier ({1})
+Tekst wissen
+Vertalen…
+Deze tekst kon niet worden vertaald.
+Opnieuw proberen
+Origineel ({1})
+Automatische vertaling ({1})
+Vertaling kopiëren
+Vertalingen kunnen fout zijn. Vertrouw er niet op bij allergieën of medische noodgevallen.
+Betekenis controleren ({1})
+Terugvertaald ({1})
+Als je iets anders bedoelde, probeer het dan eenvoudiger te zeggen.
+De vertaling kon niet worden gecontroleerd.
+Afspelen ({1})
+Stoppen
+Stem downloaden ({1})
+Deze stem staat nog niet op de telefoon: {1}.
+Voor voorlezen is de gratis spraak-app van Google uit de Play Store nodig.
+{1}: nog geen stem. Laat de tekst op het scherm zien.
+{1}: de gratis app eSpeak NG kan deze taal voorlezen. De stem klinkt als een robot en de app krijgt alleen de tekst die wordt voorgelezen. Je andere stemmen blijven hetzelfde.
+eSpeak NG downloaden
+eSpeak NG gebruiken
+Open eSpeak NG één keer om de installatie af te ronden
+Robotstem
+Alleen tekst
+Het mediavolume staat uit. Zet het harder om de vertaling te horen.
+De vertaling kon niet worden voorgelezen. Laat de tekst op het scherm zien.
+Een stem kiezen
+Tik op een stem om die te horen.
+Stem {1}
+Je bent offline. Maak verbinding met internet om deze stem te downloaden: {1}.
+Deze stem staat nog niet op de telefoon: {1}. Je kunt hem downloaden voor offline gebruik of een online stem gebruiken.
+Je bent offline. Maak verbinding met internet om deze stem te downloaden of een online stem te gebruiken: {1}.
+Deze stem is alleen beschikbaar als je online bent: {1}.
+Deze stem is alleen beschikbaar als je online bent: {1}. Je bent nu offline.
+Beschikbare stemmen controleren…
+Kon niet controleren of er een stem is voor deze taal: {1}.
+Stem downloaden bezig ({1})…
+Deze stem is niet volledig gedownload: {1}.
+Steminstellingen openen
+Online afspelen
+Bij online voorlezen kan je vertaalde tekst naar de aanbieder van de spraakengine van je telefoon worden gestuurd. Offline stemmen hebben dit niet nodig.
+Online stemmen gebruiken
+De online stem was niet bereikbaar. Probeer het opnieuw.
+Uitzondering: als je online stemmen toestaat, kan de vertaalde tekst naar de aanbieder van de spraakengine van je telefoon worden gestuurd wanneer je die online afspeelt.
+Downloaden om te vertalen: {1}
+{1} en {2}
+Daarna werkt het zonder internet.
+Gebruikt ongeveer {1}. Vrije ruimte: {2}.
+Download annuleren
+Downloaden
+Downloaden met mobiele data
+Je gebruikt mobiele data. Maak verbinding met wifi om kosten te voorkomen.
+Je bent offline. Maak verbinding met internet om te downloaden.
+Niet genoeg vrije opslagruimte. Voor de download is ongeveer {1} nodig.
+Downloaden: {1}…
+Wachten op een internetverbinding…
+Het downloaden is mislukt. Controleer je verbinding en probeer het opnieuw.
+Spraakinvoer
+Spreek ({1})
+Spreken in plaats van typen
+Spraakpakket: {1}%
+Spraakpakket controleren…
+Ik luister… Tik als je klaar bent
+Opschrijven wat je zei…
+Er is niets verstaan. Probeer het opnieuw, dichter bij de telefoon.
+De spraakinvoer werkte niet. Probeer het opnieuw of typ de tekst.
+Geef LingoHawk in de instellingen van Android toegang tot de microfoon om te spreken. Typen kan nog steeds.
+Spraakinvoer maakt meer fouten in deze taal: {1}. Controleer de tekst voordat je hem gebruikt.
+Spraakinvoer is niet beschikbaar voor deze taal: {1}. Je kunt de tekst typen.
+Spraakinvoer werkt niet op deze telefoon. Je kunt de tekst typen.
+Spreek in plaats van te typen. Dit is optioneel: typen en vertalen werken ook zonder.
+Eén spraakpakket voor al deze Europese talen ({1}): {2}.
+Download: {1} MB. Het blijft op deze telefoon staan.
+Heeft ongeveer {1} vrije opslagruimte nodig. Beschikbaar: {2}.
+Spraakpakket downloaden
+Downloaden: {1} van {2} MB
+Wachten op verbinding: {1} van {2} MB
+Je kunt de app verlaten. De download gaat door.
+Spraakpakket controleren…
+Het spraakpakket is geïnstalleerd en werkt zonder internet. Het gebruikt {1} MB.
+Spraakpakket verwijderen
+Het spraakpakket verwijderen?
+Er was niet genoeg vrije ruimte om het spraakpakket te installeren.
+Het spraakpakket kon niet worden geïnstalleerd. Download het opnieuw.
+Je spraak wordt op deze telefoon omgezet in tekst. Opnamen worden nooit bewaard of verzonden. Het pakket wordt gedownload van Hugging Face.
+Je lijkt hier te zijn: {1}. Vertalen naar: {2}?
+{1} gebruiken
+Niet nu
+Je lijkt hier te zijn: {1}. Je gebruikt deze taal al: {2}.
+Je lijkt hier te zijn: {1}. De app heeft geen taal om voor te stellen, dus kies er zelf een.
+De taal van hier voorstellen
+Zoekt uit in welk land je bent
+Je geschatte locatie gebruiken?
+Het mobiele netwerk geeft niet aan in welk land je bent. De app kan nu één keer je geschatte locatie opzoeken. Daarvoor is internet nodig en er wordt een afgeronde positie (ongeveer 10 km) naar Google gestuurd om het land te vinden. Er wordt niets bewaard of gevolgd.
+Locatie één keer gebruiken
+Je land zoeken…
+Locatie staat uit op deze telefoon. Zet het aan of kies zelf de taal.
+Je land kon niet worden gevonden. Controleer je internetverbinding of kies zelf de taal.
+Om ruimte vrij te maken heeft de app talen verwijderd die 30 dagen niet zijn gebruikt: {1}. Je kunt ze altijd opnieuw downloaden.
+OK
+Voorbereiden: {1}
+Klaar zonder internet: {1}
+Vertaling
+Voorlezen
+Op deze telefoon
+Nog niet op deze telefoon
+Optioneel. Tik om op te halen
+Niet beschikbaar: {1}
+Ongebruikte talen verwijderen
+Na 30 dagen zonder gebruik. Je huidige talen en gedownloade talen die je nog niet hebt gebruikt, blijven staan.
+Over LingoHawk
+Privacy en licenties
+Versie {1}
+Een offline vertaler voor reizigers. LingoHawk is vrije software onder de GNU General Public License, versie 3, en wordt zonder enige garantie geleverd.
+Privacy
+Wat je typt of zegt blijft op deze telefoon en wordt niet bewaard. De app onthoudt je twee talen, de dag waarop elke taal voor het laatst is gebruikt en het laatste land waarover hij je iets vroeg. Er is geen account en geen reclame.
+Licenties
+Terug
+Talen zoeken
+Beschikbaar om te downloaden
+Elke taal werkt in beide richtingen met elke andere taal op deze telefoon.
+Ongeveer {1}
+Inbegrepen
+Downloaden…
+Downloaden mislukt
+Verwijderen: {1}
+{1} verwijderen?
+Je kunt het later opnieuw downloaden. Daarvoor is internet nodig.
+Verwijderen
+Annuleren
+{1} vrij op deze telefoon
+Tekst wordt op deze telefoon vertaald door Google ML Kit en nooit naar Google gestuurd. ML Kit stuurt wel gebruiks- en diagnosegegevens naar Google: gegevens over apparaat en app, een installatie-ID, welke talen zijn gedownload en vertaald, tekstlengtes, tijden en fouten.
+Geselecteerde talen: {1}

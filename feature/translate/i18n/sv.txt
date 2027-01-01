@@ -1,0 +1,146 @@
+Välkommen till LingoHawk
+Översätt på resan, även utan internet. Inget konto behövs.
+Jag talar
+Jag vill översätta till
+Välj språk
+Fortsätt
+Offlinespråk
+Från: {1}. Byt språk
+Till: {1}. Byt språk
+Byt plats på språken
+Översätt från
+Översätt till
+Skriv här ({1})
+Rensa texten
+Översätter…
+Texten kunde inte översättas.
+Försök igen
+Original ({1})
+Maskinöversättning ({1})
+Kopiera översättningen
+Översättningar kan vara fel. Lita inte på dem vid allergier eller medicinska nödsituationer.
+Kontrollera betydelsen ({1})
+Översatt tillbaka ({1})
+Om det inte var det du menade kan du försöka säga det enklare.
+Översättningen kunde inte kontrolleras.
+Lyssna ({1})
+Stoppa
+Ladda ned rösten ({1})
+Rösten finns inte på telefonen ännu: {1}.
+Uppläsning kräver Googles kostnadsfria talapp från Play Butik.
+{1}: ingen röst ännu. Visa texten på skärmen i stället.
+{1}: gratisappen eSpeak NG kan läsa upp det här språket. Den låter som en robot och får bara texten den läser. Dina andra röster förblir desamma.
+Hämta eSpeak NG
+Använd eSpeak NG
+Öppna eSpeak NG en gång för att slutföra konfigurationen
+Robotröst
+Endast text
+Medievolymen är avstängd. Höj den för att höra översättningen.
+Översättningen kunde inte läsas upp. Visa texten på skärmen i stället.
+Välj en röst
+Tryck på en röst för att höra den.
+Röst {1}
+Du är offline. Anslut till internet för att ladda ned rösten: {1}.
+Rösten finns inte på telefonen ännu: {1}. Du kan ladda ned den för användning offline eller använda en onlineröst.
+Du är offline. Anslut till internet för att ladda ned rösten eller använda en onlineröst: {1}.
+Rösten är bara tillgänglig när du är online: {1}.
+Rösten är bara tillgänglig när du är online: {1}. Du är offline just nu.
+Kontrollerar vilka röster som finns…
+Det gick inte att kontrollera om det finns en röst för språket: {1}.
+Laddar ned rösten ({1})…
+Rösten laddades inte ned helt: {1}.
+Öppna röstinställningar
+Lyssna online
+Uppläsning online kan skicka din översatta text till leverantören av telefonens talmotor. Offlineröster behöver inte det.
+Använd onlineröster
+Det gick inte att nå onlinerösten. Försök igen.
+Undantag: om du tillåter onlineröster kan den översatta texten skickas till leverantören av telefonens talmotor när du lyssnar online.
+Ladda ned för att översätta: {1}
+{1} och {2}
+Sedan fungerar det utan internet.
+Tar ungefär {1}. Ledigt utrymme: {2}.
+Avbryt nedladdningen
+Ladda ned
+Ladda ned med mobildata
+Du använder mobildata. Anslut till wifi för att undvika kostnader.
+Du är offline. Anslut till internet för att ladda ned.
+Inte tillräckligt med ledigt utrymme. Nedladdningen behöver ungefär {1}.
+Laddar ned: {1}…
+Väntar på internetanslutning…
+Nedladdningen misslyckades. Kontrollera anslutningen och försök igen.
+Röstinmatning
+Tala ({1})
+Tala i stället för att skriva
+Röstpaket: {1} %
+Kontrollerar röstpaketet…
+Lyssnar… Tryck när du är klar
+Skriver ned vad du sa…
+Inget uppfattades. Försök igen närmare telefonen.
+Röstinmatningen fungerade inte. Försök igen eller skriv texten.
+För att tala behöver du ge LingoHawk tillgång till mikrofonen i Androids inställningar. Du kan fortfarande skriva.
+Röstinmatningen gör fler fel på det här språket: {1}. Kontrollera texten innan du använder den.
+Röstinmatning finns inte för det här språket: {1}. Du kan skriva i stället.
+Telefonen klarar inte röstinmatning. Du kan skriva i stället.
+Tala i stället för att skriva. Det är valfritt: att skriva och översätta fungerar ändå.
+Ett röstpaket för alla dessa europeiska språk ({1}): {2}.
+Nedladdning: {1} MB. Det sparas på telefonen.
+Behöver ungefär {1} ledigt utrymme. Tillgängligt: {2}.
+Ladda ned röstpaketet
+Laddar ned: {1} av {2} MB
+Väntar på anslutning: {1} av {2} MB
+Du kan lämna appen. Nedladdningen fortsätter.
+Kontrollerar röstpaketet…
+Röstpaketet är installerat och fungerar utan internet. Det tar {1} MB.
+Ta bort röstpaketet
+Vill du ta bort röstpaketet?
+Det fanns inte tillräckligt med ledigt utrymme för röstpaketet.
+Röstpaketet kunde inte installeras. Ladda ned det igen.
+Ditt tal omvandlas till text på telefonen. Inspelningar sparas eller skickas aldrig. Paketet laddas ned från Hugging Face.
+Du verkar vara här: {1}. Översätta till: {2}?
+Använd {1}
+Inte nu
+Du verkar vara här: {1}. Du använder redan språket: {2}.
+Du verkar vara här: {1}. Appen har inget språk att föreslå, så välj ett själv.
+Föreslå språket här
+Tar reda på vilket land du är i
+Använda din ungefärliga plats?
+Mobilnätet anger inte vilket land du är i. Appen kan slå upp din ungefärliga plats en gång, nu. Det kräver internet och skickar en avrundad position (cirka 10 km) till Google för att hitta landet. Inget sparas eller spåras.
+Använd platsen en gång
+Letar efter ditt land…
+Platstjänster är avstängda på telefonen. Slå på dem eller välj språket själv.
+Ditt land kunde inte hittas. Kontrollera internetanslutningen eller välj språket själv.
+För att frigöra utrymme har appen tagit bort språk som inte använts på 30 dagar: {1}. Du kan ladda ned dem igen när du vill.
+OK
+Förbered: {1}
+Redo utan internet: {1}
+Översättning
+Uppläsning
+På telefonen
+Inte på telefonen ännu
+Valfritt. Tryck för att hämta
+Inte tillgängligt: {1}
+Ta bort oanvända språk
+Efter 30 dagar utan användning. Dina nuvarande språk och nedladdade språk som du inte har använt ännu behålls.
+Om LingoHawk
+Integritet och licenser
+Version {1}
+En offlineöversättare för resenärer. LingoHawk är fri programvara under GNU General Public License, version 3, och levereras utan någon garanti.
+Integritet
+Det du skriver eller säger stannar på telefonen och sparas inte. Appen sparar dina två språk, dagen då varje språk senast användes och det senaste landet den frågade dig om. Det finns inget konto och ingen reklam.
+Licenser
+Tillbaka
+Sök språk
+Kan laddas ned
+Varje språk fungerar i båda riktningarna med alla andra språk på telefonen.
+Ungefär {1}
+Ingår
+Laddar ned…
+Nedladdningen misslyckades
+Ta bort: {1}
+Vill du ta bort {1}?
+Du kan ladda ned det igen senare. Det kräver internet.
+Ta bort
+Avbryt
+{1} ledigt på telefonen
+Text översätts på telefonen av Google ML Kit och skickas aldrig till Google. ML Kit skickar däremot användnings- och diagnostikdata till Google: uppgifter om enhet och app, ett installations-ID, vilka språk som laddats ned och översatts, textlängder, tider och fel.
+Valda språk: {1}

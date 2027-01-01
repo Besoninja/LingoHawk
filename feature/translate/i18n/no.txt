@@ -1,0 +1,146 @@
+Velkommen til LingoHawk
+Oversett på reisen, også uten Internett. Du trenger ingen konto.
+Jeg snakker
+Jeg vil oversette til
+Velg et språk
+Fortsett
+Frakoblede språk
+Fra: {1}. Bytt språk
+Til: {1}. Bytt språk
+Bytt om på språkene
+Oversett fra
+Oversett til
+Skriv her ({1})
+Tøm teksten
+Oversetter…
+Teksten kunne ikke oversettes.
+Prøv igjen
+Original ({1})
+Maskinoversettelse ({1})
+Kopier oversettelsen
+Oversettelser kan være feil. Ikke stol på dem ved allergier eller medisinske nødsituasjoner.
+Sjekk betydningen ({1})
+Oversatt tilbake ({1})
+Hvis dette ikke var det du mente, kan du prøve å si det enklere.
+Oversettelsen kunne ikke sjekkes.
+Spill av ({1})
+Stopp
+Last ned stemmen ({1})
+Stemmen er ikke på telefonen ennå: {1}.
+Opplesing krever Googles gratis taleapp fra Play Butikk.
+{1}: ingen stemme ennå. Vis teksten på skjermen i stedet.
+{1}: gratisappen eSpeak NG kan lese dette språket høyt. Den høres ut som en robot og får bare teksten den leser. De andre stemmene dine forblir de samme.
+Skaff eSpeak NG
+Bruk eSpeak NG
+Åpne eSpeak NG én gang for å fullføre oppsettet
+Robotstemme
+Bare tekst
+Medievolumet er av. Skru det opp for å høre oversettelsen.
+Oversettelsen kunne ikke leses opp. Vis teksten på skjermen i stedet.
+Velg en stemme
+Trykk på en stemme for å høre den.
+Stemme {1}
+Du er frakoblet. Koble til Internett for å laste ned stemmen: {1}.
+Stemmen er ikke på telefonen ennå: {1}. Du kan laste den ned for bruk uten nett eller bruke en nettstemme.
+Du er frakoblet. Koble til Internett for å laste ned stemmen eller bruke en nettstemme: {1}.
+Stemmen er bare tilgjengelig når du er på nett: {1}.
+Stemmen er bare tilgjengelig når du er på nett: {1}. Du er frakoblet akkurat nå.
+Sjekker hvilke stemmer som finnes…
+Kunne ikke sjekke om det finnes en stemme for språket: {1}.
+Laster ned stemmen ({1})…
+Stemmen ble ikke lastet ned ferdig: {1}.
+Åpne stemmeinnstillinger
+Spill av på nett
+Tale på nett kan sende den oversatte teksten til leverandøren av telefonens talemotor. Frakoblede stemmer trenger ikke dette.
+Bruk nettstemmer
+Fikk ikke kontakt med nettstemmen. Prøv igjen.
+Unntak: Hvis du tillater nettstemmer, kan den oversatte teksten bli sendt til leverandøren av telefonens talemotor når du spiller den av på nett.
+Last ned for å oversette: {1}
+{1} og {2}
+Deretter virker det uten Internett.
+Bruker omtrent {1}. Ledig plass: {2}.
+Avbryt nedlastingen
+Last ned
+Last ned med mobildata
+Du bruker mobildata. Koble til Wi-Fi for å unngå kostnader.
+Du er frakoblet. Koble til Internett for å laste ned.
+Ikke nok ledig plass. Nedlastingen trenger omtrent {1}.
+Laster ned: {1}…
+Venter på internettforbindelse…
+Nedlastingen mislyktes. Sjekk forbindelsen og prøv igjen.
+Taleinndata
+Snakk ({1})
+Snakk i stedet for å skrive
+Stemmepakke: {1} %
+Sjekker stemmepakken…
+Lytter… Trykk når du er ferdig
+Skriver ned det du sa…
+Ingenting ble forstått. Prøv igjen nærmere telefonen.
+Taleinndata virket ikke. Prøv igjen, eller skriv teksten.
+For å snakke må du gi LingoHawk tilgang til mikrofonen i Android-innstillingene. Du kan fortsatt skrive.
+Taleinndata gjør flere feil på dette språket: {1}. Sjekk teksten før du bruker den.
+Taleinndata finnes ikke for dette språket: {1}. Du kan skrive i stedet.
+Telefonen kan ikke bruke taleinndata. Du kan skrive i stedet.
+Snakk i stedet for å skrive. Dette er valgfritt: Du kan skrive og oversette uten.
+Én stemmepakke for alle disse europeiske språkene ({1}): {2}.
+Nedlasting: {1} MB. Den blir på telefonen.
+Trenger omtrent {1} ledig plass. Tilgjengelig: {2}.
+Last ned stemmepakken
+Laster ned: {1} av {2} MB
+Venter på forbindelse: {1} av {2} MB
+Du kan forlate appen. Nedlastingen fortsetter.
+Sjekker stemmepakken…
+Stemmepakken er installert og virker uten Internett. Den bruker {1} MB.
+Fjern stemmepakken
+Vil du fjerne stemmepakken?
+Det var ikke nok ledig plass til å installere stemmepakken.
+Stemmepakken kunne ikke installeres. Last den ned på nytt.
+Talen din gjøres om til tekst på denne telefonen. Opptak blir aldri lagret eller sendt. Pakken lastes ned fra Hugging Face.
+Du ser ut til å være her: {1}. Oversette til: {2}?
+Bruk {1}
+Ikke nå
+Du ser ut til å være her: {1}. Du bruker allerede språket: {2}.
+Du ser ut til å være her: {1}. Appen har ikke noe språk å foreslå, så velg et selv.
+Foreslå språket her
+Finner ut hvilket land du er i
+Vil du bruke den omtrentlige posisjonen din?
+Mobilnettet oppgir ikke hvilket land du er i. Appen kan slå opp den omtrentlige posisjonen din én gang, nå. Det krever Internett og sender en avrundet posisjon (omtrent 10 km) til Google for å finne landet. Ingenting lagres eller spores.
+Bruk posisjonen én gang
+Finner landet ditt…
+Posisjon er slått av på telefonen. Slå den på, eller velg språket selv.
+Landet ditt ble ikke funnet. Sjekk internettforbindelsen, eller velg språket selv.
+For å frigjøre plass har appen fjernet språk som ikke er brukt på 30 dager: {1}. Du kan laste dem ned igjen når som helst.
+OK
+Gjør klart: {1}
+Klar uten Internett: {1}
+Oversettelse
+Opplesing
+På telefonen
+Ikke på telefonen ennå
+Valgfritt. Trykk for å hente
+Ikke tilgjengelig: {1}
+Fjern ubrukte språk
+Etter 30 dager uten bruk. Språkene du bruker nå, og nedlastede språk du ikke har brukt ennå, beholdes.
+Om LingoHawk
+Personvern og lisenser
+Versjon {1}
+En frakoblet oversetter for reisende. LingoHawk er fri programvare under GNU General Public License, versjon 3, og leveres uten noen form for garanti.
+Personvern
+Det du skriver eller sier, blir på telefonen og lagres ikke. Appen husker de to språkene dine, dagen hvert språk sist ble brukt, og det siste landet den spurte deg om. Det er ingen konto og ingen reklame.
+Lisenser
+Tilbake
+Søk etter språk
+Kan lastes ned
+Hvert språk virker i begge retninger med alle andre språk på telefonen.
+Omtrent {1}
+Inkludert
+Laster ned…
+Nedlastingen mislyktes
+Fjern: {1}
+Vil du fjerne {1}?
+Du kan laste det ned igjen senere. Det krever Internett.
+Fjern
+Avbryt
+{1} ledig på telefonen
+Tekst oversettes på telefonen av Google ML Kit og sendes aldri til Google. ML Kit sender derimot bruks- og diagnosedata til Google: opplysninger om enhet og app, en installasjons-ID, hvilke språk som er lastet ned og oversatt, tekstlengder, tider og feil.
+Valgte språk: {1}

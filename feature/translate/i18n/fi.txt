@@ -1,0 +1,146 @@
+Tervetuloa LingoHawkiin
+Käännä matkalla, myös ilman internetiä. Tiliä ei tarvita.
+Puhun kieltä
+Haluan kääntää kielelle
+Valitse kieli
+Jatka
+Offline-kielet
+Lähdekieli: {1}. Vaihda kieli
+Kohdekieli: {1}. Vaihda kieli
+Vaihda kielten paikkaa
+Lähdekieli
+Kohdekieli
+Kirjoita tähän ({1})
+Tyhjennä teksti
+Käännetään…
+Tätä tekstiä ei voitu kääntää.
+Yritä uudelleen
+Alkuperäinen ({1})
+Konekäännös ({1})
+Kopioi käännös
+Käännökset voivat olla vääriä. Älä luota niihin allergioissa tai lääketieteellisissä hätätilanteissa.
+Tarkista merkitys ({1})
+Käännetty takaisin ({1})
+Jos et tarkoittanut tätä, yritä sanoa se yksinkertaisemmin.
+Käännöstä ei voitu tarkistaa.
+Kuuntele ({1})
+Pysäytä
+Lataa ääni ({1})
+Tämä ääni ei ole vielä puhelimessa: {1}.
+Ääneen lukemiseen tarvitaan Googlen maksuton puhesovellus Play Kaupasta.
+{1}: ei vielä ääntä. Näytä teksti näytöltä.
+{1}: ilmainen sovellus eSpeak NG osaa lukea tätä kieltä ääneen. Se kuulostaa robotilta ja saa vain tekstin, jonka se lukee. Muut äänesi pysyvät ennallaan.
+Hanki eSpeak NG
+Käytä sovellusta eSpeak NG
+Avaa eSpeak NG kerran, niin käyttöönotto valmistuu
+Robottiääni
+Vain teksti
+Median äänenvoimakkuus on nollassa. Lisää ääntä, jotta kuulet käännöksen.
+Käännöstä ei voitu lukea ääneen. Näytä teksti näytöltä.
+Valitse ääni
+Kuuntele ääni napauttamalla sitä.
+Ääni {1}
+Olet offline-tilassa. Yhdistä internetiin, jotta voit ladata tämän äänen: {1}.
+Tämä ääni ei ole vielä puhelimessa: {1}. Voit ladata sen offline-käyttöön tai käyttää verkkoääntä.
+Olet offline-tilassa. Yhdistä internetiin, jotta voit ladata tämän äänen tai käyttää verkkoääntä: {1}.
+Tämä ääni on käytettävissä vain verkkoyhteydellä: {1}.
+Tämä ääni on käytettävissä vain verkkoyhteydellä: {1}. Olet nyt offline-tilassa.
+Tarkistetaan saatavilla olevia ääniä…
+Ei voitu tarkistaa, onko tälle kielelle ääntä: {1}.
+Ladataan ääntä ({1})…
+Tämän äänen lataus jäi kesken: {1}.
+Avaa ääniasetukset
+Kuuntele verkossa
+Verkkopuhe voi lähettää käännetyn tekstin puhelimesi puhemoottorin tarjoajalle. Offline-äänet eivät tarvitse tätä.
+Käytä verkkoääniä
+Verkkoääneen ei saatu yhteyttä. Yritä uudelleen.
+Poikkeus: jos sallit verkkoäänet, käännetty teksti voidaan lähettää puhelimesi puhemoottorin tarjoajalle, kun kuuntelet sen verkossa.
+Lataa kääntämistä varten: {1}
+{1} ja {2}
+Sen jälkeen toimii ilman internetiä.
+Vie noin {1}. Vapaata tilaa: {2}.
+Peruuta lataus
+Lataa
+Lataa mobiilidatalla
+Käytät mobiilidataa. Yhdistä Wi-Fiin, jotta vältät kulut.
+Olet offline-tilassa. Yhdistä internetiin ladataksesi.
+Vapaata tilaa ei ole tarpeeksi. Lataus tarvitsee noin {1}.
+Ladataan: {1}…
+Odotetaan internetyhteyttä…
+Lataus epäonnistui. Tarkista yhteys ja yritä uudelleen.
+Puhesyöttö
+Puhu ({1})
+Puhu kirjoittamisen sijaan
+Äänipaketti: {1} %
+Tarkistetaan äänipakettia…
+Kuunnellaan… Napauta, kun olet valmis
+Kirjoitetaan puhettasi…
+Puheesta ei saatu selvää. Yritä uudelleen lähempänä puhelinta.
+Puhesyöttö ei toiminut. Yritä uudelleen tai kirjoita teksti.
+Salli LingoHawkille mikrofoni Androidin asetuksissa, jos haluat puhua. Voit silti kirjoittaa.
+Puhesyöttö tekee enemmän virheitä tällä kielellä: {1}. Tarkista teksti ennen käyttöä.
+Puhesyöttö ei ole saatavilla tälle kielelle: {1}. Voit kirjoittaa tekstin.
+Puhesyöttö ei toimi tässä puhelimessa. Voit kirjoittaa tekstin.
+Puhu kirjoittamisen sijaan. Tämä on valinnaista: kirjoittaminen ja kääntäminen toimivat ilmankin.
+Yksi äänipaketti kaikille näille Euroopan kielille ({1}): {2}.
+Lataus: {1} Mt. Se jää tähän puhelimeen.
+Tarvitsee noin {1} vapaata tilaa. Käytettävissä: {2}.
+Lataa äänipaketti
+Ladataan: {1} / {2} Mt
+Odotetaan yhteyttä: {1} / {2} Mt
+Voit poistua sovelluksesta. Lataus jatkuu.
+Tarkistetaan äänipakettia…
+Äänipaketti on asennettu ja toimii ilman internetiä. Se vie {1} Mt.
+Poista äänipaketti
+Poistetaanko äänipaketti?
+Vapaata tilaa ei ollut tarpeeksi äänipaketin asentamiseen.
+Äänipakettia ei voitu asentaa. Lataa se uudelleen.
+Puheesi muutetaan tekstiksi tässä puhelimessa. Tallenteita ei koskaan säilytetä eikä lähetetä. Paketti ladataan Hugging Face -palvelusta.
+Näytät olevan täällä: {1}. Käännetäänkö kielelle: {2}?
+Käytä: {1}
+Ei nyt
+Näytät olevan täällä: {1}. Käytät jo tätä kieltä: {2}.
+Näytät olevan täällä: {1}. Sovelluksella ei ole kieltä ehdotettavaksi, joten valitse se itse.
+Ehdota paikallista kieltä
+Selvittää, missä maassa olet
+Käytetäänkö likimääräistä sijaintiasi?
+Mobiiliverkko ei kerro, missä maassa olet. Sovellus voi hakea likimääräisen sijaintisi kerran, nyt. Tämä vaatii internetin ja lähettää pyöristetyn sijainnin (noin 10 km) Googlelle maan selvittämiseksi. Mitään ei tallenneta eikä seurata.
+Käytä sijaintia kerran
+Etsitään maatasi…
+Sijainti on pois päältä tässä puhelimessa. Ota se käyttöön tai valitse kieli itse.
+Maatasi ei löytynyt. Tarkista internetyhteys tai valitse kieli itse.
+Sovellus vapautti tilaa ja poisti kielet, joita ei ole käytetty 30 päivään: {1}. Voit ladata ne uudelleen milloin tahansa.
+OK
+Valmistaudu: {1}
+Valmis ilman internetiä: {1}
+Käännös
+Ääneen lukeminen
+Tässä puhelimessa
+Ei vielä tässä puhelimessa
+Valinnainen. Hae napauttamalla
+Ei saatavilla: {1}
+Poista käyttämättömät kielet
+Kun kieltä ei ole käytetty 30 päivään. Nykyiset kielesi sekä ladatut, vielä käyttämättömät kielet säilyvät.
+Tietoja LingoHawkista
+Tietosuoja ja lisenssit
+Versio {1}
+Offline-kääntäjä matkailijoille. LingoHawk on vapaa ohjelmisto, jonka lisenssi on GNU General Public License, versio 3, eikä sillä ole mitään takuuta.
+Tietosuoja
+Se, mitä kirjoitat tai sanot, pysyy tässä puhelimessa eikä sitä tallenneta. Sovellus muistaa kaksi kieltäsi, päivän, jolloin kutakin kieltä viimeksi käytettiin, ja viimeisen maan, josta se kysyi. Tiliä tai mainoksia ei ole.
+Lisenssit
+Takaisin
+Hae kieliä
+Ladattavissa
+Jokainen kieli toimii molempiin suuntiin kaikkien muiden puhelimen kielten kanssa.
+Noin {1}
+Sisältyy
+Ladataan…
+Lataus epäonnistui
+Poista: {1}
+Poistetaanko {1}?
+Voit ladata sen myöhemmin uudelleen. Se vaatii internetin.
+Poista
+Peruuta
+Vapaata tilaa puhelimessa: {1}
+Google ML Kit kääntää tekstin tässä puhelimessa, eikä tekstiä koskaan lähetetä Googlelle. ML Kit lähettää kuitenkin Googlelle käyttö- ja diagnostiikkatietoja: tietoja laitteesta ja sovelluksesta, asennustunnuksen, ladatut ja käännetyt kielet, tekstien pituudet, ajat ja virheet.
+Valitut kielet: {1}

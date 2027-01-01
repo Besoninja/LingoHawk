@@ -1,0 +1,146 @@
+Velkomin í LingoHawk
+Þýddu á ferðalaginu, jafnvel án nets. Enginn aðgangur nauðsynlegur.
+Ég tala
+Ég vil þýða á
+Veldu tungumál
+Áfram
+Tungumál án nets
+Frummál: {1}. Skipta um tungumál
+Markmál: {1}. Skipta um tungumál
+Víxla tungumálum
+Þýða úr
+Þýða á
+Skrifaðu hér ({1})
+Hreinsa texta
+Þýði…
+Ekki tókst að þýða þennan texta.
+Reyna aftur
+Frumtexti ({1})
+Vélþýðing ({1})
+Afrita þýðingu
+Þýðingar geta verið rangar. Ekki treysta á þær vegna ofnæmis eða í læknisfræðilegum neyðartilvikum.
+Athuga merkingu ({1})
+Þýtt til baka ({1})
+Ef þetta er ekki það sem þú áttir við skaltu reyna að segja það á einfaldari hátt.
+Ekki tókst að athuga þýðinguna.
+Hlusta ({1})
+Stöðva
+Sækja rödd ({1})
+Þessi rödd er ekki enn í símanum: {1}.
+Til að lesa upphátt þarf ókeypis talforrit Google úr Play Store.
+{1}: engin rödd enn. Sýndu textann á skjánum í staðinn.
+{1}: ókeypis forritið eSpeak NG getur lesið þetta tungumál upphátt. Það hljómar eins og vélmenni og fær aðeins textann sem það les. Hinar raddirnar þínar breytast ekki.
+Sækja eSpeak NG
+Nota eSpeak NG
+Opnaðu eSpeak NG einu sinni til að ljúka uppsetningu
+Vélmennarödd
+Aðeins texti
+Slökkt er á hljóðstyrk margmiðlunar. Hækkaðu til að heyra þýðinguna.
+Ekki tókst að lesa þýðinguna upphátt. Sýndu textann á skjánum í staðinn.
+Velja rödd
+Ýttu á rödd til að heyra hana.
+Rödd {1}
+Þú ert án nettengingar. Tengstu netinu til að sækja þessa rödd: {1}.
+Þessi rödd er ekki enn í símanum: {1}. Þú getur sótt hana til að nota án nets eða notað netrödd.
+Þú ert án nettengingar. Tengstu netinu til að sækja þessa rödd eða nota netrödd: {1}.
+Þessi rödd er aðeins í boði með nettengingu: {1}.
+Þessi rödd er aðeins í boði með nettengingu: {1}. Þú ert án nettengingar núna.
+Athuga hvaða raddir eru í boði…
+Ekki tókst að athuga hvort til er rödd fyrir þetta tungumál: {1}.
+Sæki rödd ({1})…
+Niðurhali þessarar raddar lauk ekki: {1}.
+Opna raddstillingar
+Hlusta á netinu
+Upplestur á netinu getur sent þýdda textann til þjónustuaðila talgervilsins í símanum. Raddir án nets þurfa þess ekki.
+Nota netraddir
+Ekki náðist samband við netröddina. Reyndu aftur.
+Undantekning: ef þú leyfir netraddir getur þýddi textinn verið sendur til þjónustuaðila talgervilsins í símanum þegar þú hlustar á netinu.
+Sækja til að þýða: {1}
+{1} og {2}
+Eftir það virkar þetta án nets.
+Notar um {1}. Laust pláss: {2}.
+Hætta við niðurhal
+Sækja
+Sækja með farsímagögnum
+Þú ert að nota farsímagögn. Tengstu Wi-Fi til að forðast kostnað.
+Þú ert án nettengingar. Tengstu netinu til að sækja.
+Ekki nóg laust pláss. Niðurhalið þarf um {1}.
+Sæki: {1}…
+Bíð eftir nettengingu…
+Niðurhalið mistókst. Athugaðu tenginguna og reyndu aftur.
+Raddinnsláttur
+Tala ({1})
+Tala í stað þess að skrifa
+Raddpakki: {1}%
+Athuga raddpakkann…
+Hlusta… Ýttu þegar þú ert búin(n)
+Skrifa niður það sem þú sagðir…
+Ekkert skildist. Reyndu aftur nær símanum.
+Raddinnsláttur virkaði ekki. Reyndu aftur eða skrifaðu textann.
+Til að tala þarftu að leyfa LingoHawk að nota hljóðnemann í stillingum Android. Þú getur áfram skrifað.
+Raddinnsláttur gerir fleiri villur á þessu tungumáli: {1}. Athugaðu textann áður en þú notar hann.
+Raddinnsláttur er ekki í boði fyrir þetta tungumál: {1}. Þú getur skrifað textann.
+Þessi sími ræður ekki við raddinnslátt. Þú getur skrifað textann.
+Talaðu í stað þess að skrifa. Þetta er valfrjálst: skrif og þýðingar virka án þess.
+Einn raddpakki fyrir öll þessi evrópsku tungumál ({1}): {2}.
+Niðurhal: {1} MB. Hann geymist í þessum síma.
+Þarf um {1} af lausu plássi. Í boði: {2}.
+Sækja raddpakka
+Sæki: {1} af {2} MB
+Bíð eftir tengingu: {1} af {2} MB
+Þú getur farið úr forritinu. Niðurhalið heldur áfram.
+Athuga raddpakkann…
+Raddpakkinn er uppsettur og virkar án nets. Hann notar {1} MB.
+Fjarlægja raddpakka
+Fjarlægja raddpakkann?
+Ekki var nóg laust pláss til að setja upp raddpakkann.
+Ekki tókst að setja upp raddpakkann. Sæktu hann aftur.
+Tali þínu er breytt í texta í þessum síma. Upptökur eru aldrei vistaðar eða sendar. Pakkinn er sóttur frá Hugging Face.
+Þú virðist vera hér: {1}. Þýða á: {2}?
+Nota: {1}
+Ekki núna
+Þú virðist vera hér: {1}. Þú notar þetta tungumál nú þegar: {2}.
+Þú virðist vera hér: {1}. Forritið hefur ekkert tungumál til að stinga upp á, svo veldu sjálf(ur).
+Stinga upp á tungumálinu hér
+Finnur út í hvaða landi þú ert
+Nota áætlaða staðsetningu þína?
+Farsímanetið segir ekki í hvaða landi þú ert. Forritið getur flett upp áætlaðri staðsetningu þinni einu sinni, núna. Til þess þarf net og námunduð staðsetning (um 10 km) er send til Google til að finna landið. Ekkert er vistað eða rakið.
+Nota staðsetningu einu sinni
+Finn landið þitt…
+Slökkt er á staðsetningu í þessum síma. Kveiktu á henni eða veldu tungumálið sjálf(ur).
+Landið þitt fannst ekki. Athugaðu nettenginguna eða veldu tungumálið sjálf(ur).
+Til að losa pláss fjarlægði forritið tungumál sem höfðu ekki verið notuð í 30 daga: {1}. Þú getur sótt þau aftur hvenær sem er.
+Í lagi
+Undirbúningur: {1}
+Tilbúið án nets: {1}
+Þýðing
+Upplestur
+Í þessum síma
+Ekki enn í þessum síma
+Valfrjálst. Ýttu til að sækja
+Ekki í boði: {1}
+Fjarlægja ónotuð tungumál
+Eftir 30 daga án notkunar. Núverandi tungumálum þínum og sóttum tungumálum sem þú hefur ekki enn notað er haldið.
+Um LingoHawk
+Persónuvernd og leyfi
+Útgáfa {1}
+Þýðandi án nets fyrir ferðalanga. LingoHawk er frjáls hugbúnaður með GNU General Public License, útgáfu 3, og er án allrar ábyrgðar.
+Persónuvernd
+Það sem þú skrifar eða segir er áfram í þessum síma og er ekki vistað. Forritið man tungumálin þín tvö, daginn sem hvert tungumál var síðast notað og síðasta landið sem það spurði þig um. Enginn aðgangur og engar auglýsingar.
+Leyfi
+Til baka
+Leita að tungumálum
+Hægt að sækja
+Hvert tungumál virkar í báðar áttir með öllum öðrum tungumálum í þessum síma.
+Um {1}
+Innifalið
+Sæki…
+Niðurhal mistókst
+Fjarlægja: {1}
+Fjarlægja: {1}?
+Þú getur sótt það aftur síðar. Til þess þarf net.
+Fjarlægja
+Hætta við
+Laust pláss í símanum: {1}
+Google ML Kit þýðir textann í þessum síma og hann er aldrei sendur til Google. ML Kit sendir þó notkunar- og greiningargögn til Google: upplýsingar um tæki og forrit, uppsetningarauðkenni, hvaða tungumál eru sótt og þýdd, lengd texta, tíma og villur.
+Valin tungumál: {1}

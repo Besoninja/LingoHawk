@@ -1,0 +1,146 @@
+Vitajte v LingoHawk
+Prekladajte na cestách, aj bez internetu. Účet nie je potrebný.
+Hovorím jazykom
+Chcem prekladať do
+Vyberte jazyk
+Pokračovať
+Offline jazyky
+Zdrojový jazyk: {1}. Zmeniť jazyk
+Cieľový jazyk: {1}. Zmeniť jazyk
+Vymeniť jazyky
+Preložiť z
+Preložiť do
+Píšte sem ({1})
+Vymazať text
+Prekladá sa…
+Tento text sa nepodarilo preložiť.
+Skúsiť znova
+Originál ({1})
+Strojový preklad ({1})
+Kopírovať preklad
+Preklady môžu byť nesprávne. Nespoliehajte sa na ne pri alergiách ani v naliehavých zdravotných situáciách.
+Overiť význam ({1})
+Preložené späť ({1})
+Ak ste mysleli niečo iné, skúste to povedať jednoduchšie.
+Preklad sa nepodarilo overiť.
+Prehrať ({1})
+Zastaviť
+Stiahnuť hlas ({1})
+Tento hlas ešte nie je v telefóne: {1}.
+Čítanie nahlas vyžaduje bezplatnú hlasovú aplikáciu Google z Obchodu Play.
+{1}: zatiaľ žiadny hlas. Ukážte namiesto toho text na obrazovke.
+{1}: bezplatná aplikácia eSpeak NG dokáže tento jazyk čítať nahlas. Znie ako robot a dostáva len text, ktorý číta. Vaše ostatné hlasy zostanú rovnaké.
+Získať eSpeak NG
+Používať eSpeak NG
+Raz otvorte eSpeak NG a dokončite nastavenie
+Robotický hlas
+Len text
+Hlasitosť médií je vypnutá. Zvýšte ju, aby ste preklad počuli.
+Preklad sa nepodarilo prečítať nahlas. Ukážte namiesto toho text na obrazovke.
+Vybrať hlas
+Ťuknutím na hlas si ho vypočujete.
+Hlas {1}
+Ste offline. Pripojte sa k internetu a stiahnite tento hlas: {1}.
+Tento hlas ešte nie je v telefóne: {1}. Môžete ho stiahnuť na použitie offline alebo použiť online hlas.
+Ste offline. Pripojte sa k internetu, aby ste mohli stiahnuť tento hlas alebo použiť online hlas: {1}.
+Tento hlas je dostupný, len keď ste online: {1}.
+Tento hlas je dostupný, len keď ste online: {1}. Práve ste offline.
+Zisťuje sa dostupnosť hlasov…
+Nepodarilo sa zistiť, či existuje hlas pre tento jazyk: {1}.
+Sťahuje sa hlas ({1})…
+Sťahovanie tohto hlasu sa nedokončilo: {1}.
+Otvoriť nastavenia hlasu
+Prehrať online
+Pri prehrávaní online sa preložený text môže odoslať poskytovateľovi hlasového modulu telefónu. Offline hlasy to nepotrebujú.
+Používať online hlasy
+Online hlas nie je dosiahnuteľný. Skúste to znova.
+Výnimka: ak povolíte online hlasy, preložený text sa pri prehrávaní online môže odoslať poskytovateľovi hlasového modulu telefónu.
+Stiahnuť na preklad: {1}
+{1} a {2}
+Potom to funguje bez internetu.
+Zaberie asi {1}. Voľné miesto: {2}.
+Zrušiť sťahovanie
+Stiahnuť
+Stiahnuť cez mobilné dáta
+Používate mobilné dáta. Pripojte sa k Wi-Fi, aby ste sa vyhli poplatkom.
+Ste offline. Na stiahnutie sa pripojte k internetu.
+Nedostatok voľného miesta. Na stiahnutie treba asi {1}.
+Sťahuje sa: {1}…
+Čaká sa na pripojenie k internetu…
+Sťahovanie zlyhalo. Skontrolujte pripojenie a skúste to znova.
+Hlasové zadávanie
+Hovoriť ({1})
+Hovoriť namiesto písania
+Hlasový balík: {1} %
+Kontroluje sa hlasový balík…
+Počúvam… Ťuknite, keď skončíte
+Zapisuje sa, čo ste povedali…
+Nič nebolo rozumieť. Skúste to znova bližšie k telefónu.
+Hlasové zadávanie nefungovalo. Skúste to znova alebo text napíšte.
+Ak chcete hovoriť, povoľte pre LingoHawk mikrofón v nastaveniach systému Android. Písať môžete aj naďalej.
+Hlasové zadávanie robí v tomto jazyku viac chýb: {1}. Skôr než text použijete, skontrolujte ho.
+Hlasové zadávanie nie je pre tento jazyk k dispozícii: {1}. Text môžete napísať.
+Tento telefón hlasové zadávanie nezvládne. Text môžete napísať.
+Hovorte namiesto písania. Je to voliteľné: písanie aj preklad fungujú aj bez toho.
+Jeden hlasový balík pre všetky tieto európske jazyky ({1}): {2}.
+Na stiahnutie: {1} MB. Zostane v tomto telefóne.
+Treba asi {1} voľného miesta. K dispozícii: {2}.
+Stiahnuť hlasový balík
+Sťahuje sa: {1} z {2} MB
+Čaká sa na pripojenie: {1} z {2} MB
+Aplikáciu môžete opustiť. Sťahovanie pokračuje.
+Kontroluje sa hlasový balík…
+Hlasový balík je nainštalovaný a funguje bez internetu. Zaberá {1} MB.
+Odstrániť hlasový balík
+Odstrániť hlasový balík?
+Na inštaláciu hlasového balíka nebol dostatok voľného miesta.
+Hlasový balík sa nepodarilo nainštalovať. Stiahnite ho znova.
+Vaša reč sa mení na text v tomto telefóne. Nahrávky sa nikdy neukladajú ani neodosielajú. Balík sa sťahuje zo služby Hugging Face.
+Zdá sa, že ste tu: {1}. Prekladať do: {2}?
+Použiť: {1}
+Teraz nie
+Zdá sa, že ste tu: {1}. Tento jazyk už používate: {2}.
+Zdá sa, že ste tu: {1}. Aplikácia nemá aký jazyk navrhnúť, vyberte si ho sami.
+Navrhnúť miestny jazyk
+Zistí, v ktorej krajine ste
+Použiť vašu približnú polohu?
+Mobilná sieť neuvádza, v ktorej krajine ste. Aplikácia môže teraz raz zistiť vašu približnú polohu. Vyžaduje to internet a odošle zaokrúhlenú polohu (asi 10 km) spoločnosti Google, aby zistila krajinu. Nič sa neukladá ani nesleduje.
+Použiť polohu raz
+Hľadá sa vaša krajina…
+Poloha je v tomto telefóne vypnutá. Zapnite ju alebo si vyberte jazyk sami.
+Vašu krajinu sa nepodarilo zistiť. Skontrolujte pripojenie k internetu alebo si vyberte jazyk sami.
+Na uvoľnenie miesta aplikácia odstránila jazyky nepoužité 30 dní: {1}. Kedykoľvek ich môžete stiahnuť znova.
+OK
+Pripraviť: {1}
+Pripravené bez internetu: {1}
+Preklad
+Čítanie nahlas
+V tomto telefóne
+Zatiaľ nie je v tomto telefóne
+Voliteľné. Ťuknutím získate
+Nie je k dispozícii: {1}
+Odstraňovať nepoužívané jazyky
+Po 30 dňoch bez použitia. Vaše súčasné jazyky a stiahnuté, ale zatiaľ nepoužité jazyky zostanú.
+O aplikácii LingoHawk
+Súkromie a licencie
+Verzia {1}
+Offline prekladač pre cestovateľov. LingoHawk je slobodný softvér pod licenciou GNU General Public License, verzia 3, a poskytuje sa bez akejkoľvek záruky.
+Súkromie
+Čo napíšete alebo poviete, zostáva v tomto telefóne a neukladá sa. Aplikácia si pamätá vaše dva jazyky, deň posledného použitia každého jazyka a poslednú krajinu, na ktorú sa vás opýtala. Nie je tu žiadny účet ani reklamy.
+Licencie
+Späť
+Hľadať jazyky
+K dispozícii na stiahnutie
+Každý jazyk funguje oboma smermi so všetkými ostatnými jazykmi v tomto telefóne.
+Asi {1}
+Súčasť aplikácie
+Sťahuje sa…
+Sťahovanie zlyhalo
+Odstrániť: {1}
+Odstrániť: {1}?
+Neskôr ho môžete stiahnuť znova. Bude treba internet.
+Odstrániť
+Zrušiť
+Voľné miesto v telefóne: {1}
+Text prekladá v tomto telefóne Google ML Kit a nikdy sa neodosiela spoločnosti Google. ML Kit však spoločnosti Google odosiela údaje o používaní a diagnostike: podrobnosti o zariadení a aplikácii, ID inštalácie, stiahnuté a prekladané jazyky, dĺžky textov, časy a chyby.
+Vybrané jazyky: {1}

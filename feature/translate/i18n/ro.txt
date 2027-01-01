@@ -1,0 +1,146 @@
+Bun venit la LingoHawk
+Tradu în călătorii, chiar și fără internet. Nu ai nevoie de cont.
+Vorbesc
+Vreau să traduc în
+Alege o limbă
+Continuă
+Limbi offline
+Limba sursă: {1}. Schimbă limba
+Limba țintă: {1}. Schimbă limba
+Inversează limbile
+Tradu din
+Tradu în
+Scrie aici ({1})
+Șterge textul
+Se traduce…
+Acest text nu a putut fi tradus.
+Încearcă din nou
+Original ({1})
+Traducere automată ({1})
+Copiază traducerea
+Traducerile pot fi greșite. Nu te baza pe ele pentru alergii sau urgențe medicale.
+Verifică sensul ({1})
+Tradus înapoi ({1})
+Dacă nu asta ai vrut să spui, încearcă să spui mai simplu.
+Traducerea nu a putut fi verificată.
+Ascultă ({1})
+Oprește
+Descarcă vocea ({1})
+Această voce nu este încă pe telefon: {1}.
+Pentru citirea cu voce tare este necesară aplicația de vorbire gratuită Google din Magazin Play.
+{1}: încă nu există o voce. Arată textul de pe ecran.
+{1}: aplicația gratuită eSpeak NG poate citi această limbă cu voce tare. Sună robotic și primește doar textul pe care îl citește. Celelalte voci rămân la fel.
+Obține eSpeak NG
+Folosește eSpeak NG
+Deschideți eSpeak NG o dată pentru a finaliza configurarea
+Voce robotică
+Doar text
+Volumul media este oprit. Mărește-l ca să auzi traducerea.
+Traducerea nu a putut fi citită cu voce tare. Arată textul de pe ecran.
+Alege o voce
+Atinge o voce ca să o auzi.
+Vocea {1}
+Ești offline. Conectează-te la internet pentru a descărca această voce: {1}.
+Această voce nu este încă pe telefon: {1}. O poți descărca pentru utilizare offline sau poți folosi o voce online.
+Ești offline. Conectează-te la internet pentru a descărca această voce sau a folosi o voce online: {1}.
+Această voce este disponibilă doar când ești online: {1}.
+Această voce este disponibilă doar când ești online: {1}. Acum ești offline.
+Se verifică vocile disponibile…
+Nu s-a putut verifica dacă există o voce pentru această limbă: {1}.
+Se descarcă vocea ({1})…
+Descărcarea acestei voci nu s-a încheiat: {1}.
+Deschide setările de voce
+Ascultă online
+Redarea online poate trimite textul tradus către furnizorul motorului vocal al telefonului. Vocile offline nu au nevoie de acest lucru.
+Folosește voci online
+Vocea online nu a putut fi contactată. Încearcă din nou.
+Excepție: dacă permiți vocile online, textul tradus poate fi trimis către furnizorul motorului vocal al telefonului când îl asculți online.
+Descarcă pentru a traduce: {1}
+{1} și {2}
+Apoi funcționează fără internet.
+Ocupă aproximativ {1}. Spațiu liber: {2}.
+Anulează descărcarea
+Descarcă
+Descarcă prin date mobile
+Folosești date mobile. Conectează-te la Wi-Fi ca să eviți costurile.
+Ești offline. Conectează-te la internet pentru a descărca.
+Spațiu liber insuficient. Descărcarea are nevoie de aproximativ {1}.
+Se descarcă: {1}…
+Se așteaptă conexiunea la internet…
+Descărcarea a eșuat. Verifică conexiunea și încearcă din nou.
+Introducere vocală
+Vorbește ({1})
+Vorbește în loc să scrii
+Pachet vocal: {1}%
+Se verifică pachetul vocal…
+Te ascult… Atinge când ai terminat
+Se scrie ce ai spus…
+Nu s-a înțeles nimic. Încearcă din nou mai aproape de telefon.
+Introducerea vocală nu a funcționat. Încearcă din nou sau scrie textul.
+Ca să vorbești, permite microfonul pentru LingoHawk în setările Android. Poți scrie în continuare.
+Introducerea vocală greșește mai des în această limbă: {1}. Verifică textul înainte să îl folosești.
+Introducerea vocală nu este disponibilă pentru această limbă: {1}. Poți scrie textul.
+Acest telefon nu acceptă introducerea vocală. Poți scrie textul.
+Vorbește în loc să scrii. Este opțional: scrisul și traducerea funcționează și fără.
+Un singur pachet vocal pentru toate aceste limbi europene ({1}): {2}.
+Descărcare: {1} MB. Rămâne pe acest telefon.
+Are nevoie de aproximativ {1} spațiu liber. Disponibil: {2}.
+Descarcă pachetul vocal
+Se descarcă: {1} din {2} MB
+Se așteaptă conexiunea: {1} din {2} MB
+Poți ieși din aplicație. Descărcarea continuă.
+Se verifică pachetul vocal…
+Pachetul vocal este instalat și funcționează fără internet. Ocupă {1} MB.
+Elimină pachetul vocal
+Elimini pachetul vocal?
+Nu a fost destul spațiu liber pentru a instala pachetul vocal.
+Pachetul vocal nu a putut fi instalat. Descarcă-l din nou.
+Vorbirea ta este transformată în text pe acest telefon. Înregistrările nu sunt niciodată salvate sau trimise. Pachetul se descarcă de pe Hugging Face.
+Se pare că ești aici: {1}. Traduci în: {2}?
+Folosește: {1}
+Nu acum
+Se pare că ești aici: {1}. Folosești deja această limbă: {2}.
+Se pare că ești aici: {1}. Aplicația nu are o limbă de sugerat, așa că alege una.
+Sugerează limba de aici
+Află în ce țară ești
+Folosești locația aproximativă?
+Rețeaua mobilă nu indică în ce țară ești. Aplicația poate căuta locația ta aproximativă o singură dată, acum. Are nevoie de internet și trimite la Google o poziție rotunjită (aproximativ 10 km) pentru a găsi țara. Nimic nu este salvat sau urmărit.
+Folosește locația o dată
+Se caută țara ta…
+Locația este dezactivată pe acest telefon. Activeaz-o sau alege tu limba.
+Țara ta nu a putut fi găsită. Verifică conexiunea la internet sau alege tu limba.
+Pentru a elibera spațiu, aplicația a eliminat limbi nefolosite de 30 de zile: {1}. Le poți descărca din nou oricând.
+OK
+Pregătește: {1}
+Gata fără internet: {1}
+Traducere
+Citire cu voce tare
+Pe acest telefon
+Încă nu este pe acest telefon
+Opțional. Atinge pentru a obține
+Indisponibil: {1}
+Elimină limbile nefolosite
+După 30 de zile fără utilizare. Limbile tale actuale și cele descărcate, dar încă nefolosite, sunt păstrate.
+Despre LingoHawk
+Confidențialitate și licențe
+Versiunea {1}
+Un traducător offline pentru călători. LingoHawk este software liber sub Licența Publică Generală GNU, versiunea 3, și este oferit fără nicio garanție.
+Confidențialitate
+Ce scrii sau spui rămâne pe acest telefon și nu este salvat. Aplicația păstrează cele două limbi ale tale, ziua ultimei utilizări a fiecărei limbi și ultima țară despre care te-a întrebat. Nu există cont și nici reclame.
+Licențe
+Înapoi
+Caută limbi
+Disponibile pentru descărcare
+Fiecare limbă funcționează în ambele sensuri cu toate celelalte limbi de pe acest telefon.
+Aproximativ {1}
+Inclusă
+Se descarcă…
+Descărcarea a eșuat
+Elimină: {1}
+Elimini: {1}?
+O poți descărca din nou mai târziu. Este nevoie de internet.
+Elimină
+Anulează
+Spațiu liber pe telefon: {1}
+Textul este tradus pe acest telefon de Google ML Kit și nu este trimis niciodată la Google. ML Kit trimite însă la Google date de utilizare și diagnosticare: detalii despre dispozitiv și aplicație, un ID de instalare, limbile descărcate și traduse, lungimea textelor, duratele și erorile.
+Limbi selectate: {1}

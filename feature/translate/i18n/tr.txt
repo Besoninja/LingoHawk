@@ -1,0 +1,146 @@
+LingoHawk’a hoş geldiniz
+Yolculukta internet olmadan bile çeviri yapın. Hesap gerekmez.
+Konuştuğum dil
+Çevirmek istediğim dil
+Dil seçin
+Devam
+Çevrimdışı diller
+Kaynak dil: {1}. Dili değiştir
+Hedef dil: {1}. Dili değiştir
+Dilleri değiştir
+Kaynak dil
+Hedef dil
+Buraya yazın ({1})
+Metni temizle
+Çevriliyor…
+Bu metin çevrilemedi.
+Tekrar dene
+Özgün metin ({1})
+Makine çevirisi ({1})
+Çeviriyi kopyala
+Çeviriler yanlış olabilir. Alerji veya acil tıbbi durumlarda çevirilere güvenmeyin.
+Anlamı kontrol et ({1})
+Geri çevrildi ({1})
+Bunu kastetmediyseniz daha basit bir şekilde söylemeyi deneyin.
+Çeviri kontrol edilemedi.
+Dinle ({1})
+Durdur
+Sesi indir ({1})
+Bu ses henüz telefonda yok: {1}.
+Sesli okuma için Google’ın Play Store’daki ücretsiz konuşma uygulaması gerekir.
+{1}: henüz ses yok. Bunun yerine ekrandaki metni gösterin.
+{1}: ücretsiz eSpeak NG uygulaması bu dili sesli okuyabilir. Robot gibi konuşur ve yalnızca okuduğu metni alır. Diğer sesleriniz aynı kalır.
+eSpeak NG'yi edin
+eSpeak NG'yi kullan
+Kurulumu tamamlamak için eSpeak NG'yi bir kez açın
+Robot sesi
+Yalnızca metin
+Medya sesi kapalı. Çeviriyi duymak için sesi açın.
+Çeviri sesli okunamadı. Bunun yerine ekrandaki metni gösterin.
+Ses seç
+Dinlemek için bir sese dokunun.
+Ses {1}
+Çevrimdışısınız. Bu sesi indirmek için internete bağlanın: {1}.
+Bu ses henüz telefonda yok: {1}. Çevrimdışı kullanmak için indirebilir veya çevrimiçi bir ses kullanabilirsiniz.
+Çevrimdışısınız. Bu sesi indirmek veya çevrimiçi bir ses kullanmak için internete bağlanın: {1}.
+Bu ses yalnızca çevrimiçiyken kullanılabilir: {1}.
+Bu ses yalnızca çevrimiçiyken kullanılabilir: {1}. Şu anda çevrimdışısınız.
+Kullanılabilir sesler denetleniyor…
+Bu dil için ses olup olmadığı denetlenemedi: {1}.
+Ses indiriliyor ({1})…
+Bu sesin indirilmesi tamamlanmadı: {1}.
+Ses ayarlarını aç
+Çevrimiçi dinle
+Çevrimiçi seslendirme, çevrilen metninizi telefonunuzun konuşma motorunun sağlayıcısına gönderebilir. Çevrimdışı sesler buna gerek duymaz.
+Çevrimiçi sesleri kullan
+Çevrimiçi sese ulaşılamadı. Tekrar deneyin.
+İstisna: çevrimiçi seslere izin verirseniz, çevrimiçi dinlediğinizde çevrilen metin telefonunuzun konuşma motorunun sağlayıcısına gönderilebilir.
+Çeviri için indirin: {1}
+{1} ve {2}
+Sonrasında internet olmadan çalışır.
+Yaklaşık {1} yer kaplar. Boş alan: {2}.
+İndirmeyi iptal et
+İndir
+Mobil veriyle indir
+Mobil veri kullanıyorsunuz. Ücret ödememek için Wi-Fi’ye bağlanın.
+Çevrimdışısınız. İndirmek için internete bağlanın.
+Yeterli boş alan yok. İndirme için yaklaşık {1} gerekiyor.
+İndiriliyor: {1}…
+İnternet bağlantısı bekleniyor…
+İndirme başarısız oldu. Bağlantınızı kontrol edip tekrar deneyin.
+Sesli giriş
+Konuş ({1})
+Yazmak yerine konuş
+Ses paketi: %{1}
+Ses paketi kontrol ediliyor…
+Dinliyorum… Bitince dokunun
+Söyledikleriniz yazılıyor…
+Hiçbir şey anlaşılamadı. Telefona daha yakın tekrar deneyin.
+Sesli giriş çalışmadı. Tekrar deneyin veya metni yazın.
+Konuşmak için Android ayarlarından LingoHawk’a mikrofon izni verin. Yazmaya devam edebilirsiniz.
+Sesli giriş bu dilde daha çok hata yapar: {1}. Metni kullanmadan önce kontrol edin.
+Bu dil için sesli giriş yok: {1}. Bunun yerine yazabilirsiniz.
+Bu telefonda sesli giriş çalışmaz. Bunun yerine yazabilirsiniz.
+Yazmak yerine konuşun. İsteğe bağlıdır: yazma ve çeviri bu olmadan da çalışır.
+Tüm bu Avrupa dilleri için tek ses paketi ({1}): {2}.
+İndirme: {1} MB. Bu telefonda kalır.
+Yaklaşık {1} boş alan gerekir. Kullanılabilir: {2}.
+Ses paketini indir
+İndiriliyor: {1} / {2} MB
+Bağlantı bekleniyor: {1} / {2} MB
+Uygulamadan çıkabilirsiniz. İndirme devam eder.
+Ses paketi kontrol ediliyor…
+Ses paketi yüklendi ve internet olmadan çalışır. {1} MB yer kaplar.
+Ses paketini kaldır
+Ses paketi kaldırılsın mı?
+Ses paketini yüklemek için yeterli boş alan yoktu.
+Ses paketi yüklenemedi. Yeniden indirin.
+Konuşmanız bu telefonda metne dönüştürülür. Kayıtlar asla saklanmaz veya gönderilmez. Paket Hugging Face’ten indirilir.
+Burada görünüyorsunuz: {1}. Şu dile çevrilsin mi: {2}?
+Kullan: {1}
+Şimdi değil
+Burada görünüyorsunuz: {1}. Bu dili zaten kullanıyorsunuz: {2}.
+Burada görünüyorsunuz: {1}. Uygulamanın önerebileceği bir dil yok, lütfen kendiniz seçin.
+Buranın dilini öner
+Hangi ülkede olduğunuzu bulur
+Yaklaşık konumunuz kullanılsın mı?
+Mobil ağ hangi ülkede olduğunuzu bildirmiyor. Uygulama yaklaşık konumunuza şimdi bir kez bakabilir. Bunun için internet gerekir ve ülkeyi bulmak için Google’a yuvarlanmış bir konum (yaklaşık 10 km) gönderilir. Hiçbir şey saklanmaz veya izlenmez.
+Konumu bir kez kullan
+Ülkeniz bulunuyor…
+Bu telefonda konum kapalı. Açın veya dili kendiniz seçin.
+Ülkeniz bulunamadı. İnternet bağlantınızı kontrol edin veya dili kendiniz seçin.
+Yer açmak için uygulama 30 gündür kullanılmayan dilleri kaldırdı: {1}. İstediğiniz zaman yeniden indirebilirsiniz.
+Tamam
+Hazırlık: {1}
+İnternetsiz hazır: {1}
+Çeviri
+Sesli okuma
+Bu telefonda
+Henüz bu telefonda değil
+İsteğe bağlı. İndirmek için dokunun
+Kullanılamıyor: {1}
+Kullanılmayan dilleri kaldır
+30 gün kullanılmadığında. Şu anki dilleriniz ve indirip henüz kullanmadığınız diller kalır.
+LingoHawk hakkında
+Gizlilik ve lisanslar
+Sürüm {1}
+Gezginler için çevrimdışı çevirmen. LingoHawk, GNU Genel Kamu Lisansı sürüm 3 altında özgür yazılımdır ve hiçbir garanti verilmez.
+Gizlilik
+Yazdıklarınız ve söyledikleriniz bu telefonda kalır ve saklanmaz. Uygulama iki dilinizi, her dilin son kullanıldığı günü ve size sorduğu son ülkeyi hatırlar. Hesap ve reklam yoktur.
+Lisanslar
+Geri
+Dil ara
+İndirilebilir
+Her dil, bu telefondaki diğer tüm dillerle iki yönde de çalışır.
+Yaklaşık {1}
+Dahil
+İndiriliyor…
+İndirme başarısız
+Kaldır: {1}
+Kaldırılsın mı? {1}
+Daha sonra yeniden indirebilirsiniz. Bunun için internet gerekir.
+Kaldır
+İptal
+Telefonda boş alan: {1}
+Metin bu telefonda Google ML Kit tarafından çevrilir ve asla Google’a gönderilmez. Ancak ML Kit, Google’a kullanım ve tanılama verileri gönderir: cihaz ve uygulama ayrıntıları, bir yükleme kimliği, indirilen ve çevrilen diller, metin uzunlukları, süreler ve hatalar.
+Seçilen dil sayısı: {1}

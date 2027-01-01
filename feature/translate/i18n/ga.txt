@@ -1,0 +1,146 @@
+Fáilte go LingoHawk
+Aistrigh agus tú ag taisteal, fiú gan idirlíon. Níl cuntas ag teastáil.
+Labhraím
+Ba mhaith liom aistriú go
+Roghnaigh teanga
+Ar aghaidh
+Teangacha as líne
+Teanga foinse: {1}. Athraigh an teanga
+Sprioctheanga: {1}. Athraigh an teanga
+Malartaigh na teangacha
+Aistrigh ó
+Aistrigh go
+Scríobh anseo ({1})
+Glan an téacs
+Ag aistriú…
+Níorbh fhéidir an téacs seo a aistriú.
+Triail arís
+Bunleagan ({1})
+Meaisínaistriúchán ({1})
+Cóipeáil an t-aistriúchán
+D’fhéadfadh aistriúcháin a bheith mícheart. Ná bí ag brath orthu i gcás ailléirgí nó éigeandálaí míochaine.
+Seiceáil an bhrí ({1})
+Aistrithe ar ais ({1})
+Murab é sin a bhí i gceist agat, triail é a rá ar bhealach níos simplí.
+Níorbh fhéidir an t-aistriúchán a sheiceáil.
+Éist ({1})
+Stop
+Íoslódáil an guth ({1})
+Níl an guth seo ar an nguthán fós: {1}.
+Chun léamh os ard, tá aip chainte Google ag teastáil. Tá sí saor in aisce sa Play Store.
+{1}: níl aon ghuth ann fós. Taispeáin an téacs ar an scáileán ina ionad sin.
+{1}: is féidir leis an aip saor in aisce eSpeak NG an teanga seo a léamh os ard. Tá fuaim róbait uirthi agus ní fhaigheann sí ach an téacs a léann sí. Fanann do ghuthanna eile mar atá.
+Faigh eSpeak NG
+Úsáid eSpeak NG
+Oscail eSpeak NG uair amháin chun an socrú a chríochnú
+Guth róbatach
+Téacs amháin
+Tá fuaim na meán múchta. Ardaigh í chun an t-aistriúchán a chloisteáil.
+Níorbh fhéidir an t-aistriúchán a léamh os ard. Taispeáin an téacs ar an scáileán ina ionad sin.
+Roghnaigh guth
+Tapáil guth chun é a chloisteáil.
+Guth {1}
+Tá tú as líne. Ceangail leis an idirlíon chun an guth seo a íoslódáil: {1}.
+Níl an guth seo ar an nguthán fós: {1}. Is féidir leat é a íoslódáil le húsáid as líne nó guth ar líne a úsáid.
+Tá tú as líne. Ceangail leis an idirlíon chun an guth seo a íoslódáil nó guth ar líne a úsáid: {1}.
+Níl an guth seo ar fáil ach nuair atá tú ar líne: {1}.
+Níl an guth seo ar fáil ach nuair atá tú ar líne: {1}. Tá tú as líne faoi láthair.
+Ag seiceáil na nguthanna atá ar fáil…
+Níorbh fhéidir a sheiceáil an bhfuil guth ann don teanga seo: {1}.
+An guth á íoslódáil ({1})…
+Níor críochnaíodh íoslódáil an ghutha seo: {1}.
+Oscail socruithe gutha
+Éist ar líne
+D’fhéadfadh caint ar líne do théacs aistrithe a sheoladh chuig soláthraí inneall cainte do ghutháin. Ní gá é sin do ghuthanna as líne.
+Úsáid guthanna ar líne
+Níorbh fhéidir teacht ar an nguth ar líne. Bain triail eile as.
+Eisceacht: má cheadaíonn tú guthanna ar líne, d’fhéadfaí an téacs aistrithe a sheoladh chuig soláthraí inneall cainte do ghutháin nuair a éisteann tú leis ar líne.
+Íoslódáil chun aistriú: {1}
+{1} agus {2}
+Oibríonn sé gan idirlíon ina dhiaidh sin.
+Úsáideann sé thart ar {1}. Spás saor: {2}.
+Cealaigh an íoslódáil
+Íoslódáil
+Íoslódáil le sonraí soghluaiste
+Tá sonraí soghluaiste in úsáid agat. Ceangail le Wi-Fi chun costais a sheachaint.
+Tá tú as líne. Ceangail leis an idirlíon chun íoslódáil.
+Níl go leor spáis shaoir ann. Teastaíonn thart ar {1} don íoslódáil.
+Á íoslódáil: {1}…
+Ag fanacht le ceangal idirlín…
+Theip ar an íoslódáil. Seiceáil an ceangal agus triail arís.
+Ionchur gutha
+Labhair ({1})
+Labhair in áit scríobh
+Pacáiste gutha: {1}%
+An pacáiste gutha á sheiceáil…
+Ag éisteacht… Tapáil nuair a bheidh tú réidh
+An méid a dúirt tú á scríobh…
+Níor tuigeadh aon rud. Triail arís níos gaire don ghuthán.
+Níor oibrigh an t-ionchur gutha. Triail arís, nó scríobh an téacs.
+Chun labhairt, ceadaigh an micreafón do LingoHawk i socruithe Android. Is féidir leat scríobh fós.
+Déanann an t-ionchur gutha níos mó botún sa teanga seo: {1}. Seiceáil an téacs sula n-úsáidfidh tú é.
+Níl ionchur gutha ar fáil don teanga seo: {1}. Is féidir leat an téacs a scríobh.
+Ní oibríonn ionchur gutha ar an nguthán seo. Is féidir leat an téacs a scríobh.
+Labhair in áit scríobh. Tá sé seo roghnach: oibríonn scríobh agus aistriú gan é.
+Pacáiste gutha amháin do na teangacha Eorpacha seo ar fad ({1}): {2}.
+Íoslódáil: {1} MB. Fanann sé ar an nguthán seo.
+Teastaíonn thart ar {1} de spás saor. Ar fáil: {2}.
+Íoslódáil an pacáiste gutha
+Á íoslódáil: {1} as {2} MB
+Ag fanacht le ceangal: {1} as {2} MB
+Is féidir leat an aip a fhágáil. Leanfaidh an íoslódáil ar aghaidh.
+An pacáiste gutha á sheiceáil…
+Tá an pacáiste gutha suiteáilte agus oibríonn sé gan idirlíon. Úsáideann sé {1} MB.
+Bain an pacáiste gutha
+An bhfuil tú ag iarraidh an pacáiste gutha a bhaint?
+Ní raibh go leor spáis shaoir ann chun an pacáiste gutha a shuiteáil.
+Níorbh fhéidir an pacáiste gutha a shuiteáil. Íoslódáil arís é.
+Déantar téacs de do chuid cainte ar an nguthán seo. Ní shábháiltear ná ní sheoltar taifeadtaí riamh. Íoslódáiltear an pacáiste ó Hugging Face.
+Is cosúil go bhfuil tú anseo: {1}. Aistriú go: {2}?
+Úsáid {1}
+Ní anois
+Is cosúil go bhfuil tú anseo: {1}. Tá an teanga seo in úsáid agat cheana: {2}.
+Is cosúil go bhfuil tú anseo: {1}. Níl teanga ag an aip le moladh, mar sin roghnaigh ceann tú féin.
+Mol an teanga áitiúil
+Faigheann sé amach cén tír ina bhfuil tú
+An úsáidfear do shuíomh measta?
+Ní deir an líonra soghluaiste cén tír ina bhfuil tú. Is féidir leis an aip do shuíomh measta a lorg uair amháin, anois. Teastaíonn idirlíon chuige sin agus seoltar suíomh slánaithe (thart ar 10 km) chuig Google chun an tír a aimsiú. Ní shábháiltear ná ní rianaítear aon rud.
+Úsáid an suíomh uair amháin
+Do thír á lorg…
+Tá an suíomh múchta ar an nguthán seo. Cas air é, nó roghnaigh an teanga tú féin.
+Níorbh fhéidir do thír a aimsiú. Seiceáil an ceangal idirlín, nó roghnaigh an teanga tú féin.
+Chun spás a shaoradh, bhain an aip teangacha nár úsáideadh le 30 lá: {1}. Is féidir leat iad a íoslódáil arís am ar bith.
+OK
+Ullmhú: {1}
+Réidh gan idirlíon: {1}
+Aistriúchán
+Léamh os ard
+Ar an nguthán seo
+Níl sé ar an nguthán seo fós
+Roghnach. Tapáil chun é a fháil
+Níl sé ar fáil: {1}
+Bain teangacha nach n-úsáidtear
+Tar éis 30 lá gan úsáid. Coinnítear do theangacha reatha agus teangacha íoslódáilte nár úsáid tú fós.
+Maidir le LingoHawk
+Príobháideachas agus ceadúnais
+Leagan {1}
+Aistritheoir as líne do thaistealaithe. Is saorbhogearra é LingoHawk faoin GNU General Public License, leagan 3, agus níl baránta ar bith leis.
+Príobháideachas
+Fanann an méid a scríobhann nó a deir tú ar an nguthán seo agus ní shábháiltear é. Cuimhníonn an aip ar do dhá theanga, ar an lá deireanach a úsáideadh gach teanga, agus ar an tír dheireanach ar fhiafraigh sí díot fúithi. Níl cuntas ná fógraí ann.
+Ceadúnais
+Siar
+Cuardaigh teangacha
+Ar fáil le híoslódáil
+Oibríonn gach teanga sa dá threo le gach teanga eile ar an nguthán seo.
+Thart ar {1}
+San áireamh
+Á íoslódáil…
+Theip ar an íoslódáil
+Bain: {1}
+{1} a bhaint?
+Is féidir leat é a íoslódáil arís níos déanaí. Teastaíonn idirlíon chuige sin.
+Bain
+Cealaigh
+Spás saor ar an nguthán: {1}
+Aistríonn Google ML Kit an téacs ar an nguthán seo agus ní sheoltar chuig Google riamh é. Seolann ML Kit sonraí úsáide agus diagnóiseacha chuig Google, áfach: sonraí faoin ngléas agus faoin aip, aitheantas suiteála, na teangacha a íoslódáladh agus a aistríodh, fad na dtéacsanna, amanna agus earráidí.
+Teangacha roghnaithe: {1}

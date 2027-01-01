@@ -1,0 +1,146 @@
+Tere tulemast LingoHawkisse
+Tõlgi reisil, ka ilma internetita. Kontot pole vaja.
+Räägin keelt
+Soovin tõlkida keelde
+Vali keel
+Jätka
+Võrguühenduseta keeled
+Lähtekeel: {1}. Muuda keelt
+Sihtkeel: {1}. Muuda keelt
+Vaheta keeled
+Lähtekeel
+Sihtkeel
+Kirjuta siia ({1})
+Kustuta tekst
+Tõlgitakse…
+Seda teksti ei õnnestunud tõlkida.
+Proovi uuesti
+Originaal ({1})
+Masintõlge ({1})
+Kopeeri tõlge
+Tõlked võivad olla valed. Ära toetu neile allergiate ega meditsiiniliste hädaolukordade puhul.
+Kontrolli tähendust ({1})
+Tagasi tõlgitud ({1})
+Kui sa ei mõelnud seda, proovi öelda lihtsamalt.
+Tõlget ei õnnestunud kontrollida.
+Kuula ({1})
+Peata
+Laadi hääl alla ({1})
+Seda häält pole veel telefonis: {1}.
+Ettelugemiseks on vaja Google’i tasuta kõnerakendust Play poest.
+{1}: häält veel pole. Näita selle asemel teksti ekraanil.
+{1}: tasuta rakendus eSpeak NG oskab seda keelt ette lugeda. See kõlab nagu robot ja saab ainult teksti, mida ette loeb. Teie teised hääled jäävad samaks.
+Hangi eSpeak NG
+Kasuta rakendust eSpeak NG
+Seadistuse lõpetamiseks avage eSpeak NG üks kord
+Robotihääl
+Ainult tekst
+Meedia helitugevus on väljas. Tõlke kuulmiseks lisa heli.
+Tõlget ei õnnestunud ette lugeda. Näita selle asemel teksti ekraanil.
+Vali hääl
+Hääle kuulamiseks puuduta seda.
+Hääl {1}
+Sul pole internetiühendust. Selle hääle allalaadimiseks loo ühendus: {1}.
+Seda häält pole veel telefonis: {1}. Võid selle võrguühenduseta kasutamiseks alla laadida või kasutada veebihäält.
+Sul pole internetiühendust. Selle hääle allalaadimiseks või veebihääle kasutamiseks loo ühendus: {1}.
+See hääl on saadaval ainult internetiühendusega: {1}.
+See hääl on saadaval ainult internetiühendusega: {1}. Sul pole praegu internetiühendust.
+Saadaolevate häälte kontrollimine…
+Ei õnnestunud kontrollida, kas selle keele jaoks on hääl: {1}.
+Hääle allalaadimine ({1})…
+Selle hääle allalaadimine jäi pooleli: {1}.
+Ava hääleseaded
+Kuula veebis
+Veebikõne võib saata sinu tõlgitud teksti telefoni kõnemootori pakkujale. Võrguühenduseta hääled seda ei vaja.
+Kasuta veebihääli
+Veebihäälega ei saadud ühendust. Proovi uuesti.
+Erand: kui lubad veebihääled, võidakse tõlgitud tekst saata telefoni kõnemootori pakkujale, kui kuulad seda veebis.
+Laadi tõlkimiseks alla: {1}
+{1} ja {2}
+Pärast seda töötab ilma internetita.
+Võtab umbes {1}. Vaba ruumi: {2}.
+Tühista allalaadimine
+Laadi alla
+Laadi alla mobiilse andmesidega
+Kasutad mobiilset andmesidet. Kulude vältimiseks ühenda WiFi-ga.
+Internetiühendust pole. Allalaadimiseks loo ühendus.
+Vaba ruumi pole piisavalt. Allalaadimiseks on vaja umbes {1}.
+Laaditakse alla: {1}…
+Oodatakse internetiühendust…
+Allalaadimine ebaõnnestus. Kontrolli ühendust ja proovi uuesti.
+Häälsisestus
+Räägi ({1})
+Räägi kirjutamise asemel
+Häälepakett: {1}%
+Häälepaketi kontrollimine…
+Kuulan… Puuduta, kui oled lõpetanud
+Kirjutan üles, mida ütlesid…
+Midagi ei saanud aru. Proovi uuesti telefonile lähemal.
+Häälsisestus ei töötanud. Proovi uuesti või kirjuta tekst.
+Rääkimiseks luba LingoHawkile mikrofon Androidi seadetes. Kirjutada saad ikka.
+Häälsisestus teeb selles keeles rohkem vigu: {1}. Kontrolli teksti enne kasutamist.
+Selle keele jaoks pole häälsisestust: {1}. Võid teksti kirjutada.
+See telefon ei toeta häälsisestust. Võid teksti kirjutada.
+Räägi kirjutamise asemel. See on valikuline: kirjutamine ja tõlkimine töötavad ka ilma.
+Üks häälepakett kõigi nende Euroopa keelte jaoks ({1}): {2}.
+Allalaadimine: {1} MB. See jääb sellesse telefoni.
+Vajab umbes {1} vaba ruumi. Saadaval: {2}.
+Laadi häälepakett alla
+Laaditakse alla: {1} / {2} MB
+Oodatakse ühendust: {1} / {2} MB
+Võid rakendusest lahkuda. Allalaadimine jätkub.
+Häälepaketi kontrollimine…
+Häälepakett on paigaldatud ja töötab ilma internetita. See võtab {1} MB.
+Eemalda häälepakett
+Kas eemaldada häälepakett?
+Häälepaketi paigaldamiseks polnud piisavalt vaba ruumi.
+Häälepaketti ei õnnestunud paigaldada. Laadi see uuesti alla.
+Sinu kõne muudetakse tekstiks selles telefonis. Salvestisi ei säilitata ega saadeta kunagi. Pakett laaditakse alla Hugging Face’ist.
+Paistab, et oled siin: {1}. Kas tõlkida keelde: {2}?
+Kasuta: {1}
+Mitte praegu
+Paistab, et oled siin: {1}. Sa juba kasutad seda keelt: {2}.
+Paistab, et oled siin: {1}. Rakendusel pole keelt, mida soovitada, seega vali ise.
+Soovita kohalikku keelt
+Teeb kindlaks, mis riigis oled
+Kas kasutada sinu ligikaudset asukohta?
+Mobiilivõrk ei teata, mis riigis oled. Rakendus saab nüüd ühe korra su ligikaudse asukoha tuvastada. Selleks on vaja internetti ja riigi leidmiseks saadetakse Google’ile ümardatud asukoht (umbes 10 km). Midagi ei salvestata ega jälgita.
+Kasuta asukohta üks kord
+Otsitakse sinu riiki…
+Asukoht on selles telefonis välja lülitatud. Lülita see sisse või vali keel ise.
+Sinu riiki ei leitud. Kontrolli internetiühendust või vali keel ise.
+Ruumi vabastamiseks eemaldas rakendus keeled, mida pole 30 päeva kasutatud: {1}. Saad need igal ajal uuesti alla laadida.
+OK
+Ettevalmistus: {1}
+Valmis ilma internetita: {1}
+Tõlge
+Ettelugemine
+Selles telefonis
+Pole veel selles telefonis
+Valikuline. Puuduta hankimiseks
+Pole saadaval: {1}
+Eemalda kasutamata keeled
+Pärast 30 päeva kasutamata olekut. Sinu praegused keeled ja allalaaditud, kuid veel kasutamata keeled jäävad alles.
+Teave LingoHawk kohta
+Privaatsus ja litsentsid
+Versioon {1}
+Võrguühenduseta tõlkija reisijatele. LingoHawk on vaba tarkvara GNU General Public License’i 3. versiooni alusel ja sellel puudub igasugune garantii.
+Privaatsus
+See, mida kirjutad või ütled, jääb sellesse telefoni ja seda ei salvestata. Rakendus mäletab su kahte keelt, iga keele viimase kasutamise päeva ja viimast riiki, mille kohta ta sinult küsis. Kontot ega reklaame pole.
+Litsentsid
+Tagasi
+Otsi keeli
+Allalaadimiseks saadaval
+Iga keel töötab mõlemas suunas kõigi teiste selle telefoni keeltega.
+Umbes {1}
+Kaasas
+Laaditakse alla…
+Allalaadimine ebaõnnestus
+Eemalda: {1}
+Kas eemaldada: {1}?
+Saad selle hiljem uuesti alla laadida. Selleks on vaja internetti.
+Eemalda
+Tühista
+Vaba ruumi telefonis: {1}
+Teksti tõlgib selles telefonis Google ML Kit ja seda ei saadeta kunagi Google’ile. ML Kit saadab Google’ile siiski kasutus- ja diagnostikaandmeid: seadme ja rakenduse andmed, paigalduse ID, allalaaditud ja tõlgitud keeled, tekstide pikkused, ajad ja vead.
+Valitud keeled: {1}

@@ -1,0 +1,146 @@
+Maligayang pagdating sa LingoHawk
+Magsalin habang naglalakbay, kahit walang internet. Hindi kailangan ng account.
+Nagsasalita ako ng
+Gusto kong magsalin sa
+Pumili ng wika
+Magpatuloy
+Mga offline na wika
+Pinagmulang wika: {1}. Palitan ang wika
+Target na wika: {1}. Palitan ang wika
+Pagpalitin ang mga wika
+Isalin mula sa
+Isalin sa
+Mag-type dito ({1})
+I-clear ang text
+Isinasalin…
+Hindi naisalin ang text na ito.
+Subukan ulit
+Orihinal ({1})
+Salin ng makina ({1})
+Kopyahin ang salin
+Maaaring mali ang mga salin. Huwag umasa sa mga ito para sa allergy o medikal na emergency.
+Suriin ang kahulugan ({1})
+Isinalin pabalik ({1})
+Kung hindi ito ang ibig mong sabihin, subukang sabihin ito nang mas simple.
+Hindi nasuri ang salin.
+I-play ({1})
+Ihinto
+I-download ang boses ({1})
+Wala pa sa telepono ang boses na ito: {1}.
+Para magbasa nang malakas, kailangan ang libreng speech app ng Google mula sa Play Store.
+{1}: wala pang boses. Ipakita na lang ang text sa screen.
+{1}: kayang basahin nang malakas ng libreng app na eSpeak NG ang wikang ito. Parang robot ang tunog nito at ang tekstong binabasa lang ang natatanggap nito. Hindi magbabago ang iba mong boses.
+Kunin ang eSpeak NG
+Gamitin ang eSpeak NG
+Buksan nang isang beses ang eSpeak NG para matapos ang pag-set up
+Boses na parang robot
+Teksto lang
+Naka-off ang volume ng media. Lakasan ito para marinig ang salin.
+Hindi nabasa nang malakas ang salin. Ipakita na lang ang text sa screen.
+Pumili ng boses
+Mag-tap ng boses para marinig ito.
+Boses {1}
+Offline ka. Kumonekta sa internet para i-download ang boses na ito: {1}.
+Wala pa sa telepono ang boses na ito: {1}. Puwede mo itong i-download para magamit offline o gumamit ng online na boses.
+Offline ka. Kumonekta sa internet para i-download ang boses na ito o gumamit ng online na boses: {1}.
+Available lang ang boses na ito kapag online ka: {1}.
+Available lang ang boses na ito kapag online ka: {1}. Offline ka ngayon.
+Tinitingnan kung anong mga boses ang available…
+Hindi natingnan kung may boses para sa wikang ito: {1}.
+Dina-download ang boses ({1})…
+Hindi natapos ang pag-download ng boses na ito: {1}.
+Buksan ang mga setting ng boses
+I-play online
+Maaaring ipadala ng online na pagsasalita ang isinalin mong text sa provider ng speech engine ng telepono mo. Hindi ito kailangan ng mga offline na boses.
+Gumamit ng mga online na boses
+Hindi maabot ang online na boses. Subukan ulit.
+Eksepsiyon: kung papayagan mo ang mga online na boses, maaaring ipadala ang isinaling text sa provider ng speech engine ng telepono mo kapag pine-play mo ito online.
+I-download para makapagsalin: {1}
+{1} at {2}
+Pagkatapos nito, gumagana ito nang walang internet.
+Gumagamit ng humigit-kumulang {1}. Libreng espasyo: {2}.
+Kanselahin ang pag-download
+I-download
+I-download gamit ang mobile data
+Gumagamit ka ng mobile data. Kumonekta sa Wi-Fi para maiwasan ang singil.
+Offline ka. Kumonekta sa internet para makapag-download.
+Kulang ang libreng espasyo. Kailangan ng download ng humigit-kumulang {1}.
+Dina-download: {1}…
+Naghihintay ng koneksyon sa internet…
+Hindi natuloy ang pag-download. Suriin ang koneksyon at subukan ulit.
+Input gamit ang boses
+Magsalita ({1})
+Magsalita sa halip na mag-type
+Voice pack: {1}%
+Sinusuri ang voice pack…
+Nakikinig… I-tap kapag tapos na
+Isinusulat ang sinabi mo…
+Walang naintindihan. Subukan ulit nang mas malapit sa telepono.
+Hindi gumana ang input gamit ang boses. Subukan ulit, o i-type ang text.
+Para makapagsalita, payagan ang mikropono para sa LingoHawk sa mga setting ng Android. Puwede ka pa ring mag-type.
+Mas madalas magkamali ang input gamit ang boses sa wikang ito: {1}. Suriin ang text bago ito gamitin.
+Walang input gamit ang boses para sa wikang ito: {1}. Puwede mong i-type ang text.
+Hindi kaya ng teleponong ito ang input gamit ang boses. Puwede mong i-type ang text.
+Magsalita sa halip na mag-type. Opsyonal ito: gumagana ang pag-type at pagsasalin kahit wala ito.
+Isang voice pack para sa lahat ng wikang Europeong ito ({1}): {2}.
+Download: {1} MB. Mananatili ito sa teleponong ito.
+Kailangan ng humigit-kumulang {1} na libreng espasyo. Available: {2}.
+I-download ang voice pack
+Dina-download: {1} sa {2} MB
+Naghihintay ng koneksyon: {1} sa {2} MB
+Puwede kang umalis sa app. Magpapatuloy ang pag-download.
+Sinusuri ang voice pack…
+Naka-install ang voice pack at gumagana ito nang walang internet. Gumagamit ito ng {1} MB.
+Alisin ang voice pack
+Alisin ang voice pack?
+Kulang ang libreng espasyo para i-install ang voice pack.
+Hindi na-install ang voice pack. I-download ito ulit.
+Ginagawang text ang sinasabi mo sa teleponong ito. Hindi kailanman sine-save o ipinapadala ang mga recording. Dina-download ang pack mula sa Hugging Face.
+Mukhang narito ka: {1}. Isalin sa: {2}?
+Gamitin ang {1}
+Hindi muna
+Mukhang narito ka: {1}. Ginagamit mo na ang wikang ito: {2}.
+Mukhang narito ka: {1}. Walang maimumungkahing wika ang app, kaya pumili ka na lang.
+Imungkahi ang wika rito
+Inaalam kung nasaang bansa ka
+Gamitin ang tinatayang lokasyon mo?
+Hindi sinasabi ng mobile network kung nasaang bansa ka. Puwedeng hanapin ng app ang tinatayang lokasyon mo nang isang beses, ngayon. Kailangan nito ng internet at nagpapadala ito ng ni-round na posisyon (humigit-kumulang 10 km) sa Google para mahanap ang bansa. Walang sine-save o sinusubaybayan.
+Gamitin ang lokasyon nang isang beses
+Hinahanap ang bansa mo…
+Naka-off ang lokasyon sa teleponong ito. I-on ito, o ikaw ang pumili ng wika.
+Hindi nahanap ang bansa mo. Suriin ang koneksyon sa internet, o ikaw ang pumili ng wika.
+Para magkaroon ng espasyo, inalis ng app ang mga wikang 30 araw nang hindi ginagamit: {1}. Puwede mong i-download ulit ang mga ito anumang oras.
+OK
+Paghahanda: {1}
+Handa kahit walang internet: {1}
+Pagsasalin
+Pagbasa nang malakas
+Nasa teleponong ito
+Wala pa sa teleponong ito
+Opsyonal. I-tap para makuha
+Hindi available: {1}
+Alisin ang mga hindi ginagamit na wika
+Pagkalipas ng 30 araw na hindi ginagamit. Mananatili ang mga kasalukuyan mong wika, at ang mga na-download pero hindi mo pa nagagamit.
+Tungkol sa LingoHawk
+Privacy at mga lisensya
+Bersyon {1}
+Isang offline na tagasalin para sa mga biyahero. Ang LingoHawk ay malayang software sa ilalim ng GNU General Public License, bersyon 3, at walang anumang garantiya.
+Privacy
+Mananatili sa teleponong ito ang tina-type o sinasabi mo at hindi ito sine-save. Tinatandaan ng app ang dalawa mong wika, ang huling araw na ginamit ang bawat wika, at ang huling bansang itinanong nito sa iyo. Walang account at walang ad.
+Mga lisensya
+Bumalik
+Maghanap ng wika
+Puwedeng i-download
+Gumagana ang bawat wika sa dalawang direksyon kasama ang lahat ng iba pang wika sa teleponong ito.
+Humigit-kumulang {1}
+Kasama na
+Dina-download…
+Hindi na-download
+Alisin: {1}
+Alisin ang {1}?
+Puwede mo itong i-download ulit sa ibang pagkakataon. Kailangan nito ng internet.
+Alisin
+Kanselahin
+Libreng espasyo sa telepono: {1}
+Isinasalin ng Google ML Kit ang text sa teleponong ito at hindi ito kailanman ipinapadala sa Google. Gayunman, nagpapadala ang ML Kit sa Google ng data ng paggamit at diagnostic: mga detalye ng device at app, isang installation ID, kung aling mga wika ang na-download at isinalin, haba ng text, mga oras at error.
+Mga napiling wika: {1}

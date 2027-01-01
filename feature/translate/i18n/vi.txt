@@ -1,0 +1,146 @@
+Chào mừng bạn đến với LingoHawk
+Dịch khi đi du lịch, ngay cả khi không có internet. Không cần tài khoản.
+Tôi nói
+Tôi muốn dịch sang
+Chọn ngôn ngữ
+Tiếp tục
+Ngôn ngữ ngoại tuyến
+Ngôn ngữ nguồn: {1}. Đổi ngôn ngữ
+Ngôn ngữ đích: {1}. Đổi ngôn ngữ
+Hoán đổi ngôn ngữ
+Dịch từ
+Dịch sang
+Nhập vào đây ({1})
+Xóa văn bản
+Đang dịch…
+Không thể dịch văn bản này.
+Thử lại
+Bản gốc ({1})
+Bản dịch máy ({1})
+Sao chép bản dịch
+Bản dịch có thể sai. Đừng dựa vào bản dịch khi bị dị ứng hoặc trong trường hợp cấp cứu y tế.
+Kiểm tra ý nghĩa ({1})
+Đã dịch ngược lại ({1})
+Nếu đây không phải điều bạn muốn nói, hãy thử nói đơn giản hơn.
+Không thể kiểm tra bản dịch.
+Phát ({1})
+Dừng
+Tải giọng nói xuống ({1})
+Giọng nói này chưa có trên điện thoại: {1}.
+Để đọc to, cần có ứng dụng giọng nói miễn phí của Google từ Cửa hàng Play.
+{1}: chưa có giọng nói. Hãy cho xem văn bản trên màn hình.
+{1}: ứng dụng miễn phí eSpeak NG có thể đọc to ngôn ngữ này. Giọng nghe như robot và ứng dụng chỉ nhận văn bản mà nó đọc. Các giọng khác của bạn vẫn giữ nguyên.
+Tải eSpeak NG
+Dùng eSpeak NG
+Mở eSpeak NG một lần để hoàn tất thiết lập
+Giọng robot
+Chỉ văn bản
+Âm lượng phương tiện đang tắt. Hãy tăng âm lượng để nghe bản dịch.
+Không thể đọc to bản dịch. Hãy cho xem văn bản trên màn hình.
+Chọn giọng đọc
+Nhấn vào một giọng để nghe thử.
+Giọng {1}
+Bạn đang ngoại tuyến. Hãy kết nối Internet để tải giọng nói này: {1}.
+Giọng nói này chưa có trên điện thoại: {1}. Bạn có thể tải xuống để dùng ngoại tuyến hoặc dùng giọng nói trực tuyến.
+Bạn đang ngoại tuyến. Hãy kết nối Internet để tải giọng nói này hoặc dùng giọng nói trực tuyến: {1}.
+Giọng nói này chỉ có khi bạn trực tuyến: {1}.
+Giọng nói này chỉ có khi bạn trực tuyến: {1}. Hiện bạn đang ngoại tuyến.
+Đang kiểm tra các giọng nói có sẵn…
+Không thể kiểm tra xem có giọng nói cho ngôn ngữ này không: {1}.
+Đang tải giọng nói xuống ({1})…
+Giọng nói này chưa tải xong: {1}.
+Mở cài đặt giọng nói
+Phát trực tuyến
+Khi đọc trực tuyến, văn bản đã dịch có thể được gửi đến nhà cung cấp bộ máy giọng nói của điện thoại. Giọng nói ngoại tuyến không cần điều này.
+Dùng giọng nói trực tuyến
+Không thể kết nối với giọng nói trực tuyến. Hãy thử lại.
+Ngoại lệ: nếu bạn cho phép giọng nói trực tuyến, văn bản đã dịch có thể được gửi đến nhà cung cấp bộ máy giọng nói của điện thoại khi bạn phát trực tuyến.
+Tải xuống để dịch: {1}
+{1} và {2}
+Sau đó có thể dùng mà không cần internet.
+Dùng khoảng {1}. Dung lượng trống: {2}.
+Hủy tải xuống
+Tải xuống
+Tải xuống bằng dữ liệu di động
+Bạn đang dùng dữ liệu di động. Hãy kết nối Wi-Fi để tránh mất phí.
+Bạn đang ngoại tuyến. Hãy kết nối internet để tải xuống.
+Không đủ dung lượng trống. Cần khoảng {1} để tải xuống.
+Đang tải xuống: {1}…
+Đang chờ kết nối internet…
+Tải xuống không thành công. Hãy kiểm tra kết nối rồi thử lại.
+Nhập bằng giọng nói
+Nói ({1})
+Nói thay vì gõ
+Gói giọng nói: {1}%
+Đang kiểm tra gói giọng nói…
+Đang nghe… Chạm khi nói xong
+Đang ghi lại lời bạn nói…
+Không hiểu được gì. Hãy thử lại gần điện thoại hơn.
+Nhập bằng giọng nói không hoạt động. Hãy thử lại hoặc gõ văn bản.
+Để nói, hãy cho phép LingoHawk dùng micrô trong phần cài đặt Android. Bạn vẫn có thể gõ.
+Nhập bằng giọng nói hay sai hơn ở ngôn ngữ này: {1}. Hãy kiểm tra văn bản trước khi dùng.
+Không có tính năng nhập bằng giọng nói cho ngôn ngữ này: {1}. Bạn có thể gõ văn bản.
+Điện thoại này không dùng được tính năng nhập bằng giọng nói. Bạn có thể gõ văn bản.
+Nói thay vì gõ. Không bắt buộc: bạn vẫn gõ và dịch được khi không có tính năng này.
+Một gói giọng nói cho tất cả các ngôn ngữ châu Âu này ({1}): {2}.
+Tải xuống: {1} MB. Gói được giữ trên điện thoại này.
+Cần khoảng {1} dung lượng trống. Hiện có: {2}.
+Tải gói giọng nói
+Đang tải xuống: {1} / {2} MB
+Đang chờ kết nối: {1} / {2} MB
+Bạn có thể rời khỏi ứng dụng. Quá trình tải vẫn tiếp tục.
+Đang kiểm tra gói giọng nói…
+Gói giọng nói đã được cài đặt và dùng được không cần internet. Gói chiếm {1} MB.
+Xóa gói giọng nói
+Xóa gói giọng nói?
+Không đủ dung lượng trống để cài đặt gói giọng nói.
+Không thể cài đặt gói giọng nói. Hãy tải lại.
+Lời nói của bạn được chuyển thành văn bản ngay trên điện thoại này. Bản ghi âm không bao giờ được lưu hoặc gửi đi. Gói được tải từ Hugging Face.
+Có vẻ bạn đang ở đây: {1}. Dịch sang: {2}?
+Dùng {1}
+Để sau
+Có vẻ bạn đang ở đây: {1}. Bạn đã dùng ngôn ngữ này: {2}.
+Có vẻ bạn đang ở đây: {1}. Ứng dụng không có ngôn ngữ nào để đề xuất, vì vậy hãy tự chọn.
+Đề xuất ngôn ngữ tại đây
+Tìm xem bạn đang ở quốc gia nào
+Dùng vị trí gần đúng của bạn?
+Mạng di động không cho biết bạn đang ở quốc gia nào. Ứng dụng có thể tra vị trí gần đúng của bạn một lần, ngay bây giờ. Việc này cần internet và gửi một vị trí đã làm tròn (khoảng 10 km) cho Google để tìm quốc gia. Không có gì được lưu hoặc theo dõi.
+Dùng vị trí một lần
+Đang tìm quốc gia của bạn…
+Vị trí đang tắt trên điện thoại này. Hãy bật lên hoặc tự chọn ngôn ngữ.
+Không tìm thấy quốc gia của bạn. Hãy kiểm tra kết nối internet hoặc tự chọn ngôn ngữ.
+Để giải phóng dung lượng, ứng dụng đã xóa các ngôn ngữ không dùng trong 30 ngày: {1}. Bạn có thể tải lại bất cứ lúc nào.
+OK
+Chuẩn bị: {1}
+Sẵn sàng không cần internet: {1}
+Dịch
+Đọc to
+Trên điện thoại này
+Chưa có trên điện thoại này
+Không bắt buộc. Chạm để tải
+Không có: {1}
+Xóa ngôn ngữ không dùng
+Sau 30 ngày không dùng. Các ngôn ngữ hiện tại và những ngôn ngữ đã tải nhưng chưa dùng sẽ được giữ lại.
+Giới thiệu về LingoHawk
+Quyền riêng tư và giấy phép
+Phiên bản {1}
+Ứng dụng dịch ngoại tuyến cho người đi du lịch. LingoHawk là phần mềm tự do theo Giấy phép Công cộng GNU phiên bản 3 và không có bất kỳ bảo đảm nào.
+Quyền riêng tư
+Những gì bạn gõ hoặc nói chỉ ở trên điện thoại này và không được lưu. Ứng dụng nhớ hai ngôn ngữ của bạn, ngày cuối cùng dùng mỗi ngôn ngữ và quốc gia gần nhất mà ứng dụng đã hỏi bạn. Không có tài khoản và không có quảng cáo.
+Giấy phép
+Quay lại
+Tìm ngôn ngữ
+Có thể tải xuống
+Mỗi ngôn ngữ hoạt động theo cả hai chiều với mọi ngôn ngữ khác trên điện thoại này.
+Khoảng {1}
+Có sẵn
+Đang tải xuống…
+Tải xuống không thành công
+Xóa: {1}
+Xóa {1}?
+Bạn có thể tải lại sau. Việc này cần internet.
+Xóa
+Hủy
+Dung lượng trống trên điện thoại: {1}
+Văn bản được Google ML Kit dịch ngay trên điện thoại này và không bao giờ được gửi cho Google. Tuy nhiên, ML Kit có gửi cho Google dữ liệu sử dụng và chẩn đoán: thông tin thiết bị và ứng dụng, mã cài đặt, ngôn ngữ đã tải và đã dịch, độ dài văn bản, thời gian và lỗi.
+Ngôn ngữ đã chọn: {1}

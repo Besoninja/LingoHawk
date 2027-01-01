@@ -1,0 +1,146 @@
+Dobro došli u LingoHawk
+Prevodite na putovanju, čak i bez interneta. Račun nije potreban.
+Govorim jezik
+Želim prevoditi na
+Odaberite jezik
+Nastavi
+Izvanmrežni jezici
+Izvorni jezik: {1}. Promijeni jezik
+Ciljni jezik: {1}. Promijeni jezik
+Zamijeni jezike
+Prevedi s
+Prevedi na
+Pišite ovdje ({1})
+Izbriši tekst
+Prevođenje…
+Ovaj tekst nije bilo moguće prevesti.
+Pokušaj ponovno
+Izvornik ({1})
+Strojni prijevod ({1})
+Kopiraj prijevod
+Prijevodi mogu biti pogrešni. Ne oslanjajte se na njih kod alergija ili hitnih medicinskih slučajeva.
+Provjeri značenje ({1})
+Prevedeno natrag ({1})
+Ako niste to mislili, pokušajte reći jednostavnije.
+Prijevod nije bilo moguće provjeriti.
+Reproduciraj ({1})
+Zaustavi
+Preuzmi glas ({1})
+Ovaj glas još nije na telefonu: {1}.
+Za čitanje naglas potrebna je besplatna Googleova aplikacija za govor iz Trgovine Play.
+{1}: još nema glasa. Pokažite tekst na zaslonu.
+{1}: besplatna aplikacija eSpeak NG može čitati ovaj jezik naglas. Zvuči kao robot i prima samo tekst koji čita. Vaši ostali glasovi ostaju isti.
+Preuzmi eSpeak NG
+Koristi eSpeak NG
+Otvorite eSpeak NG jednom da dovršite postavljanje
+Robotski glas
+Samo tekst
+Glasnoća medija je isključena. Pojačajte je da biste čuli prijevod.
+Prijevod nije bilo moguće pročitati naglas. Pokažite tekst na zaslonu.
+Odaberi glas
+Dodirnite glas da biste ga čuli.
+Glas {1}
+Niste na mreži. Povežite se s internetom da biste preuzeli ovaj glas: {1}.
+Ovaj glas još nije na telefonu: {1}. Možete ga preuzeti za izvanmrežnu upotrebu ili upotrijebiti mrežni glas.
+Niste na mreži. Povežite se s internetom da biste preuzeli ovaj glas ili upotrijebili mrežni glas: {1}.
+Ovaj je glas dostupan samo kad ste na mreži: {1}.
+Ovaj je glas dostupan samo kad ste na mreži: {1}. Trenutačno niste na mreži.
+Provjera dostupnih glasova…
+Nije bilo moguće provjeriti postoji li glas za ovaj jezik: {1}.
+Preuzimanje glasa ({1})…
+Preuzimanje ovog glasa nije dovršeno: {1}.
+Otvori postavke glasa
+Reproduciraj putem interneta
+Mrežni govor može poslati vaš prevedeni tekst pružatelju govornog modula vašeg telefona. Izvanmrežnim glasovima to nije potrebno.
+Upotrebljavaj mrežne glasove
+Mrežni glas nije dostupan. Pokušajte ponovno.
+Iznimka: ako dopustite mrežne glasove, prevedeni tekst može se poslati pružatelju govornog modula vašeg telefona kad ga reproducirate putem interneta.
+Preuzmite za prevođenje: {1}
+{1} i {2}
+Nakon toga radi bez interneta.
+Zauzima oko {1}. Slobodan prostor: {2}.
+Otkaži preuzimanje
+Preuzmi
+Preuzmi mobilnim podacima
+Koristite mobilne podatke. Povežite se na Wi-Fi da biste izbjegli troškove.
+Niste povezani. Povežite se s internetom za preuzimanje.
+Nema dovoljno slobodnog prostora. Za preuzimanje treba oko {1}.
+Preuzimanje: {1}…
+Čeka se internetska veza…
+Preuzimanje nije uspjelo. Provjerite vezu i pokušajte ponovno.
+Glasovni unos
+Govorite ({1})
+Govorite umjesto tipkanja
+Glasovni paket: {1} %
+Provjera glasovnog paketa…
+Slušam… Dodirnite kad završite
+Zapisujem što ste rekli…
+Ništa se nije razumjelo. Pokušajte ponovno bliže telefonu.
+Glasovni unos nije uspio. Pokušajte ponovno ili upišite tekst.
+Da biste govorili, dopustite Unilingu mikrofon u postavkama Androida. I dalje možete tipkati.
+Glasovni unos više griješi na ovom jeziku: {1}. Provjerite tekst prije nego što ga upotrijebite.
+Glasovni unos nije dostupan za ovaj jezik: {1}. Možete upisati tekst.
+Ovaj telefon ne podržava glasovni unos. Možete upisati tekst.
+Govorite umjesto tipkanja. Nije obavezno: tipkanje i prevođenje rade i bez toga.
+Jedan glasovni paket za sve ove europske jezike ({1}): {2}.
+Preuzimanje: {1} MB. Ostaje na ovom telefonu.
+Treba oko {1} slobodnog prostora. Dostupno: {2}.
+Preuzmi glasovni paket
+Preuzimanje: {1} od {2} MB
+Čeka se veza: {1} od {2} MB
+Možete izaći iz aplikacije. Preuzimanje se nastavlja.
+Provjera glasovnog paketa…
+Glasovni paket je instaliran i radi bez interneta. Zauzima {1} MB.
+Ukloni glasovni paket
+Ukloniti glasovni paket?
+Nije bilo dovoljno slobodnog prostora za instalaciju glasovnog paketa.
+Glasovni paket nije bilo moguće instalirati. Preuzmite ga ponovno.
+Vaš se govor pretvara u tekst na ovom telefonu. Snimke se nikad ne spremaju i ne šalju. Paket se preuzima s Hugging Facea.
+Čini se da ste ovdje: {1}. Prevoditi na: {2}?
+Upotrijebi: {1}
+Ne sada
+Čini se da ste ovdje: {1}. Već koristite ovaj jezik: {2}.
+Čini se da ste ovdje: {1}. Aplikacija nema jezik koji bi predložila, pa ga odaberite sami.
+Predloži ovdašnji jezik
+Otkriva u kojoj ste državi
+Upotrijebiti vašu približnu lokaciju?
+Mobilna mreža ne navodi u kojoj ste državi. Aplikacija sada može jednom potražiti vašu približnu lokaciju. Za to je potreban internet, a Googleu se šalje zaokruženi položaj (oko 10 km) kako bi se pronašla država. Ništa se ne sprema i ne prati.
+Upotrijebi lokaciju jednom
+Traži se vaša država…
+Lokacija je isključena na ovom telefonu. Uključite je ili sami odaberite jezik.
+Vašu državu nije bilo moguće pronaći. Provjerite internetsku vezu ili sami odaberite jezik.
+Radi oslobađanja prostora aplikacija je uklonila jezike koji se nisu koristili 30 dana: {1}. Možete ih ponovno preuzeti bilo kada.
+U redu
+Priprema: {1}
+Spremno bez interneta: {1}
+Prijevod
+Čitanje naglas
+Na ovom telefonu
+Još nije na ovom telefonu
+Neobavezno. Dodirnite za preuzimanje
+Nije dostupno: {1}
+Ukloni nekorištene jezike
+Nakon 30 dana bez korištenja. Vaši trenutačni jezici i preuzeti jezici koje još niste koristili ostaju.
+O aplikaciji LingoHawk
+Privatnost i licence
+Verzija {1}
+Izvanmrežni prevoditelj za putnike. LingoHawk je slobodan softver pod licencom GNU General Public License, verzija 3, i dolazi bez ikakvog jamstva.
+Privatnost
+Ono što upišete ili kažete ostaje na ovom telefonu i ne sprema se. Aplikacija pamti vaša dva jezika, dan zadnjeg korištenja svakog jezika i zadnju državu o kojoj vas je pitala. Nema računa ni oglasa.
+Licence
+Natrag
+Pretraži jezike
+Dostupno za preuzimanje
+Svaki jezik radi u oba smjera sa svim ostalim jezicima na ovom telefonu.
+Oko {1}
+Uključeno
+Preuzimanje…
+Preuzimanje nije uspjelo
+Ukloni: {1}
+Ukloniti: {1}?
+Kasnije ga možete ponovno preuzeti. Za to je potreban internet.
+Ukloni
+Odustani
+Slobodan prostor na telefonu: {1}
+Tekst na ovom telefonu prevodi Google ML Kit i nikad se ne šalje Googleu. ML Kit ipak šalje Googleu podatke o korištenju i dijagnostici: pojedinosti o uređaju i aplikaciji, ID instalacije, preuzete i prevedene jezike, duljine tekstova, vremena i pogreške.
+Odabrani jezici: {1}

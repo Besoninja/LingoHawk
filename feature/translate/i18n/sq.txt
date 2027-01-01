@@ -1,0 +1,146 @@
+Mirë se vini në LingoHawk
+Përktheni gjatë udhëtimit, edhe pa internet. Nuk duhet llogari.
+Unë flas
+Dua të përkthej në
+Zgjidhni një gjuhë
+Vazhdo
+Gjuhët pa internet
+Gjuha burimore: {1}. Ndrysho gjuhën
+Gjuha e synuar: {1}. Ndrysho gjuhën
+Ndërro gjuhët
+Përkthe nga
+Përkthe në
+Shkruani këtu ({1})
+Pastro tekstin
+Po përkthehet…
+Ky tekst nuk mund të përkthehej.
+Provo përsëri
+Origjinali ({1})
+Përkthim automatik ({1})
+Kopjo përkthimin
+Përkthimet mund të jenë të gabuara. Mos u mbështetni te to për alergji ose urgjenca mjekësore.
+Kontrollo kuptimin ({1})
+Përkthyer mbrapsht ({1})
+Nëse nuk e kishit fjalën për këtë, provoni ta thoni më thjesht.
+Përkthimi nuk mund të kontrollohej.
+Dëgjo ({1})
+Ndalo
+Shkarko zërin ({1})
+Ky zë nuk është ende në telefon: {1}.
+Për leximin me zë nevojitet aplikacioni falas i të folurit nga Google, në Play Store.
+{1}: ende nuk ka zë. Tregoni tekstin në ekran.
+{1}: aplikacioni falas eSpeak NG mund ta lexojë këtë gjuhë me zë. Tingëllon si robot dhe merr vetëm tekstin që lexon. Zërat e tu të tjerë mbeten të njëjtë.
+Merr eSpeak NG
+Përdor eSpeak NG
+Hape eSpeak NG një herë për të përfunduar konfigurimin
+Zë robotik
+Vetëm tekst
+Volumi i medias është i fikur. Ngrijeni që të dëgjoni përkthimin.
+Përkthimi nuk mund të lexohej me zë. Tregoni tekstin në ekran.
+Zgjidh një zë
+Prek një zë për ta dëgjuar.
+Zëri {1}
+Jeni pa internet. Lidhuni me internetin për të shkarkuar këtë zë: {1}.
+Ky zë nuk është ende në telefon: {1}. Mund ta shkarkoni për përdorim pa internet ose të përdorni një zë në linjë.
+Jeni pa internet. Lidhuni me internetin për të shkarkuar këtë zë ose për të përdorur një zë në linjë: {1}.
+Ky zë është i disponueshëm vetëm kur jeni në linjë: {1}.
+Ky zë është i disponueshëm vetëm kur jeni në linjë: {1}. Tani jeni pa internet.
+Po kontrollohen zërat e disponueshëm…
+Nuk u kontrollua dot nëse ka zë për këtë gjuhë: {1}.
+Po shkarkohet zëri ({1})…
+Shkarkimi i këtij zëri nuk përfundoi: {1}.
+Hap cilësimet e zërit
+Dëgjo në linjë
+Leximi në linjë mund ta dërgojë tekstin e përkthyer te ofruesi i motorit të të folurit në telefonin tuaj. Zërat pa internet nuk kanë nevojë për këtë.
+Përdor zëra në linjë
+Zëri në linjë nuk u arrit dot. Provoni përsëri.
+Përjashtim: nëse lejoni zërat në linjë, teksti i përkthyer mund të dërgohet te ofruesi i motorit të të folurit në telefonin tuaj kur e dëgjoni në linjë.
+Shkarkoni për të përkthyer: {1}
+{1} dhe {2}
+Më pas funksionon pa internet.
+Zë rreth {1}. Hapësirë e lirë: {2}.
+Anulo shkarkimin
+Shkarko
+Shkarko me të dhëna celulare
+Po përdorni të dhëna celulare. Lidhuni me Wi-Fi për të shmangur kostot.
+Nuk keni lidhje. Lidhuni me internetin për të shkarkuar.
+Nuk ka hapësirë të mjaftueshme. Shkarkimi ka nevojë për rreth {1}.
+Po shkarkohet: {1}…
+Në pritje të lidhjes me internetin…
+Shkarkimi dështoi. Kontrolloni lidhjen dhe provoni përsëri.
+Hyrja me zë
+Flisni ({1})
+Flisni në vend që të shkruani
+Paketa e zërit: {1}%
+Po kontrollohet paketa e zërit…
+Po dëgjoj… Prekni kur të mbaroni
+Po shkruhet ajo që thatë…
+Nuk u kuptua asgjë. Provoni përsëri më afër telefonit.
+Hyrja me zë nuk funksionoi. Provoni përsëri ose shkruani tekstin.
+Për të folur, lejoni mikrofonin për LingoHawk te cilësimet e Android. Mund të shkruani ende.
+Hyrja me zë bën më shumë gabime në këtë gjuhë: {1}. Kontrolloni tekstin para se ta përdorni.
+Hyrja me zë nuk ofrohet për këtë gjuhë: {1}. Mund ta shkruani tekstin.
+Ky telefon nuk e mbështet hyrjen me zë. Mund ta shkruani tekstin.
+Flisni në vend që të shkruani. Kjo është opsionale: shkrimi dhe përkthimi funksionojnë edhe pa të.
+Një paketë zëri për të gjitha këto gjuhë evropiane ({1}): {2}.
+Shkarkimi: {1} MB. Mbetet në këtë telefon.
+Duhet rreth {1} hapësirë e lirë. E disponueshme: {2}.
+Shkarko paketën e zërit
+Po shkarkohet: {1} nga {2} MB
+Në pritje të lidhjes: {1} nga {2} MB
+Mund të dilni nga aplikacioni. Shkarkimi vazhdon.
+Po kontrollohet paketa e zërit…
+Paketa e zërit është instaluar dhe funksionon pa internet. Zë {1} MB.
+Hiq paketën e zërit
+Të hiqet paketa e zërit?
+Nuk kishte hapësirë të mjaftueshme për të instaluar paketën e zërit.
+Paketa e zërit nuk mund të instalohej. Shkarkojeni përsëri.
+E folura juaj kthehet në tekst në këtë telefon. Regjistrimet nuk ruhen e nuk dërgohen kurrë. Paketa shkarkohet nga Hugging Face.
+Duket se jeni këtu: {1}. Të përkthehet në: {2}?
+Përdor: {1}
+Jo tani
+Duket se jeni këtu: {1}. Këtë gjuhë e përdorni tashmë: {2}.
+Duket se jeni këtu: {1}. Aplikacioni nuk ka gjuhë për të sugjeruar, prandaj zgjidhni vetë një.
+Sugjero gjuhën e këtushme
+Gjen në cilin vend jeni
+Të përdoret vendndodhja juaj e përafërt?
+Rrjeti celular nuk tregon në cilin vend jeni. Aplikacioni mund ta kërkojë vendndodhjen tuaj të përafërt një herë, tani. Për këtë duhet internet dhe te Google dërgohet një pozicion i rrumbullakosur (rreth 10 km) për të gjetur vendin. Asgjë nuk ruhet dhe nuk gjurmohet.
+Përdor vendndodhjen një herë
+Po kërkohet vendi juaj…
+Vendndodhja është e fikur në këtë telefon. Ndizeni ose zgjidheni vetë gjuhën.
+Vendi juaj nuk u gjet. Kontrolloni lidhjen me internetin ose zgjidheni vetë gjuhën.
+Për të liruar hapësirë, aplikacioni hoqi gjuhë të papërdorura për 30 ditë: {1}. Mund t’i shkarkoni përsëri kur të doni.
+OK
+Përgatitja: {1}
+Gati pa internet: {1}
+Përkthimi
+Leximi me zë
+Në këtë telefon
+Ende jo në këtë telefon
+Opsionale. Prekni për ta marrë
+Nuk ofrohet: {1}
+Hiq gjuhët e papërdorura
+Pas 30 ditësh pa përdorim. Gjuhët tuaja aktuale dhe ato të shkarkuara, por ende të papërdorura, mbahen.
+Rreth LingoHawk
+Privatësia dhe licencat
+Versioni {1}
+Një përkthyes pa internet për udhëtarët. LingoHawk është softuer i lirë me licencën GNU General Public License, versioni 3, dhe jepet pa asnjë garanci.
+Privatësia
+Ajo që shkruani ose thoni mbetet në këtë telefon dhe nuk ruhet. Aplikacioni mban mend dy gjuhët tuaja, ditën kur u përdor për herë të fundit secila gjuhë dhe vendin e fundit për të cilin ju pyeti. Nuk ka llogari dhe as reklama.
+Licencat
+Prapa
+Kërko gjuhë
+Të disponueshme për shkarkim
+Çdo gjuhë funksionon në të dy drejtimet me të gjitha gjuhët e tjera në këtë telefon.
+Rreth {1}
+E përfshirë
+Po shkarkohet…
+Shkarkimi dështoi
+Hiq: {1}
+Të hiqet: {1}?
+Mund ta shkarkoni përsëri më vonë. Për këtë duhet internet.
+Hiq
+Anulo
+Hapësirë e lirë në telefon: {1}
+Teksti përkthehet në këtë telefon nga Google ML Kit dhe nuk i dërgohet kurrë Google. Megjithatë, ML Kit i dërgon Google të dhëna përdorimi dhe diagnostikimi: të dhëna për pajisjen dhe aplikacionin, një ID instalimi, gjuhët e shkarkuara dhe të përkthyera, gjatësinë e teksteve, kohët dhe gabimet.
+Gjuhët e zgjedhura: {1}

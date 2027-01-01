@@ -1,0 +1,146 @@
+Velkommen til LingoHawk
+Oversæt på rejsen, også uden internet. Du behøver ingen konto.
+Jeg taler
+Jeg vil oversætte til
+Vælg et sprog
+Fortsæt
+Offlinesprog
+Fra: {1}. Skift sprog
+Til: {1}. Skift sprog
+Byt om på sprogene
+Oversæt fra
+Oversæt til
+Skriv her ({1})
+Ryd teksten
+Oversætter…
+Teksten kunne ikke oversættes.
+Prøv igen
+Original ({1})
+Maskinoversættelse ({1})
+Kopiér oversættelsen
+Oversættelser kan være forkerte. Stol ikke på dem ved allergier eller medicinske nødsituationer.
+Tjek betydningen ({1})
+Oversat tilbage ({1})
+Hvis det ikke var det, du mente, så prøv at sige det mere enkelt.
+Oversættelsen kunne ikke tjekkes.
+Afspil ({1})
+Stop
+Download stemmen ({1})
+Stemmen er ikke på telefonen endnu: {1}.
+Oplæsning kræver Googles gratis taleapp fra Play Butik.
+{1}: ingen stemme endnu. Vis teksten på skærmen i stedet.
+{1}: den gratis app eSpeak NG kan læse dette sprog højt. Den lyder som en robot og får kun den tekst, den læser. Dine andre stemmer forbliver de samme.
+Hent eSpeak NG
+Brug eSpeak NG
+Åbn eSpeak NG én gang for at gøre opsætningen færdig
+Robotstemme
+Kun tekst
+Medielydstyrken er slået fra. Skru op for at høre oversættelsen.
+Oversættelsen kunne ikke læses højt. Vis teksten på skærmen i stedet.
+Vælg en stemme
+Tryk på en stemme for at høre den.
+Stemme {1}
+Du er offline. Opret forbindelse til internettet for at downloade stemmen: {1}.
+Stemmen er ikke på telefonen endnu: {1}. Du kan downloade den til offlinebrug eller bruge en onlinestemme.
+Du er offline. Opret forbindelse til internettet for at downloade stemmen eller bruge en onlinestemme: {1}.
+Stemmen er kun tilgængelig, når du er online: {1}.
+Stemmen er kun tilgængelig, når du er online: {1}. Du er offline lige nu.
+Tjekker, hvilke stemmer der findes…
+Det kunne ikke tjekkes, om der er en stemme til sproget: {1}.
+Downloader stemmen ({1})…
+Stemmen blev ikke hentet færdig: {1}.
+Åbn stemmeindstillinger
+Afspil online
+Onlinetale kan sende din oversatte tekst til udbyderen af telefonens talemodul. Offlinestemmer har ikke brug for det.
+Brug onlinestemmer
+Der var ikke forbindelse til onlinestemmen. Prøv igen.
+Undtagelse: Hvis du tillader onlinestemmer, kan den oversatte tekst blive sendt til udbyderen af telefonens talemodul, når du afspiller den online.
+Hent for at oversætte: {1}
+{1} og {2}
+Derefter virker det uden internet.
+Bruger ca. {1}. Ledig plads: {2}.
+Annuller hentning
+Hent
+Hent via mobildata
+Du bruger mobildata. Opret forbindelse til wi-fi for at undgå udgifter.
+Du er offline. Opret forbindelse til internettet for at hente.
+Ikke nok ledig plads. Der skal bruges ca. {1} til hentningen.
+Henter: {1}…
+Venter på internetforbindelse…
+Hentningen mislykkedes. Tjek forbindelsen, og prøv igen.
+Taleinput
+Tal ({1})
+Tal i stedet for at skrive
+Stemmepakke: {1} %
+Tjekker stemmepakken…
+Lytter… Tryk, når du er færdig
+Skriver det ned, du sagde…
+Der blev ikke forstået noget. Prøv igen tættere på telefonen.
+Taleinput virkede ikke. Prøv igen, eller skriv teksten.
+Giv LingoHawk adgang til mikrofonen i Androids indstillinger for at tale. Du kan stadig skrive.
+Taleinput laver flere fejl på dette sprog: {1}. Tjek teksten, før du bruger den.
+Taleinput findes ikke til dette sprog: {1}. Du kan skrive i stedet.
+Telefonen kan ikke bruge taleinput. Du kan skrive i stedet.
+Tal i stedet for at skrive. Det er valgfrit: Du kan skrive og oversætte uden.
+Én stemmepakke til alle disse europæiske sprog ({1}): {2}.
+Hentning: {1} MB. Den bliver på telefonen.
+Kræver ca. {1} ledig plads. Tilgængeligt: {2}.
+Hent stemmepakken
+Henter: {1} af {2} MB
+Venter på forbindelse: {1} af {2} MB
+Du kan forlade appen. Hentningen fortsætter.
+Tjekker stemmepakken…
+Stemmepakken er installeret og virker uden internet. Den bruger {1} MB.
+Fjern stemmepakken
+Vil du fjerne stemmepakken?
+Der var ikke nok ledig plads til at installere stemmepakken.
+Stemmepakken kunne ikke installeres. Hent den igen.
+Din tale bliver til tekst på denne telefon. Optagelser bliver aldrig gemt eller sendt. Pakken hentes fra Hugging Face.
+Du ser ud til at være her: {1}. Oversætte til: {2}?
+Brug {1}
+Ikke nu
+Du ser ud til at være her: {1}. Du bruger allerede sproget: {2}.
+Du ser ud til at være her: {1}. Appen har intet sprog at foreslå, så vælg selv et.
+Foreslå sproget her
+Finder ud af, hvilket land du er i
+Vil du bruge din omtrentlige placering?
+Mobilnetværket oplyser ikke, hvilket land du er i. Appen kan slå din omtrentlige placering op én gang, nu. Det kræver internet og sender en afrundet position (ca. 10 km) til Google for at finde landet. Intet bliver gemt eller sporet.
+Brug placeringen én gang
+Finder dit land…
+Placering er slået fra på telefonen. Slå den til, eller vælg selv sproget.
+Dit land kunne ikke findes. Tjek internetforbindelsen, eller vælg selv sproget.
+For at frigøre plads har appen fjernet sprog, der ikke er brugt i 30 dage: {1}. Du kan altid hente dem igen.
+OK
+Gør klar: {1}
+Klar uden internet: {1}
+Oversættelse
+Oplæsning
+På telefonen
+Ikke på telefonen endnu
+Valgfrit. Tryk for at hente
+Ikke tilgængeligt: {1}
+Fjern ubrugte sprog
+Efter 30 dage uden brug. Dine nuværende sprog og hentede sprog, du ikke har brugt endnu, bliver beholdt.
+Om LingoHawk
+Privatliv og licenser
+Version {1}
+En offlineoversætter til rejsende. LingoHawk er fri software under GNU General Public License, version 3, og leveres uden nogen form for garanti.
+Privatliv
+Det, du skriver eller siger, bliver på telefonen og gemmes ikke. Appen husker dine to sprog, den dag hvert sprog sidst blev brugt, og det sidste land, den spurgte dig om. Der er ingen konto og ingen reklamer.
+Licenser
+Tilbage
+Søg efter sprog
+Kan hentes
+Hvert sprog virker i begge retninger med alle andre sprog på telefonen.
+Ca. {1}
+Inkluderet
+Henter…
+Hentningen mislykkedes
+Fjern: {1}
+Vil du fjerne {1}?
+Du kan hente det igen senere. Det kræver internet.
+Fjern
+Annuller
+{1} ledigt på telefonen
+Tekst oversættes på telefonen af Google ML Kit og sendes aldrig til Google. ML Kit sender dog brugs- og diagnosedata til Google: oplysninger om enhed og app, et installations-id, hvilke sprog der er hentet og oversat, tekstlængder, tider og fejl.
+Valgte sprog: {1}

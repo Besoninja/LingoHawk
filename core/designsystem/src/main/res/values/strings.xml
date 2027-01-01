@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_translated_from">Machine-translated from %1$s · View original</string>
+    <string name="ds_showing_original">Original (%1$s) · View translation</string>
+    <string name="ds_translated_from_short">Machine-translated from %1$s</string>
+    <string name="ds_translating">Translating…</string>
+    <string name="ds_translate">Translate</string>
+    <string name="ds_translation_failed">Translation unavailable · Try again</string>
+    <string name="ds_status_queued">Waiting to send</string>
+    <string name="ds_status_sending">Sending</string>
+    <string name="ds_status_sent">Sent</string>
+    <string name="ds_status_delivered">Delivered</string>
+    <string name="ds_status_read">Read</string>
+    <string name="ds_status_failed">Not sent. Tap to retry</string>
+    <string name="ds_message_actions">Message actions</string>
+    <string name="ds_switch_original">Switch between translation and original</string>
+    <string name="ds_retry_send">Retry sending</string>
+    <string name="ds_reaction_count">%1$s reaction, %2$d</string>
+    <string name="ds_yesterday">Yesterday</string>
+    <plurals name="ds_unread_count">
+        <item quantity="one">%1$d unread message</item>
+        <item quantity="other">%1$d unread messages</item>
+    </plurals>
+</resources>
